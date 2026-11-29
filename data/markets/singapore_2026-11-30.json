@@ -7,8 +7,58 @@
   "event_end_date": "2026-11-30T12:00:00Z",
   "hours_at_discovery": 48.1,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "7412248",
+    "question": "Will the highest temperature in Singapore be 29°C on November 30?",
+    "bucket_low": 29,
+    "bucket_high": 29,
+    "entry_price": 0.13,
+    "bid_at_entry": 0.12,
+    "spread": 0.01,
+    "shares": 307.69,
+    "cost": 40,
+    "p": 0.4,
+    "ev": 2.0769,
+    "edge": 0.135,
+    "kelly": 0.0805,
+    "forecast_temp": 30.22,
+    "forecast_src": "ensemble",
+    "sigma": 1.5,
+    "opened_at": "2026-11-29T17:56:49.303Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.096
+  },
+  "positions": [
+    {
+      "market_id": "7412248",
+      "question": "Will the highest temperature in Singapore be 29°C on November 30?",
+      "bucket_low": 29,
+      "bucket_high": 29,
+      "entry_price": 0.13,
+      "bid_at_entry": 0.12,
+      "spread": 0.01,
+      "shares": 307.69,
+      "cost": 40,
+      "p": 0.4,
+      "ev": 2.0769,
+      "edge": 0.135,
+      "kelly": 0.0805,
+      "forecast_temp": 30.22,
+      "forecast_src": "ensemble",
+      "sigma": 1.5,
+      "opened_at": "2026-11-29T17:56:49.303Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.096
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -311,6 +361,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-29T17:56:49.303Z",
+      "horizon": "D+1",
+      "hours_left": 18.1,
+      "ecmwf": 30.1,
+      "hrrr": 28,
+      "metar": null,
+      "best": 29.5,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 30.1,
+          "gfs_seamless": 28,
+          "icon_seamless": 30.2
+        },
+        "mean": 29.5,
+        "spread": 1.5,
+        "gap": 2.1,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          28.4,
+          30.3,
+          29.4,
+          29.4,
+          29.1,
+          30.5,
+          29.5,
+          29.6,
+          29.3,
+          29.5,
+          30.1,
+          28.9,
+          28.7,
+          30.5,
+          29.5,
+          26.8,
+          28.3,
+          30.3,
+          28.3,
+          30.6,
+          28.8,
+          29.5,
+          28.1,
+          28.7,
+          30.8,
+          30,
+          29.6,
+          29,
+          30,
+          29.8,
+          27.8,
+          30.6,
+          29.4,
+          27.1,
+          28.6,
+          29,
+          28.8,
+          30.3,
+          30.3,
+          30.2,
+          29.2,
+          30,
+          30,
+          28.1,
+          28.1,
+          29.7,
+          30.7,
+          28.5,
+          29.9,
+          29.4
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -345,6 +470,14 @@
       "top2_bucket": "30-31C",
       "top2_price": 0.315,
       "top2_sum": 0.67
+    },
+    {
+      "ts": "2026-11-29T17:56:49.303Z",
+      "top_bucket": "30-30C",
+      "top_price": 0.375,
+      "top2_bucket": "30-31C",
+      "top2_price": 0.37,
+      "top2_sum": 0.745
     }
   ],
   "all_outcomes": [
@@ -368,11 +501,11 @@
         27,
         27
       ],
-      "bid": 0.011,
-      "ask": 0.011,
-      "price": 0.011,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 11
+      "volume": 191
     },
     {
       "question": "Will the highest temperature in Singapore be 28°C on November 30?",
@@ -381,11 +514,11 @@
         28,
         28
       ],
-      "bid": 0.0265,
-      "ask": 0.0265,
-      "price": 0.0265,
+      "bid": 0.0095,
+      "ask": 0.0095,
+      "price": 0.0095,
       "spread": 0,
-      "volume": 36
+      "volume": 235
     },
     {
       "question": "Will the highest temperature in Singapore be 29°C on November 30?",
@@ -394,11 +527,11 @@
         29,
         29
       ],
-      "bid": 0.15,
-      "ask": 0.15,
-      "price": 0.15,
+      "bid": 0.115,
+      "ask": 0.115,
+      "price": 0.115,
       "spread": 0,
-      "volume": 698
+      "volume": 851
     },
     {
       "question": "Will the highest temperature in Singapore be 30°C on November 30?",
@@ -407,11 +540,11 @@
         30,
         30
       ],
-      "bid": 0.355,
-      "ask": 0.355,
-      "price": 0.355,
+      "bid": 0.375,
+      "ask": 0.375,
+      "price": 0.375,
       "spread": 0,
-      "volume": 508
+      "volume": 805
     },
     {
       "question": "Will the highest temperature in Singapore be 31°C on November 30?",
@@ -420,11 +553,11 @@
         31,
         31
       ],
-      "bid": 0.315,
-      "ask": 0.315,
-      "price": 0.315,
+      "bid": 0.37,
+      "ask": 0.37,
+      "price": 0.37,
       "spread": 0,
-      "volume": 1213
+      "volume": 1357
     },
     {
       "question": "Will the highest temperature in Singapore be 32°C on November 30?",
@@ -437,7 +570,7 @@
       "ask": 0.125,
       "price": 0.125,
       "spread": 0,
-      "volume": 249
+      "volume": 627
     },
     {
       "question": "Will the highest temperature in Singapore be 33°C on November 30?",
@@ -446,11 +579,11 @@
         33,
         33
       ],
-      "bid": 0.0245,
-      "ask": 0.0245,
-      "price": 0.0245,
+      "bid": 0.021,
+      "ask": 0.021,
+      "price": 0.021,
       "spread": 0,
-      "volume": 96
+      "volume": 121
     },
     {
       "question": "Will the highest temperature in Singapore be 34°C on November 30?",
@@ -459,11 +592,11 @@
         34,
         34
       ],
-      "bid": 0.006,
-      "ask": 0.006,
-      "price": 0.006,
+      "bid": 0.0015,
+      "ask": 0.0015,
+      "price": 0.0015,
       "spread": 0,
-      "volume": 166
+      "volume": 236
     },
     {
       "question": "Will the highest temperature in Singapore be 35°C on November 30?",

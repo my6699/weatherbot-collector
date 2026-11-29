@@ -6,10 +6,10 @@
   "station": "RKSI",
   "event_end_date": "2026-11-29T12:00:00Z",
   "hours_at_discovery": 49,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 8,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -537,6 +537,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-29T17:56:43.102Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 7,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -595,6 +606,14 @@
       "top2_bucket": "8-9C",
       "top2_price": 0.0505,
       "top2_sum": 0.9955
+    },
+    {
+      "ts": "2026-11-29T17:56:43.102Z",
+      "top_bucket": "8-8C",
+      "top_price": 1,
+      "top2_bucket": "7-8C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -605,9 +624,9 @@
         -999,
         2
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 141
     },
@@ -618,9 +637,9 @@
         3,
         3
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 85
     },
@@ -631,9 +650,9 @@
         4,
         4
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 255
     },
@@ -644,9 +663,9 @@
         5,
         5
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1307
     },
@@ -657,11 +676,11 @@
         6,
         6
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 12663
+      "volume": 12668
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 7°C on November 29?",
@@ -670,11 +689,11 @@
         7,
         7
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 34807
+      "volume": 34864
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 8°C on November 29?",
@@ -683,11 +702,11 @@
         8,
         8
       ],
-      "bid": 0.945,
-      "ask": 0.945,
-      "price": 0.945,
-      "spread": 0,
-      "volume": 15146
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 24306
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 9°C on November 29?",
@@ -696,11 +715,11 @@
         9,
         9
       ],
-      "bid": 0.0505,
-      "ask": 0.0505,
-      "price": 0.0505,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 10467
+      "volume": 18125
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 10°C on November 29?",
@@ -709,11 +728,11 @@
         10,
         10
       ],
-      "bid": 0.01,
-      "ask": 0.01,
-      "price": 0.01,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 5773
+      "volume": 8962
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 11°C on November 29?",
@@ -722,11 +741,11 @@
         11,
         11
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 8420
+      "volume": 9715
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 12°C or higher on November 29?",
@@ -735,12 +754,13 @@
         12,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1410
     }
   ],
-  "created_at": "2026-11-27T11:00:10.188Z"
+  "created_at": "2026-11-27T11:00:10.188Z",
+  "metar_max": 4
 }

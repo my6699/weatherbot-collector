@@ -6,10 +6,10 @@
   "station": "WSSS",
   "event_end_date": "2026-11-29T12:00:00Z",
   "hours_at_discovery": 49,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 30,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -535,6 +535,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-29T17:56:49.303Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 25,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -593,6 +604,14 @@
       "top2_bucket": "30-31C",
       "top2_price": 0.0025,
       "top2_sum": 0.9995
+    },
+    {
+      "ts": "2026-11-29T17:56:49.303Z",
+      "top_bucket": "30-30C",
+      "top_price": 1,
+      "top2_bucket": "29-30C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -603,9 +622,9 @@
         -999,
         26
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 95
     },
@@ -616,9 +635,9 @@
         27,
         27
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 85
     },
@@ -629,11 +648,11 @@
         28,
         28
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1925
+      "volume": 1937
     },
     {
       "question": "Will the highest temperature in Singapore be 29°C on November 29?",
@@ -642,11 +661,11 @@
         29,
         29
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 2603
+      "volume": 2609
     },
     {
       "question": "Will the highest temperature in Singapore be 30°C on November 29?",
@@ -655,11 +674,11 @@
         30,
         30
       ],
-      "bid": 0.997,
-      "ask": 0.997,
-      "price": 0.997,
-      "spread": 0,
-      "volume": 2343
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 2754
     },
     {
       "question": "Will the highest temperature in Singapore be 31°C on November 29?",
@@ -668,11 +687,11 @@
         31,
         31
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 3690
+      "volume": 4411
     },
     {
       "question": "Will the highest temperature in Singapore be 32°C on November 29?",
@@ -681,9 +700,9 @@
         32,
         32
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 3767
     },
@@ -694,9 +713,9 @@
         33,
         33
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 422
     },
@@ -707,9 +726,9 @@
         34,
         34
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 225
     },
@@ -720,9 +739,9 @@
         35,
         35
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 25
     },
@@ -733,12 +752,13 @@
         36,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 125
     }
   ],
-  "created_at": "2026-11-27T11:00:19.424Z"
+  "created_at": "2026-11-27T11:00:19.424Z",
+  "metar_max": 28
 }

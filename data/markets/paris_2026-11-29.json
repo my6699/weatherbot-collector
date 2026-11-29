@@ -6,10 +6,10 @@
   "station": "LFPG",
   "event_end_date": "2026-11-29T12:00:00Z",
   "hours_at_discovery": 49,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 9,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -534,6 +534,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-29T17:56:35.829Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 7.3,
+      "hrrr": 6.4,
+      "metar": 7,
+      "best": 7,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 7.3,
+          "gfs_seamless": 6.4,
+          "icon_seamless": 7.2
+        },
+        "mean": 7,
+        "spread": 0.6,
+        "gap": 0.9,
+        "llmEnhanced": false,
+        "membersMax": [
+          8.1,
+          6.3,
+          6.4,
+          6.6,
+          7.8,
+          8.1,
+          7.9,
+          7,
+          7.4,
+          8.4,
+          8.4,
+          8.2,
+          7.7,
+          7.6,
+          7.5,
+          8.1,
+          8.3,
+          7.7,
+          8.8,
+          8.5,
+          6.7,
+          7.8,
+          7.7,
+          6.6,
+          8.2,
+          7.2,
+          7.6,
+          7.6,
+          7.7,
+          7.4,
+          7.4,
+          7.5,
+          7.4,
+          7.7,
+          7.5,
+          6.8,
+          7.3,
+          6.9,
+          6.5,
+          7.2,
+          8.1,
+          8.3,
+          7.4,
+          9.1,
+          7.8,
+          7.3,
+          8.1,
+          7.9,
+          8.2,
+          7.5
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -592,6 +666,14 @@
       "top2_bucket": "7-8C",
       "top2_price": 0.425,
       "top2_sum": 0.64
+    },
+    {
+      "ts": "2026-11-29T17:56:35.829Z",
+      "top_bucket": "9-999C",
+      "top_price": 0.9995,
+      "top2_bucket": "0-1C",
+      "top2_price": 0.0005,
+      "top2_sum": 0.001
     }
   ],
   "all_outcomes": [
@@ -680,11 +762,11 @@
         5,
         5
       ],
-      "bid": 0.009,
-      "ask": 0.009,
-      "price": 0.009,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 3646
+      "volume": 4527
     },
     {
       "question": "Will the highest temperature in Paris be 6°C on November 29?",
@@ -693,11 +775,11 @@
         6,
         6
       ],
-      "bid": 0.0625,
-      "ask": 0.0625,
-      "price": 0.0625,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 6279
+      "volume": 8423
     },
     {
       "question": "Will the highest temperature in Paris be 7°C on November 29?",
@@ -706,11 +788,11 @@
         7,
         7
       ],
-      "bid": 0.215,
-      "ask": 0.215,
-      "price": 0.215,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 7907
+      "volume": 14254
     },
     {
       "question": "Will the highest temperature in Paris be 8°C on November 29?",
@@ -719,11 +801,11 @@
         8,
         8
       ],
-      "bid": 0.425,
-      "ask": 0.425,
-      "price": 0.425,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 7294
+      "volume": 13293
     },
     {
       "question": "Will the highest temperature in Paris be 9°C or higher on November 29?",
@@ -732,12 +814,13 @@
         9,
         999
       ],
-      "bid": 0.33,
-      "ask": 0.33,
-      "price": 0.33,
-      "spread": 0,
-      "volume": 12113
+      "bid": 0.9995,
+      "ask": 0.999,
+      "price": 0.9995,
+      "spread": -0.0005,
+      "volume": 19517
     }
   ],
-  "created_at": "2026-11-27T11:00:02.322Z"
+  "created_at": "2026-11-27T11:00:02.322Z",
+  "metar_max": 3
 }

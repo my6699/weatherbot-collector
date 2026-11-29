@@ -6,7 +6,7 @@
   "station": "KLGA",
   "event_end_date": "2026-11-29T12:00:00Z",
   "hours_at_discovery": 49,
-  "status": "open",
+  "status": "closed",
   "position": null,
   "positions": [],
   "actual_temp": null,
@@ -406,6 +406,80 @@
       "best": null,
       "best_source": null,
       "ens": null
+    },
+    {
+      "ts": "2026-11-29T17:56:25.480Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 54,
+      "hrrr": 56,
+      "metar": 57,
+      "best": 54.6,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 54,
+          "gfs_seamless": 56,
+          "icon_seamless": 54
+        },
+        "mean": 54.6,
+        "spread": 1.4,
+        "gap": 2,
+        "llmEnhanced": false,
+        "membersMax": [
+          53,
+          54,
+          53,
+          53,
+          53,
+          54,
+          53,
+          55,
+          55,
+          53,
+          54,
+          54,
+          54,
+          54,
+          55,
+          54,
+          55,
+          54,
+          53,
+          54,
+          53,
+          54,
+          55,
+          54,
+          54,
+          54,
+          55,
+          55,
+          54,
+          54,
+          54,
+          54,
+          56,
+          54,
+          54,
+          54,
+          54,
+          53,
+          54,
+          54,
+          55,
+          54,
+          54,
+          55,
+          54,
+          54,
+          55,
+          54,
+          55,
+          55
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -464,6 +538,14 @@
       "top2_bucket": "56-59F",
       "top2_price": 0.135,
       "top2_sum": 0.905
+    },
+    {
+      "ts": "2026-11-29T17:56:25.480Z",
+      "top_bucket": "56-57F",
+      "top_price": 0.595,
+      "top2_bucket": "56-59F",
+      "top2_price": 0.24,
+      "top2_sum": 0.835
     }
   ],
   "all_outcomes": [
@@ -487,11 +569,11 @@
         48,
         49
       ],
-      "bid": 0.007,
-      "ask": 0.007,
-      "price": 0.007,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 195
+      "volume": 1038
     },
     {
       "question": "Will the highest temperature in New York City be between 50-51°F on November 29?",
@@ -500,11 +582,11 @@
         50,
         51
       ],
-      "bid": 0.013,
-      "ask": 0.013,
-      "price": 0.013,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 246
+      "volume": 389
     },
     {
       "question": "Will the highest temperature in New York City be between 52-53°F on November 29?",
@@ -513,11 +595,11 @@
         52,
         53
       ],
-      "bid": 0.008,
-      "ask": 0.008,
-      "price": 0.008,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 275
+      "volume": 669
     },
     {
       "question": "Will the highest temperature in New York City be between 54-55°F on November 29?",
@@ -526,11 +608,11 @@
         54,
         55
       ],
-      "bid": 0.103,
-      "ask": 0.103,
-      "price": 0.103,
+      "bid": 0.034,
+      "ask": 0.034,
+      "price": 0.034,
       "spread": 0,
-      "volume": 1402
+      "volume": 2953
     },
     {
       "question": "Will the highest temperature in New York City be between 56-57°F on November 29?",
@@ -539,11 +621,11 @@
         56,
         57
       ],
-      "bid": 0.77,
-      "ask": 0.77,
-      "price": 0.77,
+      "bid": 0.595,
+      "ask": 0.595,
+      "price": 0.595,
       "spread": 0,
-      "volume": 1504
+      "volume": 2748
     },
     {
       "question": "Will the highest temperature in New York City be between 58-59°F on November 29?",
@@ -552,11 +634,11 @@
         58,
         59
       ],
-      "bid": 0.135,
-      "ask": 0.135,
-      "price": 0.135,
+      "bid": 0.24,
+      "ask": 0.24,
+      "price": 0.24,
       "spread": 0,
-      "volume": 1789
+      "volume": 2649
     },
     {
       "question": "Will the highest temperature in New York City be between 60-61°F on November 29?",
@@ -565,11 +647,11 @@
         60,
         61
       ],
-      "bid": 0.01,
-      "ask": 0.01,
-      "price": 0.01,
+      "bid": 0.0085,
+      "ask": 0.0085,
+      "price": 0.0085,
       "spread": 0,
-      "volume": 371
+      "volume": 490
     },
     {
       "question": "Will the highest temperature in New York City be between 62-63°F on November 29?",
@@ -578,11 +660,11 @@
         62,
         63
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0.0045,
+      "ask": 0.0045,
+      "price": 0.0045,
       "spread": 0,
-      "volume": 75
+      "volume": 262
     },
     {
       "question": "Will the highest temperature in New York City be between 64-65°F on November 29?",

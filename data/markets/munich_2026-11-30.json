@@ -51,13 +51,14 @@
       "forecast_src": "ensemble",
       "sigma": 1.15,
       "opened_at": "2026-11-29T01:22:06.308Z",
-      "status": "open",
-      "pnl": null,
-      "exit_price": null,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "closed",
+      "pnl": -18.82,
+      "exit_price": 0.09,
+      "close_reason": "stop_loss",
+      "closed_at": "2026-11-29T17:57:06.837Z",
       "stop_price": 0.12,
-      "forecast_change_streak": 0
+      "forecast_change_streak": 1,
+      "stop_pending": true
     }
   ],
   "actual_temp": null,
@@ -360,6 +361,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-29T17:56:37.431Z",
+      "horizon": "D+1",
+      "hours_left": 18.1,
+      "ecmwf": 2.9,
+      "hrrr": 0.9,
+      "metar": null,
+      "best": 1.9,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 2.9,
+          "gfs_seamless": 0.9,
+          "icon_seamless": 0.9
+        },
+        "mean": 1.9,
+        "spread": 1,
+        "gap": 2,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          2.7,
+          3.9,
+          3.4,
+          2.5,
+          1.8,
+          2.2,
+          2.9,
+          4.3,
+          3.2,
+          3.2,
+          2.4,
+          2.7,
+          2.8,
+          2.5,
+          1.5,
+          3.6,
+          2.6,
+          2.4,
+          2.1,
+          2.9,
+          2.5,
+          2,
+          2.2,
+          2,
+          2.2,
+          2.1,
+          2.4,
+          2.3,
+          3.3,
+          2,
+          2.2,
+          2.5,
+          3.8,
+          3.1,
+          2.6,
+          2.2,
+          2,
+          2.3,
+          3.2,
+          3.1,
+          1.8,
+          2.1,
+          3.4,
+          3.1,
+          2.8,
+          4.1,
+          3,
+          2.4,
+          2.9,
+          3.7
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -394,6 +470,14 @@
       "top2_bucket": "1-2C",
       "top2_price": 0.45,
       "top2_sum": 0.76
+    },
+    {
+      "ts": "2026-11-29T17:56:37.431Z",
+      "top_bucket": "2-2C",
+      "top_price": 0.465,
+      "top2_bucket": "1-2C",
+      "top2_price": 0.465,
+      "top2_sum": 0.845
     }
   ],
   "all_outcomes": [
@@ -417,9 +501,9 @@
         -2,
         -2
       ],
-      "bid": 0.0055,
-      "ask": 0.0055,
-      "price": 0.0055,
+      "bid": 0.004,
+      "ask": 0.004,
+      "price": 0.004,
       "spread": 0,
       "volume": 131
     },
@@ -430,11 +514,11 @@
         -1,
         -1
       ],
-      "bid": 0.0065,
-      "ask": 0.0065,
-      "price": 0.0065,
+      "bid": 0.005,
+      "ask": 0.005,
+      "price": 0.005,
       "spread": 0,
-      "volume": 274
+      "volume": 345
     },
     {
       "question": "Will the highest temperature in Munich be 0°C on November 30?",
@@ -443,11 +527,11 @@
         0,
         0
       ],
-      "bid": 0.0515,
-      "ask": 0.0515,
-      "price": 0.0515,
+      "bid": 0.0405,
+      "ask": 0.0405,
+      "price": 0.0405,
       "spread": 0,
-      "volume": 949
+      "volume": 1899
     },
     {
       "question": "Will the highest temperature in Munich be 1°C on November 30?",
@@ -456,11 +540,11 @@
         1,
         1
       ],
-      "bid": 0.31,
-      "ask": 0.31,
-      "price": 0.31,
+      "bid": 0.38,
+      "ask": 0.38,
+      "price": 0.38,
       "spread": 0,
-      "volume": 4305
+      "volume": 5394
     },
     {
       "question": "Will the highest temperature in Munich be 2°C on November 30?",
@@ -469,11 +553,11 @@
         2,
         2
       ],
-      "bid": 0.45,
-      "ask": 0.45,
-      "price": 0.45,
+      "bid": 0.465,
+      "ask": 0.465,
+      "price": 0.465,
       "spread": 0,
-      "volume": 1450
+      "volume": 2561
     },
     {
       "question": "Will the highest temperature in Munich be 3°C on November 30?",
@@ -482,11 +566,11 @@
         3,
         3
       ],
-      "bid": 0.175,
-      "ask": 0.175,
-      "price": 0.175,
+      "bid": 0.1,
+      "ask": 0.1,
+      "price": 0.1,
       "spread": 0,
-      "volume": 3417
+      "volume": 4789
     },
     {
       "question": "Will the highest temperature in Munich be 4°C on November 30?",
@@ -495,11 +579,11 @@
         4,
         4
       ],
-      "bid": 0.025,
-      "ask": 0.025,
-      "price": 0.025,
+      "bid": 0.0075,
+      "ask": 0.0075,
+      "price": 0.0075,
       "spread": 0,
-      "volume": 984
+      "volume": 1563
     },
     {
       "question": "Will the highest temperature in Munich be 5°C on November 30?",
@@ -508,11 +592,11 @@
         5,
         5
       ],
-      "bid": 0.0055,
-      "ask": 0.0055,
-      "price": 0.0055,
+      "bid": 0.0035,
+      "ask": 0.0035,
+      "price": 0.0035,
       "spread": 0,
-      "volume": 270
+      "volume": 312
     },
     {
       "question": "Will the highest temperature in Munich be 6°C on November 30?",

@@ -6,10 +6,10 @@
   "station": "LTAC",
   "event_end_date": "2026-11-29T12:00:00Z",
   "hours_at_discovery": 49,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 12,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -533,6 +533,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-29T17:56:41.337Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 10.1,
+      "hrrr": 11.3,
+      "metar": 6,
+      "best": 10.7,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 10.1,
+          "gfs_seamless": 11.3,
+          "icon_seamless": 11.4
+        },
+        "mean": 10.7,
+        "spread": 0.7,
+        "gap": 1.2,
+        "llmEnhanced": false,
+        "membersMax": [
+          10.9,
+          10.6,
+          10.4,
+          10.1,
+          10.7,
+          10,
+          9.6,
+          10.2,
+          9.4,
+          9.8,
+          10.3,
+          10.3,
+          10.4,
+          10.2,
+          9.7,
+          10.4,
+          10.7,
+          10.7,
+          10.2,
+          10.3,
+          9.9,
+          10.8,
+          9.7,
+          10.3,
+          9.8,
+          10.5,
+          11,
+          11.1,
+          10.4,
+          10,
+          10.5,
+          9.9,
+          10.5,
+          10.6,
+          10.2,
+          10.2,
+          10.3,
+          10.5,
+          9.8,
+          10.6,
+          10.4,
+          10.1,
+          10.2,
+          10.9,
+          10,
+          10.3,
+          10.6,
+          10.1,
+          10,
+          10.6
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -591,6 +665,14 @@
       "top2_bucket": "12-13C",
       "top2_price": 0.28,
       "top2_sum": 0.76
+    },
+    {
+      "ts": "2026-11-29T17:56:41.337Z",
+      "top_bucket": "12-12C",
+      "top_price": 0.9995,
+      "top2_bucket": "11-12C",
+      "top2_price": 0.9995,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -605,7 +687,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 125
+      "volume": 195
     },
     {
       "question": "Will the highest temperature in Ankara be 7°C on November 29?",
@@ -653,11 +735,11 @@
         10,
         10
       ],
-      "bid": 0.0325,
-      "ask": 0.0325,
-      "price": 0.0325,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 208
+      "volume": 1293
     },
     {
       "question": "Will the highest temperature in Ankara be 11°C on November 29?",
@@ -666,11 +748,11 @@
         11,
         11
       ],
-      "bid": 0.21,
-      "ask": 0.21,
-      "price": 0.21,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 733
+      "volume": 3319
     },
     {
       "question": "Will the highest temperature in Ankara be 12°C on November 29?",
@@ -679,11 +761,11 @@
         12,
         12
       ],
-      "bid": 0.48,
-      "ask": 0.48,
-      "price": 0.48,
-      "spread": 0,
-      "volume": 958
+      "bid": 0.9995,
+      "ask": 0.999,
+      "price": 0.9995,
+      "spread": -0.0005,
+      "volume": 2746
     },
     {
       "question": "Will the highest temperature in Ankara be 13°C on November 29?",
@@ -692,11 +774,11 @@
         13,
         13
       ],
-      "bid": 0.28,
-      "ask": 0.28,
-      "price": 0.28,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 964
+      "volume": 1841
     },
     {
       "question": "Will the highest temperature in Ankara be 14°C on November 29?",
@@ -705,11 +787,11 @@
         14,
         14
       ],
-      "bid": 0.0255,
-      "ask": 0.0255,
-      "price": 0.0255,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 888
+      "volume": 2302
     },
     {
       "question": "Will the highest temperature in Ankara be 15°C on November 29?",
@@ -722,7 +804,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 270
+      "volume": 290
     },
     {
       "question": "Will the highest temperature in Ankara be 16°C or higher on November 29?",
@@ -738,5 +820,6 @@
       "volume": 111
     }
   ],
-  "created_at": "2026-11-27T11:00:06.100Z"
+  "created_at": "2026-11-27T11:00:06.100Z",
+  "metar_max": 2
 }

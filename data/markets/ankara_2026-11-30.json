@@ -7,8 +7,58 @@
   "event_end_date": "2026-11-30T12:00:00Z",
   "hours_at_discovery": 48.1,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "7412141",
+    "question": "Will the highest temperature in Ankara be 4°C on November 30?",
+    "bucket_low": 4,
+    "bucket_high": 4,
+    "entry_price": 0.14,
+    "bid_at_entry": 0.13,
+    "spread": 0.01,
+    "shares": 285.71,
+    "cost": 40,
+    "p": 0.4,
+    "ev": 1.8571,
+    "edge": 0.1168,
+    "kelly": 0.0766,
+    "forecast_temp": 5.38,
+    "forecast_src": "ensemble",
+    "sigma": 1.15,
+    "opened_at": "2026-11-29T17:56:41.337Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.104
+  },
+  "positions": [
+    {
+      "market_id": "7412141",
+      "question": "Will the highest temperature in Ankara be 4°C on November 30?",
+      "bucket_low": 4,
+      "bucket_high": 4,
+      "entry_price": 0.14,
+      "bid_at_entry": 0.13,
+      "spread": 0.01,
+      "shares": 285.71,
+      "cost": 40,
+      "p": 0.4,
+      "ev": 1.8571,
+      "edge": 0.1168,
+      "kelly": 0.0766,
+      "forecast_temp": 5.38,
+      "forecast_src": "ensemble",
+      "sigma": 1.15,
+      "opened_at": "2026-11-29T17:56:41.337Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.104
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -309,6 +359,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-29T17:56:41.337Z",
+      "horizon": "D+1",
+      "hours_left": 18.1,
+      "ecmwf": 4.8,
+      "hrrr": 5.1,
+      "metar": null,
+      "best": 5,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 4.8,
+          "gfs_seamless": 5.1,
+          "icon_seamless": 5.2
+        },
+        "mean": 5,
+        "spread": 0.2,
+        "gap": 0.3,
+        "llmEnhanced": false,
+        "membersMax": [
+          4.8,
+          5.1,
+          3.7,
+          3.3,
+          5.2,
+          4,
+          5.6,
+          4,
+          5,
+          5,
+          4.4,
+          5,
+          5,
+          2.8,
+          3.7,
+          4.5,
+          4.8,
+          4.6,
+          4.7,
+          4.8,
+          5.1,
+          5,
+          3,
+          4.1,
+          5,
+          4.3,
+          5.3,
+          4.3,
+          4.1,
+          4.7,
+          4.3,
+          4.3,
+          4.5,
+          4.7,
+          5.5,
+          4,
+          5.2,
+          4.5,
+          4.8,
+          3.8,
+          5.5,
+          4.7,
+          4.2,
+          3.4,
+          4.3,
+          5,
+          4.2,
+          5.3,
+          3.9,
+          4.8
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -343,6 +467,14 @@
       "top2_bucket": "5-6C",
       "top2_price": 0.325,
       "top2_sum": 0.735
+    },
+    {
+      "ts": "2026-11-29T17:56:41.337Z",
+      "top_bucket": "5-5C",
+      "top_price": 0.45,
+      "top2_bucket": "5-6C",
+      "top2_price": 0.355,
+      "top2_sum": 0.805
     }
   ],
   "all_outcomes": [
@@ -353,11 +485,11 @@
         -999,
         1
       ],
-      "bid": 0.0045,
-      "ask": 0.0045,
-      "price": 0.0045,
+      "bid": 0.007,
+      "ask": 0.007,
+      "price": 0.007,
       "spread": 0,
-      "volume": 122
+      "volume": 160
     },
     {
       "question": "Will the highest temperature in Ankara be 2°C on November 30?",
@@ -366,11 +498,11 @@
         2,
         2
       ],
-      "bid": 0.011,
-      "ask": 0.011,
-      "price": 0.011,
+      "bid": 0.005,
+      "ask": 0.005,
+      "price": 0.005,
       "spread": 0,
-      "volume": 37
+      "volume": 100
     },
     {
       "question": "Will the highest temperature in Ankara be 3°C on November 30?",
@@ -379,11 +511,11 @@
         3,
         3
       ],
-      "bid": 0.025,
-      "ask": 0.025,
-      "price": 0.025,
+      "bid": 0.0195,
+      "ask": 0.0195,
+      "price": 0.0195,
       "spread": 0,
-      "volume": 23
+      "volume": 70
     },
     {
       "question": "Will the highest temperature in Ankara be 4°C on November 30?",
@@ -392,11 +524,11 @@
         4,
         4
       ],
-      "bid": 0.15,
-      "ask": 0.15,
-      "price": 0.15,
+      "bid": 0.135,
+      "ask": 0.135,
+      "price": 0.135,
       "spread": 0,
-      "volume": 629
+      "volume": 677
     },
     {
       "question": "Will the highest temperature in Ankara be 5°C on November 30?",
@@ -405,11 +537,11 @@
         5,
         5
       ],
-      "bid": 0.41,
-      "ask": 0.41,
-      "price": 0.41,
+      "bid": 0.45,
+      "ask": 0.45,
+      "price": 0.45,
       "spread": 0,
-      "volume": 101
+      "volume": 254
     },
     {
       "question": "Will the highest temperature in Ankara be 6°C on November 30?",
@@ -418,11 +550,11 @@
         6,
         6
       ],
-      "bid": 0.325,
-      "ask": 0.325,
-      "price": 0.325,
+      "bid": 0.355,
+      "ask": 0.355,
+      "price": 0.355,
       "spread": 0,
-      "volume": 634
+      "volume": 688
     },
     {
       "question": "Will the highest temperature in Ankara be 7°C on November 30?",
@@ -431,11 +563,11 @@
         7,
         7
       ],
-      "bid": 0.085,
-      "ask": 0.085,
-      "price": 0.085,
+      "bid": 0.06,
+      "ask": 0.06,
+      "price": 0.06,
       "spread": 0,
-      "volume": 97
+      "volume": 173
     },
     {
       "question": "Will the highest temperature in Ankara be 8°C on November 30?",
@@ -444,11 +576,11 @@
         8,
         8
       ],
-      "bid": 0.0185,
-      "ask": 0.0185,
-      "price": 0.0185,
+      "bid": 0.0125,
+      "ask": 0.0125,
+      "price": 0.0125,
       "spread": 0,
-      "volume": 17
+      "volume": 53
     },
     {
       "question": "Will the highest temperature in Ankara be 9°C on November 30?",
@@ -457,9 +589,9 @@
         9,
         9
       ],
-      "bid": 0.005,
-      "ask": 0.005,
-      "price": 0.005,
+      "bid": 0.004,
+      "ask": 0.004,
+      "price": 0.004,
       "spread": 0,
       "volume": 219
     },
