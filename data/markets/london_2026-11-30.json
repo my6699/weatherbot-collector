@@ -6,10 +6,10 @@
   "station": "EGLC",
   "event_end_date": "2026-11-30T12:00:00Z",
   "hours_at_discovery": 48.1,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 14,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -530,6 +530,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-30T23:27:06.299Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 13.3,
+      "hrrr": 12.5,
+      "metar": 11,
+      "best": 13,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 13.3,
+          "gfs_seamless": 12.5,
+          "icon_seamless": 13.2
+        },
+        "mean": 13,
+        "spread": 0.5,
+        "gap": 0.8,
+        "llmEnhanced": false,
+        "membersMax": [
+          13.5,
+          13.4,
+          13.1,
+          13.2,
+          13.1,
+          13.4,
+          13.1,
+          13.3,
+          13.3,
+          13.5,
+          13.2,
+          13.2,
+          13.1,
+          13.1,
+          13.2,
+          13.6,
+          13.3,
+          13.3,
+          13.4,
+          13.2,
+          13.2,
+          13.2,
+          13.1,
+          13.2,
+          13.2,
+          13.6,
+          13.7,
+          13.1,
+          13.5,
+          13.3,
+          13.7,
+          13,
+          13.3,
+          13.1,
+          13.5,
+          13.3,
+          13.3,
+          12.9,
+          13.4,
+          13.8,
+          13.4,
+          13.6,
+          13.5,
+          13.6,
+          13.3,
+          13.8,
+          13.4,
+          13.4,
+          13.5,
+          13.4
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -588,6 +662,14 @@
       "top2_bucket": "13-14C",
       "top2_price": 0.595,
       "top2_sum": 0.985
+    },
+    {
+      "ts": "2026-11-30T23:27:06.299Z",
+      "top_bucket": "14-14C",
+      "top_price": 0.9995,
+      "top2_bucket": "13-14C",
+      "top2_price": 0.9995,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -676,11 +758,11 @@
         12,
         12
       ],
-      "bid": 0.015,
-      "ask": 0.015,
-      "price": 0.015,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1726
+      "volume": 3076
     },
     {
       "question": "Will the highest temperature in London be 13°C on November 30?",
@@ -689,11 +771,11 @@
         13,
         13
       ],
-      "bid": 0.39,
-      "ask": 0.39,
-      "price": 0.39,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 5100
+      "volume": 8704
     },
     {
       "question": "Will the highest temperature in London be 14°C on November 30?",
@@ -702,11 +784,11 @@
         14,
         14
       ],
-      "bid": 0.595,
-      "ask": 0.595,
-      "price": 0.595,
-      "spread": 0,
-      "volume": 3605
+      "bid": 0.9995,
+      "ask": 0.999,
+      "price": 0.9995,
+      "spread": -0.0005,
+      "volume": 6105
     },
     {
       "question": "Will the highest temperature in London be 15°C on November 30?",
@@ -715,11 +797,11 @@
         15,
         15
       ],
-      "bid": 0.028,
-      "ask": 0.028,
-      "price": 0.028,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 2092
+      "volume": 3642
     },
     {
       "question": "Will the highest temperature in London be 16°C or higher on November 30?",
@@ -735,5 +817,6 @@
       "volume": 553
     }
   ],
-  "created_at": "2026-11-28T11:56:12.884Z"
+  "created_at": "2026-11-28T11:56:12.884Z",
+  "metar_max": 8
 }

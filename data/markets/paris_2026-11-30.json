@@ -6,10 +6,10 @@
   "station": "LFPG",
   "event_end_date": "2026-11-30T12:00:00Z",
   "hours_at_discovery": 48.1,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 7,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -537,6 +537,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-30T23:27:08.737Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 4,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -595,6 +606,14 @@
       "top2_bucket": "6-7C",
       "top2_price": 0.68,
       "top2_sum": 0.6805
+    },
+    {
+      "ts": "2026-11-30T23:27:08.737Z",
+      "top_bucket": "7-7C",
+      "top_price": 1,
+      "top2_bucket": "6-7C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -605,9 +624,9 @@
         -999,
         -2
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 140
     },
@@ -618,9 +637,9 @@
         -1,
         -1
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 100
     },
@@ -631,9 +650,9 @@
         0,
         0
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 291
     },
@@ -644,9 +663,9 @@
         1,
         1
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 285
     },
@@ -657,9 +676,9 @@
         2,
         2
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 360
     },
@@ -670,9 +689,9 @@
         3,
         3
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 308
     },
@@ -683,9 +702,9 @@
         4,
         4
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 2754
     },
@@ -696,11 +715,11 @@
         5,
         5
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 8737
+      "volume": 8794
     },
     {
       "question": "Will the highest temperature in Paris be 6°C on November 30?",
@@ -709,11 +728,11 @@
         6,
         6
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 7035
+      "volume": 7675
     },
     {
       "question": "Will the highest temperature in Paris be 7°C on November 30?",
@@ -722,11 +741,11 @@
         7,
         7
       ],
-      "bid": 0.68,
-      "ask": 0.68,
-      "price": 0.68,
-      "spread": 0,
-      "volume": 9606
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 16409
     },
     {
       "question": "Will the highest temperature in Paris be 8°C or higher on November 30?",
@@ -735,12 +754,13 @@
         8,
         999
       ],
-      "bid": 0.315,
-      "ask": 0.315,
-      "price": 0.315,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 8561
+      "volume": 12509
     }
   ],
-  "created_at": "2026-11-28T11:56:14.871Z"
+  "created_at": "2026-11-28T11:56:14.871Z",
+  "metar_max": 6
 }

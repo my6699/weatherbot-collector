@@ -6,10 +6,10 @@
   "station": "KLGA",
   "event_end_date": "2026-11-30T12:00:00Z",
   "hours_at_discovery": 48.1,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 58.5,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -405,6 +405,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-30T23:26:59.905Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 62,
+      "hrrr": 59,
+      "metar": 51,
+      "best": 60.5,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 62,
+          "gfs_seamless": 59,
+          "icon_seamless": 59
+        },
+        "mean": 60.5,
+        "spread": 1.5,
+        "gap": 3,
+        "llmEnhanced": false,
+        "membersMax": [
+          60,
+          63,
+          61,
+          61,
+          62,
+          61,
+          60,
+          62,
+          61,
+          63,
+          62,
+          61,
+          62,
+          62,
+          62,
+          63,
+          63,
+          62,
+          62,
+          62,
+          61,
+          62,
+          63,
+          62,
+          63,
+          62,
+          62,
+          63,
+          61,
+          62,
+          62,
+          63,
+          63,
+          62,
+          63,
+          62,
+          63,
+          63,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          63,
+          63,
+          63,
+          62,
+          63,
+          62
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -463,6 +537,14 @@
       "top2_bucket": "58-61F",
       "top2_price": 0.625,
       "top2_sum": 0.83
+    },
+    {
+      "ts": "2026-11-30T23:26:59.905Z",
+      "top_bucket": "58-59F",
+      "top_price": 0.9995,
+      "top2_bucket": "56-59F",
+      "top2_price": 0.9995,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -538,11 +620,11 @@
         56,
         57
       ],
-      "bid": 0.021,
-      "ask": 0.021,
-      "price": 0.021,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 647
+      "volume": 8684
     },
     {
       "question": "Will the highest temperature in New York City be between 58-59°F on November 30?",
@@ -551,11 +633,11 @@
         58,
         59
       ],
-      "bid": 0.205,
-      "ask": 0.205,
-      "price": 0.205,
-      "spread": 0,
-      "volume": 2565
+      "bid": 0.9995,
+      "ask": 0.999,
+      "price": 0.9995,
+      "spread": -0.0005,
+      "volume": 5308
     },
     {
       "question": "Will the highest temperature in New York City be between 60-61°F on November 30?",
@@ -564,11 +646,11 @@
         60,
         61
       ],
-      "bid": 0.625,
-      "ask": 0.625,
-      "price": 0.625,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1775
+      "volume": 3107
     },
     {
       "question": "Will the highest temperature in New York City be between 62-63°F on November 30?",
@@ -577,11 +659,11 @@
         62,
         63
       ],
-      "bid": 0.165,
-      "ask": 0.165,
-      "price": 0.165,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1568
+      "volume": 4309
     },
     {
       "question": "Will the highest temperature in New York City be between 64-65°F on November 30?",
@@ -590,11 +672,11 @@
         64,
         65
       ],
-      "bid": 0.016,
-      "ask": 0.016,
-      "price": 0.016,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 578
+      "volume": 1289
     },
     {
       "question": "Will the highest temperature in New York City be 66°F or higher on November 30?",

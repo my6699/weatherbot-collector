@@ -6,7 +6,7 @@
   "station": "WSSS",
   "event_end_date": "2026-11-30T12:00:00Z",
   "hours_at_discovery": 48.1,
-  "status": "open",
+  "status": "resolved",
   "position": {
     "market_id": "7412248",
     "question": "Will the highest temperature in Singapore be 29°C on November 30?",
@@ -58,10 +58,11 @@
       "closed_at": "2026-11-30T09:56:14.895Z",
       "stop_price": 0.13,
       "trailing_activated": true,
-      "forecast_change_streak": 0
+      "forecast_change_streak": 0,
+      "resolved_hit": false
     }
   ],
-  "actual_temp": null,
+  "actual_temp": 28,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -588,6 +589,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-30T23:27:15.672Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 27,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -646,6 +658,14 @@
       "top2_bucket": "28-29C",
       "top2_price": 0.026,
       "top2_sum": 0.9905
+    },
+    {
+      "ts": "2026-11-30T23:27:15.672Z",
+      "top_bucket": "28-28C",
+      "top_price": 1,
+      "top2_bucket": "27-28C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -656,9 +676,9 @@
         -999,
         26
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 115
     },
@@ -669,9 +689,9 @@
         27,
         27
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 191
     },
@@ -682,11 +702,11 @@
         28,
         28
       ],
-      "bid": 0.9645,
-      "ask": 0.9645,
-      "price": 0.9645,
-      "spread": 0,
-      "volume": 4522
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 5711
     },
     {
       "question": "Will the highest temperature in Singapore be 29°C on November 30?",
@@ -695,11 +715,11 @@
         29,
         29
       ],
-      "bid": 0.026,
-      "ask": 0.026,
-      "price": 0.026,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 2717
+      "volume": 3826
     },
     {
       "question": "Will the highest temperature in Singapore be 30°C on November 30?",
@@ -708,11 +728,11 @@
         30,
         30
       ],
-      "bid": 0.005,
-      "ask": 0.005,
-      "price": 0.005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 2684
+      "volume": 2972
     },
     {
       "question": "Will the highest temperature in Singapore be 31°C on November 30?",
@@ -721,11 +741,11 @@
         31,
         31
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 5187
+      "volume": 5761
     },
     {
       "question": "Will the highest temperature in Singapore be 32°C on November 30?",
@@ -734,11 +754,11 @@
         32,
         32
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 2062
+      "volume": 2082
     },
     {
       "question": "Will the highest temperature in Singapore be 33°C on November 30?",
@@ -747,11 +767,11 @@
         33,
         33
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 641
+      "volume": 652
     },
     {
       "question": "Will the highest temperature in Singapore be 34°C on November 30?",
@@ -760,9 +780,9 @@
         34,
         34
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 236
     },
@@ -773,9 +793,9 @@
         35,
         35
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 105
     },
@@ -786,12 +806,13 @@
         36,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 55
     }
   ],
-  "created_at": "2026-11-28T11:56:22.868Z"
+  "created_at": "2026-11-28T11:56:22.868Z",
+  "metar_max": 27
 }

@@ -6,10 +6,10 @@
   "station": "VILK",
   "event_end_date": "2026-11-30T12:00:00Z",
   "hours_at_discovery": 48.1,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 25,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -535,6 +535,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-30T23:27:16.610Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 13,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -593,6 +604,14 @@
       "top2_bucket": "25-26C",
       "top2_price": 0.0105,
       "top2_sum": 1
+    },
+    {
+      "ts": "2026-11-30T23:27:16.610Z",
+      "top_bucket": "25-25C",
+      "top_price": 1,
+      "top2_bucket": "24-25C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -603,9 +622,9 @@
         -999,
         20
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 60
     },
@@ -616,9 +635,9 @@
         21,
         21
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 85
     },
@@ -629,9 +648,9 @@
         22,
         22
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 40
     },
@@ -642,9 +661,9 @@
         23,
         23
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1013
     },
@@ -655,11 +674,11 @@
         24,
         24
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6197
+      "volume": 6397
     },
     {
       "question": "Will the highest temperature in Lucknow be 25°C on November 30?",
@@ -668,11 +687,11 @@
         25,
         25
       ],
-      "bid": 0.9895,
-      "ask": 0.9895,
-      "price": 0.9895,
-      "spread": 0,
-      "volume": 6366
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 7697
     },
     {
       "question": "Will the highest temperature in Lucknow be 26°C on November 30?",
@@ -681,11 +700,11 @@
         26,
         26
       ],
-      "bid": 0.0105,
-      "ask": 0.0105,
-      "price": 0.0105,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 2718
+      "volume": 3083
     },
     {
       "question": "Will the highest temperature in Lucknow be 27°C on November 30?",
@@ -694,9 +713,9 @@
         27,
         27
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 775
     },
@@ -707,9 +726,9 @@
         28,
         28
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 20
     },
@@ -720,9 +739,9 @@
         29,
         29
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 115
     },
@@ -733,12 +752,13 @@
         30,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 85
     }
   ],
-  "created_at": "2026-11-28T11:56:23.849Z"
+  "created_at": "2026-11-28T11:56:23.849Z",
+  "metar_max": 15
 }
