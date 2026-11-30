@@ -56,7 +56,8 @@
       "exit_price": null,
       "close_reason": null,
       "closed_at": null,
-      "stop_price": 0.08
+      "stop_price": 0.08,
+      "forecast_change_streak": 0
     }
   ],
   "actual_temp": null,
@@ -284,6 +285,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-30T09:56:17.343Z",
+      "horizon": "D+1",
+      "hours_left": 26.1,
+      "ecmwf": 22.7,
+      "hrrr": 20.9,
+      "metar": null,
+      "best": 21.8,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 22.7,
+          "gfs_seamless": 20.9,
+          "icon_seamless": 21.1
+        },
+        "mean": 21.8,
+        "spread": 0.9,
+        "gap": 1.8,
+        "llmEnhanced": false,
+        "membersMax": [
+          22.3,
+          22.5,
+          21.8,
+          22.2,
+          22.2,
+          22.4,
+          22,
+          21.4,
+          22.3,
+          21.8,
+          21.1,
+          22.7,
+          21.9,
+          22.3,
+          22.2,
+          21.6,
+          22.6,
+          22.1,
+          21.2,
+          21.5,
+          22.1,
+          23.5,
+          21.3,
+          22.2,
+          21.9,
+          22.5,
+          21.7,
+          21.6,
+          22.1,
+          22.4,
+          22.5,
+          21.6,
+          22.3,
+          21.5,
+          21.6,
+          21.6,
+          22.3,
+          22.4,
+          22,
+          21.8,
+          21.2,
+          21.6,
+          22,
+          21.7,
+          22.3,
+          21.5,
+          21.8,
+          21.6,
+          22.7,
+          22.4
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -310,6 +385,14 @@
       "top2_bucket": "22-23C",
       "top2_price": 0.32,
       "top2_sum": 0.845
+    },
+    {
+      "ts": "2026-11-30T09:56:17.343Z",
+      "top_bucket": "22-22C",
+      "top_price": 0.56,
+      "top2_bucket": "22-23C",
+      "top2_price": 0.255,
+      "top2_sum": 0.815
     }
   ],
   "all_outcomes": [
@@ -359,11 +442,11 @@
         19,
         19
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0015,
+      "ask": 0.0015,
+      "price": 0.0015,
       "spread": 0,
-      "volume": 592
+      "volume": 691
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 20°C on December 1?",
@@ -372,11 +455,11 @@
         20,
         20
       ],
-      "bid": 0.0175,
-      "ask": 0.0175,
-      "price": 0.0175,
+      "bid": 0.01,
+      "ask": 0.01,
+      "price": 0.01,
       "spread": 0,
-      "volume": 803
+      "volume": 903
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 21°C on December 1?",
@@ -385,11 +468,11 @@
         21,
         21
       ],
-      "bid": 0.115,
-      "ask": 0.115,
-      "price": 0.115,
+      "bid": 0.15,
+      "ask": 0.15,
+      "price": 0.15,
       "spread": 0,
-      "volume": 2519
+      "volume": 3205
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 22°C on December 1?",
@@ -398,11 +481,11 @@
         22,
         22
       ],
-      "bid": 0.525,
-      "ask": 0.525,
-      "price": 0.525,
+      "bid": 0.56,
+      "ask": 0.56,
+      "price": 0.56,
       "spread": 0,
-      "volume": 2279
+      "volume": 2734
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 23°C on December 1?",
@@ -411,11 +494,11 @@
         23,
         23
       ],
-      "bid": 0.32,
-      "ask": 0.32,
-      "price": 0.32,
+      "bid": 0.255,
+      "ask": 0.255,
+      "price": 0.255,
       "spread": 0,
-      "volume": 2395
+      "volume": 3295
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 24°C on December 1?",
@@ -424,11 +507,11 @@
         24,
         24
       ],
-      "bid": 0.0305,
-      "ask": 0.0305,
-      "price": 0.0305,
+      "bid": 0.0195,
+      "ask": 0.0195,
+      "price": 0.0195,
       "spread": 0,
-      "volume": 1164
+      "volume": 1357
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 25°C on December 1?",
