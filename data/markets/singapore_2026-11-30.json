@@ -56,7 +56,9 @@
       "exit_price": null,
       "close_reason": null,
       "closed_at": null,
-      "stop_price": 0.096
+      "stop_price": 0.13,
+      "trailing_activated": true,
+      "forecast_change_streak": 0
     }
   ],
   "actual_temp": null,
@@ -436,6 +438,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-11-30T00:26:28.553Z",
+      "horizon": "D+0",
+      "hours_left": 11.6,
+      "ecmwf": 30.2,
+      "hrrr": 30.4,
+      "metar": 26,
+      "best": 30,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 30.2,
+          "gfs_seamless": 30.4,
+          "icon_seamless": 28.8
+        },
+        "mean": 30,
+        "spread": 1.2,
+        "gap": 0.2,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          28.3,
+          27.1,
+          30.4,
+          29.8,
+          27.3,
+          27.1,
+          27.8,
+          29.1,
+          29.2,
+          31.1,
+          27.9,
+          28.9,
+          28.6,
+          28.7,
+          28.6,
+          28.3,
+          30,
+          28.3,
+          28.3,
+          29.5,
+          26.5,
+          28.1,
+          28.5,
+          29.2,
+          26.9,
+          28.4,
+          28.1,
+          30.5,
+          28.8,
+          29.2,
+          27.3,
+          30.8,
+          29.6,
+          29.5,
+          26.8,
+          27.5,
+          26.9,
+          28.8,
+          29.5,
+          28.2,
+          28.5,
+          27,
+          28.8,
+          27.6,
+          29.4,
+          28.9,
+          30,
+          29.7,
+          28.5,
+          29.6
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -478,6 +555,14 @@
       "top2_bucket": "30-31C",
       "top2_price": 0.37,
       "top2_sum": 0.745
+    },
+    {
+      "ts": "2026-11-30T00:26:28.553Z",
+      "top_bucket": "30-30C",
+      "top_price": 0.435,
+      "top2_bucket": "29-30C",
+      "top2_price": 0.435,
+      "top2_sum": 0.735
     }
   ],
   "all_outcomes": [
@@ -514,11 +599,11 @@
         28,
         28
       ],
-      "bid": 0.0095,
-      "ask": 0.0095,
-      "price": 0.0095,
+      "bid": 0.074,
+      "ask": 0.074,
+      "price": 0.074,
       "spread": 0,
-      "volume": 235
+      "volume": 490
     },
     {
       "question": "Will the highest temperature in Singapore be 29°C on November 30?",
@@ -527,11 +612,11 @@
         29,
         29
       ],
-      "bid": 0.115,
-      "ask": 0.115,
-      "price": 0.115,
+      "bid": 0.3,
+      "ask": 0.3,
+      "price": 0.3,
       "spread": 0,
-      "volume": 851
+      "volume": 1455
     },
     {
       "question": "Will the highest temperature in Singapore be 30°C on November 30?",
@@ -540,11 +625,11 @@
         30,
         30
       ],
-      "bid": 0.375,
-      "ask": 0.375,
-      "price": 0.375,
+      "bid": 0.435,
+      "ask": 0.435,
+      "price": 0.435,
       "spread": 0,
-      "volume": 805
+      "volume": 972
     },
     {
       "question": "Will the highest temperature in Singapore be 31°C on November 30?",
@@ -553,11 +638,11 @@
         31,
         31
       ],
-      "bid": 0.37,
-      "ask": 0.37,
-      "price": 0.37,
+      "bid": 0.205,
+      "ask": 0.205,
+      "price": 0.205,
       "spread": 0,
-      "volume": 1357
+      "volume": 1874
     },
     {
       "question": "Will the highest temperature in Singapore be 32°C on November 30?",
@@ -566,11 +651,11 @@
         32,
         32
       ],
-      "bid": 0.125,
-      "ask": 0.125,
-      "price": 0.125,
+      "bid": 0.0355,
+      "ask": 0.0355,
+      "price": 0.0355,
       "spread": 0,
-      "volume": 627
+      "volume": 913
     },
     {
       "question": "Will the highest temperature in Singapore be 33°C on November 30?",
@@ -579,11 +664,11 @@
         33,
         33
       ],
-      "bid": 0.021,
-      "ask": 0.021,
-      "price": 0.021,
+      "bid": 0.01,
+      "ask": 0.01,
+      "price": 0.01,
       "spread": 0,
-      "volume": 121
+      "volume": 323
     },
     {
       "question": "Will the highest temperature in Singapore be 34°C on November 30?",
