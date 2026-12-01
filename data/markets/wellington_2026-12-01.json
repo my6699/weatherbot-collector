@@ -6,10 +6,10 @@
   "station": "NZWN",
   "event_end_date": "2026-12-01T12:00:00Z",
   "hours_at_discovery": 51,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 21,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -383,6 +383,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-01T16:14:46.223Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 9,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -425,6 +436,14 @@
       "top2_bucket": "20-21C",
       "top2_price": 0.31,
       "top2_sum": 0.88
+    },
+    {
+      "ts": "2026-12-01T16:14:46.223Z",
+      "top_bucket": "21-21C",
+      "top_price": 1,
+      "top2_bucket": "20-21C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -435,9 +454,9 @@
         -999,
         14
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 85
     },
@@ -448,9 +467,9 @@
         15,
         15
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 35
     },
@@ -461,9 +480,9 @@
         16,
         16
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 85
     },
@@ -474,9 +493,9 @@
         17,
         17
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 615
     },
@@ -487,11 +506,11 @@
         18,
         18
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 3160
+      "volume": 3243
     },
     {
       "question": "Will the highest temperature in Wellington be 19°C on December 1?",
@@ -500,11 +519,11 @@
         19,
         19
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6326
+      "volume": 6499
     },
     {
       "question": "Will the highest temperature in Wellington be 20°C on December 1?",
@@ -513,11 +532,11 @@
         20,
         20
       ],
-      "bid": 0.57,
-      "ask": 0.57,
-      "price": 0.57,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 3609
+      "volume": 7014
     },
     {
       "question": "Will the highest temperature in Wellington be 21°C on December 1?",
@@ -526,11 +545,11 @@
         21,
         21
       ],
-      "bid": 0.31,
-      "ask": 0.31,
-      "price": 0.31,
-      "spread": 0,
-      "volume": 4249
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 9046
     },
     {
       "question": "Will the highest temperature in Wellington be 22°C on December 1?",
@@ -539,11 +558,11 @@
         22,
         22
       ],
-      "bid": 0.0185,
-      "ask": 0.0185,
-      "price": 0.0185,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 3334
+      "volume": 4515
     },
     {
       "question": "Will the highest temperature in Wellington be 23°C on December 1?",
@@ -552,11 +571,11 @@
         23,
         23
       ],
-      "bid": 0.006,
-      "ask": 0.006,
-      "price": 0.006,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1567
+      "volume": 1863
     },
     {
       "question": "Will the highest temperature in Wellington be 24°C or higher on December 1?",
@@ -565,12 +584,13 @@
         24,
         999
       ],
-      "bid": 0.0015,
-      "ask": 0.0015,
-      "price": 0.0015,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1575
+      "volume": 1962
     }
   ],
-  "created_at": "2026-11-29T08:57:31.305Z"
+  "created_at": "2026-11-29T08:57:31.305Z",
+  "metar_max": 21
 }

@@ -6,7 +6,7 @@
   "station": "KSEA",
   "event_end_date": "2026-12-01T12:00:00Z",
   "hours_at_discovery": 42.1,
-  "status": "open",
+  "status": "closed",
   "position": null,
   "positions": [],
   "actual_temp": null,
@@ -308,6 +308,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-01T16:13:45.598Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 48,
+      "hrrr": 49,
+      "metar": 47,
+      "best": 48.7,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 48,
+          "gfs_seamless": 49,
+          "icon_seamless": 50
+        },
+        "mean": 48.7,
+        "spread": 1.3,
+        "gap": 1,
+        "llmEnhanced": false,
+        "membersMax": [
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          47,
+          46,
+          48,
+          47,
+          48,
+          47,
+          48,
+          48,
+          49,
+          48,
+          48,
+          47,
+          47,
+          49,
+          47,
+          48,
+          47,
+          48,
+          48,
+          48,
+          48,
+          47,
+          48,
+          48,
+          47,
+          48,
+          48,
+          47,
+          49,
+          47,
+          48,
+          49,
+          48,
+          49,
+          47,
+          46,
+          46,
+          47,
+          48,
+          47,
+          48,
+          48,
+          48,
+          48
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -342,6 +416,14 @@
       "top2_bucket": "50-53F",
       "top2_price": 0.19,
       "top2_sum": 0.855
+    },
+    {
+      "ts": "2026-12-01T16:13:45.598Z",
+      "top_bucket": "50-51F",
+      "top_price": 0.87,
+      "top2_bucket": "50-53F",
+      "top2_price": 0.14,
+      "top2_sum": 1.01
     }
   ],
   "all_outcomes": [
@@ -365,11 +447,11 @@
         40,
         41
       ],
-      "bid": 0.007,
-      "ask": 0.007,
-      "price": 0.007,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 83
+      "volume": 111
     },
     {
       "question": "Will the highest temperature in Seattle be between 42-43°F on December 1?",
@@ -378,11 +460,11 @@
         42,
         43
       ],
-      "bid": 0.0045,
-      "ask": 0.0045,
-      "price": 0.0045,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 90
+      "volume": 115
     },
     {
       "question": "Will the highest temperature in Seattle be between 44-45°F on December 1?",
@@ -391,11 +473,11 @@
         44,
         45
       ],
-      "bid": 0.007,
-      "ask": 0.007,
-      "price": 0.007,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 121
+      "volume": 183
     },
     {
       "question": "Will the highest temperature in Seattle be between 46-47°F on December 1?",
@@ -404,11 +486,11 @@
         46,
         47
       ],
-      "bid": 0.009,
-      "ask": 0.009,
-      "price": 0.009,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 83
+      "volume": 203
     },
     {
       "question": "Will the highest temperature in Seattle be between 48-49°F on December 1?",
@@ -417,11 +499,11 @@
         48,
         49
       ],
-      "bid": 0.125,
-      "ask": 0.125,
-      "price": 0.125,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 346
+      "volume": 2645
     },
     {
       "question": "Will the highest temperature in Seattle be between 50-51°F on December 1?",
@@ -430,11 +512,11 @@
         50,
         51
       ],
-      "bid": 0.665,
-      "ask": 0.665,
-      "price": 0.665,
+      "bid": 0.87,
+      "ask": 0.87,
+      "price": 0.87,
       "spread": 0,
-      "volume": 710
+      "volume": 1617
     },
     {
       "question": "Will the highest temperature in Seattle be between 52-53°F on December 1?",
@@ -443,11 +525,11 @@
         52,
         53
       ],
-      "bid": 0.19,
-      "ask": 0.19,
-      "price": 0.19,
+      "bid": 0.14,
+      "ask": 0.14,
+      "price": 0.14,
       "spread": 0,
-      "volume": 470
+      "volume": 1044
     },
     {
       "question": "Will the highest temperature in Seattle be between 54-55°F on December 1?",
@@ -456,11 +538,11 @@
         54,
         55
       ],
-      "bid": 0.013,
-      "ask": 0.013,
-      "price": 0.013,
+      "bid": 0.003,
+      "ask": 0.003,
+      "price": 0.003,
       "spread": 0,
-      "volume": 454
+      "volume": 905
     },
     {
       "question": "Will the highest temperature in Seattle be between 56-57°F on December 1?",
@@ -469,11 +551,11 @@
         56,
         57
       ],
-      "bid": 0.0075,
-      "ask": 0.0075,
-      "price": 0.0075,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 106
+      "volume": 186
     },
     {
       "question": "Will the highest temperature in Seattle be 58°F or higher on December 1?",
