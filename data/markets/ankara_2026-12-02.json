@@ -6,7 +6,7 @@
   "station": "LTAC",
   "event_end_date": "2026-12-02T12:00:00Z",
   "hours_at_discovery": 50.1,
-  "status": "open",
+  "status": "closed",
   "position": {
     "market_id": "7469243",
     "question": "Will the highest temperature in Ankara be 4°C on December 2?",
@@ -51,11 +51,11 @@
       "forecast_src": "ensemble",
       "sigma": 1.15,
       "opened_at": "2026-12-01T16:13:55.420Z",
-      "status": "open",
-      "pnl": null,
-      "exit_price": null,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "closed",
+      "pnl": -27.85,
+      "exit_price": 0.0395,
+      "close_reason": "metar_diverged",
+      "closed_at": "2026-12-02T13:57:02.653Z",
       "stop_price": 0.088
     }
   ],
@@ -285,6 +285,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-02T13:57:02.653Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 4,
+      "hrrr": 3.2,
+      "metar": 2,
+      "best": 3.5,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 4,
+          "gfs_seamless": 3.2,
+          "icon_seamless": 2.8
+        },
+        "mean": 3.5,
+        "spread": 0.7,
+        "gap": 0.8,
+        "llmEnhanced": false,
+        "membersMax": [
+          4.2,
+          4.5,
+          4,
+          3.6,
+          4.9,
+          4.2,
+          4.6,
+          4.2,
+          4.5,
+          4,
+          3.9,
+          4.5,
+          4.1,
+          3.7,
+          4.2,
+          4.1,
+          4.4,
+          4,
+          4.6,
+          4.3,
+          3.7,
+          3.8,
+          3.9,
+          3.5,
+          4.4,
+          3.8,
+          4.3,
+          4,
+          4.1,
+          4.1,
+          4.9,
+          4.4,
+          4.1,
+          4.9,
+          4.3,
+          4.5,
+          3.8,
+          4.6,
+          3.3,
+          4.2,
+          4.7,
+          5,
+          3.9,
+          3.9,
+          4.4,
+          3.8,
+          5.1,
+          4.5,
+          4.8,
+          4.1
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -311,6 +385,14 @@
       "top2_bucket": "2-3C",
       "top2_price": 0.375,
       "top2_sum": 0.74
+    },
+    {
+      "ts": "2026-12-02T13:57:02.653Z",
+      "top_bucket": "2-2C",
+      "top_price": 0.8,
+      "top2_bucket": "2-3C",
+      "top2_price": 0.16,
+      "top2_sum": 0.96
     }
   ],
   "all_outcomes": [
@@ -321,11 +403,11 @@
         -999,
         1
       ],
-      "bid": 0.144,
-      "ask": 0.144,
-      "price": 0.144,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1803
+      "volume": 4104
     },
     {
       "question": "Will the highest temperature in Ankara be 2°C on December 2?",
@@ -334,11 +416,11 @@
         2,
         2
       ],
-      "bid": 0.365,
-      "ask": 0.365,
-      "price": 0.365,
+      "bid": 0.8,
+      "ask": 0.8,
+      "price": 0.8,
       "spread": 0,
-      "volume": 1291
+      "volume": 2400
     },
     {
       "question": "Will the highest temperature in Ankara be 3°C on December 2?",
@@ -347,11 +429,11 @@
         3,
         3
       ],
-      "bid": 0.375,
-      "ask": 0.375,
-      "price": 0.375,
+      "bid": 0.16,
+      "ask": 0.16,
+      "price": 0.16,
       "spread": 0,
-      "volume": 1367
+      "volume": 2576
     },
     {
       "question": "Will the highest temperature in Ankara be 4°C on December 2?",
@@ -360,11 +442,11 @@
         4,
         4
       ],
-      "bid": 0.12,
-      "ask": 0.12,
-      "price": 0.12,
+      "bid": 0.0395,
+      "ask": 0.0395,
+      "price": 0.0395,
       "spread": 0,
-      "volume": 1366
+      "volume": 3484
     },
     {
       "question": "Will the highest temperature in Ankara be 5°C on December 2?",
@@ -373,11 +455,11 @@
         5,
         5
       ],
-      "bid": 0.0175,
-      "ask": 0.0175,
-      "price": 0.0175,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 371
+      "volume": 884
     },
     {
       "question": "Will the highest temperature in Ankara be 6°C on December 2?",
@@ -386,11 +468,11 @@
         6,
         6
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 191
+      "volume": 251
     },
     {
       "question": "Will the highest temperature in Ankara be 7°C on December 2?",

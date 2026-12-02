@@ -6,7 +6,7 @@
   "station": "KDAL",
   "event_end_date": "2026-12-02T12:00:00Z",
   "hours_at_discovery": 50.1,
-  "status": "open",
+  "status": "closed",
   "position": null,
   "positions": [],
   "actual_temp": null,
@@ -236,6 +236,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-02T13:56:53.513Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 71,
+      "hrrr": 70,
+      "metar": 58,
+      "best": 71.1,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 71,
+          "gfs_seamless": 70,
+          "icon_seamless": 73
+        },
+        "mean": 71.1,
+        "spread": 1.9,
+        "gap": 1,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          69,
+          72,
+          69,
+          72,
+          72,
+          72,
+          73,
+          74,
+          73,
+          68,
+          73,
+          71,
+          73,
+          72,
+          74,
+          71,
+          70,
+          73,
+          72,
+          72,
+          73,
+          72,
+          73,
+          73,
+          74,
+          72,
+          72,
+          73,
+          69,
+          72,
+          71,
+          70,
+          74,
+          70,
+          72,
+          73,
+          75,
+          71,
+          73,
+          70,
+          72,
+          72,
+          73,
+          69,
+          72,
+          71,
+          70,
+          71,
+          72,
+          72
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -262,6 +337,14 @@
       "top2_bucket": "72-75F",
       "top2_price": 0.225,
       "top2_sum": 0.705
+    },
+    {
+      "ts": "2026-12-02T13:56:53.513Z",
+      "top_bucket": "72-73F",
+      "top_price": 0.57,
+      "top2_bucket": "70-73F",
+      "top2_price": 0.57,
+      "top2_sum": 0.825
     }
   ],
   "all_outcomes": [
@@ -272,11 +355,11 @@
         -999,
         63
       ],
-      "bid": 0.005,
-      "ask": 0.005,
-      "price": 0.005,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 125
+      "volume": 150
     },
     {
       "question": "Will the highest temperature in Dallas be between 64-65°F on December 2?",
@@ -285,11 +368,11 @@
         64,
         65
       ],
-      "bid": 0.01,
-      "ask": 0.01,
-      "price": 0.01,
+      "bid": 0.0035,
+      "ask": 0.0035,
+      "price": 0.0035,
       "spread": 0,
-      "volume": 170
+      "volume": 280
     },
     {
       "question": "Will the highest temperature in Dallas be between 66-67°F on December 2?",
@@ -298,11 +381,11 @@
         66,
         67
       ],
-      "bid": 0.005,
-      "ask": 0.005,
-      "price": 0.005,
+      "bid": 0.002,
+      "ask": 0.002,
+      "price": 0.002,
       "spread": 0,
-      "volume": 76
+      "volume": 271
     },
     {
       "question": "Will the highest temperature in Dallas be between 68-69°F on December 2?",
@@ -311,11 +394,11 @@
         68,
         69
       ],
-      "bid": 0.039,
-      "ask": 0.039,
-      "price": 0.039,
+      "bid": 0.027,
+      "ask": 0.027,
+      "price": 0.027,
       "spread": 0,
-      "volume": 95
+      "volume": 655
     },
     {
       "question": "Will the highest temperature in Dallas be between 70-71°F on December 2?",
@@ -324,11 +407,11 @@
         70,
         71
       ],
-      "bid": 0.215,
-      "ask": 0.215,
-      "price": 0.215,
+      "bid": 0.255,
+      "ask": 0.255,
+      "price": 0.255,
       "spread": 0,
-      "volume": 1424
+      "volume": 2317
     },
     {
       "question": "Will the highest temperature in Dallas be between 72-73°F on December 2?",
@@ -337,11 +420,11 @@
         72,
         73
       ],
-      "bid": 0.48,
-      "ask": 0.48,
-      "price": 0.48,
+      "bid": 0.57,
+      "ask": 0.57,
+      "price": 0.57,
       "spread": 0,
-      "volume": 5246
+      "volume": 7112
     },
     {
       "question": "Will the highest temperature in Dallas be between 74-75°F on December 2?",
@@ -350,11 +433,11 @@
         74,
         75
       ],
-      "bid": 0.225,
-      "ask": 0.225,
-      "price": 0.225,
+      "bid": 0.15,
+      "ask": 0.15,
+      "price": 0.15,
       "spread": 0,
-      "volume": 2345
+      "volume": 3594
     },
     {
       "question": "Will the highest temperature in Dallas be between 76-77°F on December 2?",
@@ -363,11 +446,11 @@
         76,
         77
       ],
-      "bid": 0.041,
-      "ask": 0.041,
-      "price": 0.041,
+      "bid": 0.0165,
+      "ask": 0.0165,
+      "price": 0.0165,
       "spread": 0,
-      "volume": 170
+      "volume": 376
     },
     {
       "question": "Will the highest temperature in Dallas be between 78-79°F on December 2?",
@@ -376,11 +459,11 @@
         78,
         79
       ],
-      "bid": 0.0015,
-      "ask": 0.0015,
-      "price": 0.0015,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 49
+      "volume": 59
     },
     {
       "question": "Will the highest temperature in Dallas be between 80-81°F on December 2?",
