@@ -6,7 +6,7 @@
   "station": "LTAC",
   "event_end_date": "2026-12-02T12:00:00Z",
   "hours_at_discovery": 50.1,
-  "status": "closed",
+  "status": "resolved",
   "position": {
     "market_id": "7469243",
     "question": "Will the highest temperature in Ankara be 4°C on December 2?",
@@ -56,10 +56,11 @@
       "exit_price": 0.0395,
       "close_reason": "metar_diverged",
       "closed_at": "2026-12-02T13:57:02.653Z",
-      "stop_price": 0.088
+      "stop_price": 0.088,
+      "resolved_hit": false
     }
   ],
-  "actual_temp": null,
+  "actual_temp": 2,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -540,5 +541,6 @@
       "volume": 90
     }
   ],
-  "created_at": "2026-11-30T09:56:08.748Z"
+  "created_at": "2026-11-30T09:56:08.748Z",
+  "metar_max": 2
 }

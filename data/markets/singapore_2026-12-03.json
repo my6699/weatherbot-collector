@@ -6,10 +6,10 @@
   "station": "WSSS",
   "event_end_date": "2026-12-03T12:00:00Z",
   "hours_at_discovery": 43.8,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 33,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -161,6 +161,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-03T16:40:02.815Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 28,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -179,6 +190,14 @@
       "top2_bucket": "32-33C",
       "top2_price": 0.38,
       "top2_sum": 0.88
+    },
+    {
+      "ts": "2026-12-03T16:40:02.815Z",
+      "top_bucket": "33-33C",
+      "top_price": 1,
+      "top2_bucket": "32-33C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -189,11 +208,11 @@
         -999,
         27
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 35
+      "volume": 55
     },
     {
       "question": "Will the highest temperature in Singapore be 28°C on December 3?",
@@ -202,11 +221,11 @@
         28,
         28
       ],
-      "bid": 0.005,
-      "ask": 0.005,
-      "price": 0.005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 267
+      "volume": 387
     },
     {
       "question": "Will the highest temperature in Singapore be 29°C on December 3?",
@@ -215,11 +234,11 @@
         29,
         29
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 291
+      "volume": 467
     },
     {
       "question": "Will the highest temperature in Singapore be 30°C on December 3?",
@@ -228,11 +247,11 @@
         30,
         30
       ],
-      "bid": 0.0045,
-      "ask": 0.0045,
-      "price": 0.0045,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1066
+      "volume": 1550
     },
     {
       "question": "Will the highest temperature in Singapore be 31°C on December 3?",
@@ -241,11 +260,11 @@
         31,
         31
       ],
-      "bid": 0.06,
-      "ask": 0.06,
-      "price": 0.06,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1579
+      "volume": 2299
     },
     {
       "question": "Will the highest temperature in Singapore be 32°C on December 3?",
@@ -254,11 +273,11 @@
         32,
         32
       ],
-      "bid": 0.5,
-      "ask": 0.5,
-      "price": 0.5,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1842
+      "volume": 4393
     },
     {
       "question": "Will the highest temperature in Singapore be 33°C on December 3?",
@@ -267,11 +286,11 @@
         33,
         33
       ],
-      "bid": 0.38,
-      "ask": 0.38,
-      "price": 0.38,
-      "spread": 0,
-      "volume": 2692
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 4611
     },
     {
       "question": "Will the highest temperature in Singapore be 34°C on December 3?",
@@ -280,11 +299,11 @@
         34,
         34
       ],
-      "bid": 0.0265,
-      "ask": 0.0265,
-      "price": 0.0265,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1329
+      "volume": 3537
     },
     {
       "question": "Will the highest temperature in Singapore be 35°C on December 3?",
@@ -293,11 +312,11 @@
         35,
         35
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 35
+      "volume": 55
     },
     {
       "question": "Will the highest temperature in Singapore be 36°C on December 3?",
@@ -306,9 +325,9 @@
         36,
         36
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 35
     },
@@ -319,12 +338,13 @@
         37,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 0
+      "volume": 20
     }
   ],
-  "created_at": "2026-12-01T16:14:35.616Z"
+  "created_at": "2026-12-01T16:14:35.616Z",
+  "metar_max": 33
 }
