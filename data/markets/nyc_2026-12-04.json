@@ -6,7 +6,7 @@
   "station": "KLGA",
   "event_end_date": "2026-12-04T12:00:00Z",
   "hours_at_discovery": 46.1,
-  "status": "open",
+  "status": "closed",
   "position": {
     "market_id": "7527652",
     "question": "Will the highest temperature in New York City be between 56-57°F on December 4?",
@@ -285,6 +285,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-04T18:05:31.780Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 57,
+      "hrrr": 59,
+      "metar": 57,
+      "best": 57.8,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 57,
+          "gfs_seamless": 59,
+          "icon_seamless": 58
+        },
+        "mean": 57.8,
+        "spread": 1.2,
+        "gap": 2,
+        "llmEnhanced": false,
+        "membersMax": [
+          57,
+          56,
+          56,
+          56,
+          55,
+          57,
+          55,
+          56,
+          55,
+          55,
+          55,
+          57,
+          54,
+          57,
+          58,
+          57,
+          58,
+          56,
+          55,
+          59,
+          55,
+          56,
+          57,
+          55,
+          58,
+          57,
+          57,
+          55,
+          57,
+          57,
+          57,
+          57,
+          55,
+          55,
+          57,
+          57,
+          57,
+          57,
+          58,
+          57,
+          57,
+          58,
+          57,
+          57,
+          57,
+          57,
+          54,
+          56,
+          58,
+          56
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -311,6 +385,14 @@
       "top2_bucket": "56-59F",
       "top2_price": 0.61,
       "top2_sum": 0.79
+    },
+    {
+      "ts": "2026-12-04T18:05:31.780Z",
+      "top_bucket": "58-59F",
+      "top_price": 0.72,
+      "top2_bucket": "56-59F",
+      "top2_price": 0.72,
+      "top2_sum": 0.89
     }
   ],
   "all_outcomes": [
@@ -360,11 +442,11 @@
         52,
         53
       ],
-      "bid": 0.0575,
-      "ask": 0.0575,
-      "price": 0.0575,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 3482
+      "volume": 13129
     },
     {
       "question": "Will the highest temperature in New York City be between 54-55°F on December 4?",
@@ -373,11 +455,11 @@
         54,
         55
       ],
-      "bid": 0.0445,
-      "ask": 0.0445,
-      "price": 0.0445,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 7869
+      "volume": 15308
     },
     {
       "question": "Will the highest temperature in New York City be between 56-57°F on December 4?",
@@ -386,11 +468,11 @@
         56,
         57
       ],
-      "bid": 0.18,
-      "ask": 0.18,
-      "price": 0.18,
+      "bid": 0.17,
+      "ask": 0.17,
+      "price": 0.17,
       "spread": 0,
-      "volume": 3608
+      "volume": 6450
     },
     {
       "question": "Will the highest temperature in New York City be between 58-59°F on December 4?",
@@ -399,11 +481,11 @@
         58,
         59
       ],
-      "bid": 0.61,
-      "ask": 0.61,
-      "price": 0.61,
+      "bid": 0.72,
+      "ask": 0.72,
+      "price": 0.72,
       "spread": 0,
-      "volume": 7088
+      "volume": 8044
     },
     {
       "question": "Will the highest temperature in New York City be between 60-61°F on December 4?",
@@ -412,11 +494,11 @@
         60,
         61
       ],
-      "bid": 0.14,
-      "ask": 0.14,
-      "price": 0.14,
+      "bid": 0.13,
+      "ask": 0.13,
+      "price": 0.13,
       "spread": 0,
-      "volume": 2266
+      "volume": 3483
     },
     {
       "question": "Will the highest temperature in New York City be between 62-63°F on December 4?",
@@ -425,11 +507,11 @@
         62,
         63
       ],
-      "bid": 0.009,
-      "ask": 0.009,
-      "price": 0.009,
+      "bid": 0.004,
+      "ask": 0.004,
+      "price": 0.004,
       "spread": 0,
-      "volume": 1022
+      "volume": 1703
     },
     {
       "question": "Will the highest temperature in New York City be between 64-65°F on December 4?",
@@ -438,11 +520,11 @@
         64,
         65
       ],
-      "bid": 0.006,
-      "ask": 0.006,
-      "price": 0.006,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 541
+      "volume": 920
     },
     {
       "question": "Will the highest temperature in New York City be 66°F or higher on December 4?",
@@ -451,9 +533,9 @@
         66,
         999
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.001,
+      "ask": 0.001,
+      "price": 0.001,
       "spread": 0,
       "volume": 89
     }
