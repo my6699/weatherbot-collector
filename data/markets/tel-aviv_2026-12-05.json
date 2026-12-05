@@ -6,10 +6,10 @@
   "station": "LLBG",
   "event_end_date": "2026-12-05T12:00:00Z",
   "hours_at_discovery": 43.3,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 15,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -385,6 +385,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-05T18:08:17.116Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 17.8,
+      "hrrr": 17.6,
+      "metar": 13,
+      "best": 17.3,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 17.8,
+          "gfs_seamless": 17.6,
+          "icon_seamless": 15.4
+        },
+        "mean": 17.3,
+        "spread": 1.9,
+        "gap": 0.2,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          16.5,
+          16.8,
+          17.1,
+          17.5,
+          16.6,
+          16,
+          17.6,
+          17,
+          16.5,
+          16.7,
+          16.2,
+          17.4,
+          17.5,
+          15.4,
+          16.4,
+          17.2,
+          17.7,
+          17.2,
+          16.8,
+          17.3,
+          16.9,
+          16.4,
+          17.1,
+          15.4,
+          17,
+          16.5,
+          17.3,
+          16.8,
+          15.7,
+          18.5,
+          16.6,
+          17.1,
+          15.8,
+          16.3,
+          15.5,
+          15.7,
+          17.7,
+          16.6,
+          16.8,
+          16.7,
+          16.9,
+          16.1,
+          15.5,
+          17.1,
+          16.3,
+          16.9,
+          17.1,
+          15.9,
+          16.4,
+          17.6
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -427,6 +502,14 @@
       "top2_bucket": "16-17C",
       "top2_price": 0.415,
       "top2_sum": 0.81
+    },
+    {
+      "ts": "2026-12-05T18:08:17.116Z",
+      "top_bucket": "15-15C",
+      "top_price": 0.9975,
+      "top2_bucket": "15-16C",
+      "top2_price": 0.001,
+      "top2_sum": 0.9985
     }
   ],
   "all_outcomes": [
@@ -476,11 +559,11 @@
         14,
         14
       ],
-      "bid": 0.0135,
-      "ask": 0.0135,
-      "price": 0.0135,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 449
+      "volume": 1367
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 15°C on December 5?",
@@ -489,11 +572,11 @@
         15,
         15
       ],
-      "bid": 0.071,
-      "ask": 0.071,
-      "price": 0.071,
+      "bid": 0.9975,
+      "ask": 0.9975,
+      "price": 0.9975,
       "spread": 0,
-      "volume": 679
+      "volume": 3216
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 16°C on December 5?",
@@ -502,11 +585,11 @@
         16,
         16
       ],
-      "bid": 0.395,
-      "ask": 0.395,
-      "price": 0.395,
+      "bid": 0.001,
+      "ask": 0.001,
+      "price": 0.001,
       "spread": 0,
-      "volume": 2348
+      "volume": 3422
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 17°C on December 5?",
@@ -515,11 +598,11 @@
         17,
         17
       ],
-      "bid": 0.415,
-      "ask": 0.415,
-      "price": 0.415,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 3073
+      "volume": 4366
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 18°C on December 5?",
@@ -528,11 +611,11 @@
         18,
         18
       ],
-      "bid": 0.11,
-      "ask": 0.11,
-      "price": 0.11,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 3964
+      "volume": 5156
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 19°C on December 5?",
@@ -541,11 +624,11 @@
         19,
         19
       ],
-      "bid": 0.0015,
-      "ask": 0.0015,
-      "price": 0.0015,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 2342
+      "volume": 2385
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 20°C on December 5?",
@@ -558,7 +641,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 364
+      "volume": 369
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 21°C or higher on December 5?",
@@ -574,5 +657,6 @@
       "volume": 362
     }
   ],
-  "created_at": "2026-12-03T16:40:08.202Z"
+  "created_at": "2026-12-03T16:40:08.202Z",
+  "metar_max": 14
 }
