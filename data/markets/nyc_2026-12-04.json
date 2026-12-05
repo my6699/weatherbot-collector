@@ -6,7 +6,7 @@
   "station": "KLGA",
   "event_end_date": "2026-12-04T12:00:00Z",
   "hours_at_discovery": 46.1,
-  "status": "closed",
+  "status": "resolved",
   "position": {
     "market_id": "7527652",
     "question": "Will the highest temperature in New York City be between 56-57°F on December 4?",
@@ -51,18 +51,19 @@
       "forecast_src": "ensemble",
       "sigma": 2.172,
       "opened_at": "2026-12-03T16:39:33.744Z",
-      "status": "open",
-      "pnl": null,
-      "exit_price": null,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "closed",
+      "pnl": -40,
+      "exit_price": 0,
+      "close_reason": "resolved",
+      "closed_at": "2026-12-05T01:01:45.319Z",
       "stop_price": 0.144,
-      "forecast_change_streak": 0
+      "forecast_change_streak": 0,
+      "resolved_hit": false
     }
   ],
-  "actual_temp": null,
-  "resolved_outcome": null,
-  "pnl": null,
+  "actual_temp": 58.5,
+  "resolved_outcome": "loss",
+  "pnl": -40,
   "forecast_snapshots": [
     {
       "ts": "2026-12-02T13:56:48.429Z",
@@ -540,5 +541,6 @@
       "volume": 89
     }
   ],
-  "created_at": "2026-12-02T13:56:48.987Z"
+  "created_at": "2026-12-02T13:56:48.987Z",
+  "metar_max": 57.9
 }
