@@ -7,8 +7,58 @@
   "event_end_date": "2026-12-07T12:00:00Z",
   "hours_at_discovery": 50.8,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "7596471",
+    "question": "Will the highest temperature in Paris be 3°C on December 7?",
+    "bucket_low": 3,
+    "bucket_high": 3,
+    "entry_price": 0.2,
+    "bid_at_entry": 0.17,
+    "spread": 0.03,
+    "shares": 200,
+    "cost": 40,
+    "p": 0.54,
+    "ev": 1.7,
+    "edge": 0.2173,
+    "kelly": 0.1089,
+    "forecast_temp": 4.02,
+    "forecast_src": "ensemble",
+    "sigma": 3,
+    "opened_at": "2026-12-06T00:12:24.391Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.136
+  },
+  "positions": [
+    {
+      "market_id": "7596471",
+      "question": "Will the highest temperature in Paris be 3°C on December 7?",
+      "bucket_low": 3,
+      "bucket_high": 3,
+      "entry_price": 0.2,
+      "bid_at_entry": 0.17,
+      "spread": 0.03,
+      "shares": 200,
+      "cost": 40,
+      "p": 0.54,
+      "ev": 1.7,
+      "edge": 0.2173,
+      "kelly": 0.1089,
+      "forecast_temp": 4.02,
+      "forecast_src": "ensemble",
+      "sigma": 3,
+      "opened_at": "2026-12-06T00:12:24.391Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.136
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -162,6 +212,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-06T00:12:24.391Z",
+      "horizon": "D+1",
+      "hours_left": 35.8,
+      "ecmwf": 3.4,
+      "hrrr": 6.9,
+      "metar": null,
+      "best": 4,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 3.4,
+          "gfs_seamless": 6.9,
+          "icon_seamless": 1
+        },
+        "mean": 4,
+        "spread": 3,
+        "gap": 3.5,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          3.8,
+          3.9,
+          3.2,
+          3.7,
+          3.7,
+          3.3,
+          2.3,
+          2.6,
+          3.4,
+          4,
+          2.1,
+          2.6,
+          3.9,
+          3.4,
+          3.4,
+          3.6,
+          3.2,
+          3,
+          3.5,
+          3.9,
+          2.7,
+          4.1,
+          3.7,
+          3.3,
+          3.7,
+          3.9,
+          3.2,
+          3.9,
+          2.5,
+          3.1,
+          3,
+          3.5,
+          4,
+          4.1,
+          2.8,
+          3.9,
+          3.1,
+          3,
+          3.1,
+          3.6,
+          3.7,
+          3.7,
+          3.4,
+          3.7,
+          3.2,
+          3.8,
+          3.5,
+          2.9,
+          2.9,
+          3.2
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -180,6 +305,14 @@
       "top2_bucket": "1-2C",
       "top2_price": 0.325,
       "top2_sum": 0.57
+    },
+    {
+      "ts": "2026-12-06T00:12:24.391Z",
+      "top_bucket": "2-2C",
+      "top_price": 0.355,
+      "top2_bucket": "1-2C",
+      "top2_price": 0.355,
+      "top2_sum": 0.63
     }
   ],
   "all_outcomes": [
@@ -190,11 +323,11 @@
         -999,
         -2
       ],
-      "bid": 0.0165,
-      "ask": 0.0165,
-      "price": 0.0165,
+      "bid": 0.0095,
+      "ask": 0.0095,
+      "price": 0.0095,
       "spread": 0,
-      "volume": 137
+      "volume": 517
     },
     {
       "question": "Will the highest temperature in Paris be -1°C on December 7?",
@@ -203,9 +336,9 @@
         -1,
         -1
       ],
-      "bid": 0.0285,
-      "ask": 0.0285,
-      "price": 0.0285,
+      "bid": 0.0265,
+      "ask": 0.0265,
+      "price": 0.0265,
       "spread": 0,
       "volume": 124
     },
@@ -216,11 +349,11 @@
         0,
         0
       ],
-      "bid": 0.084,
-      "ask": 0.084,
-      "price": 0.084,
+      "bid": 0.0935,
+      "ask": 0.0935,
+      "price": 0.0935,
       "spread": 0,
-      "volume": 222
+      "volume": 341
     },
     {
       "question": "Will the highest temperature in Paris be 1°C on December 7?",
@@ -229,11 +362,11 @@
         1,
         1
       ],
-      "bid": 0.245,
-      "ask": 0.245,
-      "price": 0.245,
+      "bid": 0.275,
+      "ask": 0.275,
+      "price": 0.275,
       "spread": 0,
-      "volume": 1077
+      "volume": 1594
     },
     {
       "question": "Will the highest temperature in Paris be 2°C on December 7?",
@@ -242,11 +375,11 @@
         2,
         2
       ],
-      "bid": 0.325,
-      "ask": 0.325,
-      "price": 0.325,
+      "bid": 0.355,
+      "ask": 0.355,
+      "price": 0.355,
       "spread": 0,
-      "volume": 622
+      "volume": 1114
     },
     {
       "question": "Will the highest temperature in Paris be 3°C on December 7?",
@@ -255,11 +388,11 @@
         3,
         3
       ],
-      "bid": 0.2,
-      "ask": 0.2,
-      "price": 0.2,
+      "bid": 0.185,
+      "ask": 0.185,
+      "price": 0.185,
       "spread": 0,
-      "volume": 995
+      "volume": 1652
     },
     {
       "question": "Will the highest temperature in Paris be 4°C on December 7?",
@@ -268,11 +401,11 @@
         4,
         4
       ],
-      "bid": 0.08,
-      "ask": 0.08,
-      "price": 0.08,
+      "bid": 0.055,
+      "ask": 0.055,
+      "price": 0.055,
       "spread": 0,
-      "volume": 579
+      "volume": 934
     },
     {
       "question": "Will the highest temperature in Paris be 5°C on December 7?",
@@ -281,9 +414,9 @@
         5,
         5
       ],
-      "bid": 0.0245,
-      "ask": 0.0245,
-      "price": 0.0245,
+      "bid": 0.021,
+      "ask": 0.021,
+      "price": 0.021,
       "spread": 0,
       "volume": 200
     },
@@ -294,11 +427,11 @@
         6,
         6
       ],
-      "bid": 0.0115,
-      "ask": 0.0115,
-      "price": 0.0115,
+      "bid": 0.01,
+      "ask": 0.01,
+      "price": 0.01,
       "spread": 0,
-      "volume": 83
+      "volume": 103
     },
     {
       "question": "Will the highest temperature in Paris be 7°C on December 7?",

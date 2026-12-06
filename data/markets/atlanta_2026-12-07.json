@@ -7,8 +7,58 @@
   "event_end_date": "2026-12-07T12:00:00Z",
   "hours_at_discovery": 50.8,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "7598239",
+    "question": "Will the highest temperature in Atlanta be between 66-67°F on December 7?",
+    "bucket_low": 66,
+    "bucket_high": 67,
+    "entry_price": 0.19,
+    "bid_at_entry": 0.16,
+    "spread": 0.03,
+    "shares": 210.53,
+    "cost": 40,
+    "p": 0.58,
+    "ev": 2.0526,
+    "edge": 0.2647,
+    "kelly": 0.1227,
+    "forecast_temp": 67.65,
+    "forecast_src": "ensemble",
+    "sigma": 1.5,
+    "opened_at": "2026-12-06T00:12:18.584Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.128
+  },
+  "positions": [
+    {
+      "market_id": "7598239",
+      "question": "Will the highest temperature in Atlanta be between 66-67°F on December 7?",
+      "bucket_low": 66,
+      "bucket_high": 67,
+      "entry_price": 0.19,
+      "bid_at_entry": 0.16,
+      "spread": 0.03,
+      "shares": 210.53,
+      "cost": 40,
+      "p": 0.58,
+      "ev": 2.0526,
+      "edge": 0.2647,
+      "kelly": 0.1227,
+      "forecast_temp": 67.65,
+      "forecast_src": "ensemble",
+      "sigma": 1.5,
+      "opened_at": "2026-12-06T00:12:18.584Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.128
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -160,6 +210,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-06T00:12:18.584Z",
+      "horizon": "D+1",
+      "hours_left": 35.8,
+      "ecmwf": 66,
+      "hrrr": 69,
+      "metar": null,
+      "best": 67.5,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 66,
+          "gfs_seamless": 69,
+          "icon_seamless": 69
+        },
+        "mean": 67.5,
+        "spread": 1.5,
+        "gap": 3,
+        "llmEnhanced": false,
+        "membersMax": [
+          66,
+          66,
+          65,
+          67,
+          66,
+          65,
+          64,
+          66,
+          66,
+          67,
+          67,
+          66,
+          65,
+          67,
+          66,
+          65,
+          68,
+          66,
+          66,
+          64,
+          68,
+          68,
+          66,
+          66,
+          66,
+          66,
+          68,
+          65,
+          62,
+          66,
+          65,
+          65,
+          67,
+          65,
+          66,
+          66,
+          67,
+          65,
+          67,
+          65,
+          66,
+          65,
+          67,
+          65,
+          65,
+          66,
+          68,
+          67,
+          66,
+          66
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -178,6 +302,14 @@
       "top2_bucket": "68-71F",
       "top2_price": 0.33,
       "top2_sum": 0.765
+    },
+    {
+      "ts": "2026-12-06T00:12:18.584Z",
+      "top_bucket": "68-69F",
+      "top_price": 0.535,
+      "top2_bucket": "68-71F",
+      "top2_price": 0.24,
+      "top2_sum": 0.775
     }
   ],
   "all_outcomes": [
@@ -214,9 +346,9 @@
         62,
         63
       ],
-      "bid": 0.0095,
-      "ask": 0.0095,
-      "price": 0.0095,
+      "bid": 0.009,
+      "ask": 0.009,
+      "price": 0.009,
       "spread": 0,
       "volume": 145
     },
@@ -227,9 +359,9 @@
         64,
         65
       ],
-      "bid": 0.018,
-      "ask": 0.018,
-      "price": 0.018,
+      "bid": 0.0205,
+      "ask": 0.0205,
+      "price": 0.0205,
       "spread": 0,
       "volume": 159
     },
@@ -240,11 +372,11 @@
         66,
         67
       ],
-      "bid": 0.14,
-      "ask": 0.14,
-      "price": 0.14,
+      "bid": 0.175,
+      "ask": 0.175,
+      "price": 0.175,
       "spread": 0,
-      "volume": 173
+      "volume": 630
     },
     {
       "question": "Will the highest temperature in Atlanta be between 68-69°F on December 7?",
@@ -253,11 +385,11 @@
         68,
         69
       ],
-      "bid": 0.435,
-      "ask": 0.435,
-      "price": 0.435,
+      "bid": 0.535,
+      "ask": 0.535,
+      "price": 0.535,
       "spread": 0,
-      "volume": 690
+      "volume": 1089
     },
     {
       "question": "Will the highest temperature in Atlanta be between 70-71°F on December 7?",
@@ -266,11 +398,11 @@
         70,
         71
       ],
-      "bid": 0.33,
-      "ask": 0.33,
-      "price": 0.33,
+      "bid": 0.24,
+      "ask": 0.24,
+      "price": 0.24,
       "spread": 0,
-      "volume": 846
+      "volume": 1517
     },
     {
       "question": "Will the highest temperature in Atlanta be between 72-73°F on December 7?",
@@ -279,11 +411,11 @@
         72,
         73
       ],
-      "bid": 0.055,
-      "ask": 0.055,
-      "price": 0.055,
+      "bid": 0.036,
+      "ask": 0.036,
+      "price": 0.036,
       "spread": 0,
-      "volume": 589
+      "volume": 644
     },
     {
       "question": "Will the highest temperature in Atlanta be between 74-75°F on December 7?",
@@ -292,9 +424,9 @@
         74,
         75
       ],
-      "bid": 0.0125,
-      "ask": 0.0125,
-      "price": 0.0125,
+      "bid": 0.0105,
+      "ask": 0.0105,
+      "price": 0.0105,
       "spread": 0,
       "volume": 152
     },
@@ -305,11 +437,11 @@
         76,
         77
       ],
-      "bid": 0.027,
-      "ask": 0.027,
-      "price": 0.027,
+      "bid": 0.016,
+      "ask": 0.016,
+      "price": 0.016,
       "spread": 0,
-      "volume": 135
+      "volume": 145
     },
     {
       "question": "Will the highest temperature in Atlanta be 78°F or higher on December 7?",
@@ -318,11 +450,11 @@
         78,
         999
       ],
-      "bid": 0.014,
-      "ask": 0.014,
-      "price": 0.014,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 115
+      "volume": 170
     }
   ],
   "created_at": "2026-12-05T09:10:54.687Z"
