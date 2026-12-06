@@ -1,0 +1,298 @@
+{
+  "city": "london",
+  "city_name": "London",
+  "date": "2026-12-08",
+  "unit": "C",
+  "station": "EGLC",
+  "event_end_date": "2026-12-08T12:00:00Z",
+  "hours_at_discovery": 52.3,
+  "status": "open",
+  "position": {
+    "market_id": "7625985",
+    "question": "Will the highest temperature in London be 11°C on December 8?",
+    "bucket_low": 11,
+    "bucket_high": 11,
+    "entry_price": 0.19,
+    "bid_at_entry": 0.16,
+    "spread": 0.03,
+    "shares": 210.53,
+    "cost": 40,
+    "p": 0.54,
+    "ev": 1.8421,
+    "edge": 0.2247,
+    "kelly": 0.1106,
+    "forecast_temp": 11.38,
+    "forecast_src": "ensemble",
+    "sigma": 1.6,
+    "opened_at": "2026-12-06T07:44:03.123Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.128
+  },
+  "positions": [
+    {
+      "market_id": "7625985",
+      "question": "Will the highest temperature in London be 11°C on December 8?",
+      "bucket_low": 11,
+      "bucket_high": 11,
+      "entry_price": 0.19,
+      "bid_at_entry": 0.16,
+      "spread": 0.03,
+      "shares": 210.53,
+      "cost": 40,
+      "p": 0.54,
+      "ev": 1.8421,
+      "edge": 0.2247,
+      "kelly": 0.1106,
+      "forecast_temp": 11.38,
+      "forecast_src": "ensemble",
+      "sigma": 1.6,
+      "opened_at": "2026-12-06T07:44:03.123Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.128
+    }
+  ],
+  "actual_temp": null,
+  "resolved_outcome": null,
+  "pnl": null,
+  "forecast_snapshots": [
+    {
+      "ts": "2026-12-06T07:44:03.123Z",
+      "horizon": "D+2",
+      "hours_left": 52.3,
+      "ecmwf": 11.4,
+      "hrrr": 10.1,
+      "metar": null,
+      "best": 10.5,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 11.4,
+          "gfs_seamless": 10.1,
+          "icon_seamless": 8.9
+        },
+        "mean": 10.5,
+        "spread": 1.6,
+        "gap": 1.3,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          10.2,
+          11.3,
+          9,
+          11.3,
+          11.6,
+          12.3,
+          11.1,
+          10.5,
+          10.8,
+          10.4,
+          9.6,
+          11,
+          12.5,
+          10.4,
+          11.5,
+          11.9,
+          10,
+          10.6,
+          11,
+          11,
+          11.2,
+          11.3,
+          9.7,
+          9.8,
+          8.9,
+          9.7,
+          10.9,
+          10,
+          10.8,
+          11.5,
+          10.8,
+          10.9,
+          10,
+          11,
+          8.7,
+          10.8,
+          11.3,
+          10.5,
+          11.3,
+          12.2,
+          11.1,
+          10.3,
+          10,
+          10.2,
+          10.7,
+          11,
+          11.4,
+          9.2,
+          12.2,
+          11.3
+        ],
+        "membersSource": "ecmwf_ens"
+      }
+    }
+  ],
+  "market_snapshots": [
+    {
+      "ts": "2026-12-06T07:44:03.123Z",
+      "top_bucket": "10-10C",
+      "top_price": 0.545,
+      "top2_bucket": "9-10C",
+      "top2_price": 0.545,
+      "top2_sum": 0.725
+    }
+  ],
+  "all_outcomes": [
+    {
+      "question": "Will the highest temperature in London be 5°C or below on December 8?",
+      "market_id": "7625979",
+      "range": [
+        -999,
+        5
+      ],
+      "bid": 0.0285,
+      "ask": 0.0285,
+      "price": 0.0285,
+      "spread": 0,
+      "volume": 25
+    },
+    {
+      "question": "Will the highest temperature in London be 6°C on December 8?",
+      "market_id": "7625980",
+      "range": [
+        6,
+        6
+      ],
+      "bid": 0.0495,
+      "ask": 0.0495,
+      "price": 0.0495,
+      "spread": 0,
+      "volume": 5
+    },
+    {
+      "question": "Will the highest temperature in London be 7°C on December 8?",
+      "market_id": "7625981",
+      "range": [
+        7,
+        7
+      ],
+      "bid": 0.049,
+      "ask": 0.049,
+      "price": 0.049,
+      "spread": 0,
+      "volume": 10
+    },
+    {
+      "question": "Will the highest temperature in London be 8°C on December 8?",
+      "market_id": "7625982",
+      "range": [
+        8,
+        8
+      ],
+      "bid": 0.0615,
+      "ask": 0.0615,
+      "price": 0.0615,
+      "spread": 0,
+      "volume": 56
+    },
+    {
+      "question": "Will the highest temperature in London be 9°C on December 8?",
+      "market_id": "7625983",
+      "range": [
+        9,
+        9
+      ],
+      "bid": 0.18,
+      "ask": 0.18,
+      "price": 0.18,
+      "spread": 0,
+      "volume": 155
+    },
+    {
+      "question": "Will the highest temperature in London be 10°C on December 8?",
+      "market_id": "7625984",
+      "range": [
+        10,
+        10
+      ],
+      "bid": 0.545,
+      "ask": 0.545,
+      "price": 0.545,
+      "spread": 0,
+      "volume": 981
+    },
+    {
+      "question": "Will the highest temperature in London be 11°C on December 8?",
+      "market_id": "7625985",
+      "range": [
+        11,
+        11
+      ],
+      "bid": 0.175,
+      "ask": 0.175,
+      "price": 0.175,
+      "spread": 0,
+      "volume": 620
+    },
+    {
+      "question": "Will the highest temperature in London be 12°C on December 8?",
+      "market_id": "7625986",
+      "range": [
+        12,
+        12
+      ],
+      "bid": 0.06,
+      "ask": 0.06,
+      "price": 0.06,
+      "spread": 0,
+      "volume": 40
+    },
+    {
+      "question": "Will the highest temperature in London be 13°C on December 8?",
+      "market_id": "7625987",
+      "range": [
+        13,
+        13
+      ],
+      "bid": 0.075,
+      "ask": 0.075,
+      "price": 0.075,
+      "spread": 0,
+      "volume": 0
+    },
+    {
+      "question": "Will the highest temperature in London be 14°C on December 8?",
+      "market_id": "7625988",
+      "range": [
+        14,
+        14
+      ],
+      "bid": 0.0265,
+      "ask": 0.0265,
+      "price": 0.0265,
+      "spread": 0,
+      "volume": 5
+    },
+    {
+      "question": "Will the highest temperature in London be 15°C or higher on December 8?",
+      "market_id": "7625989",
+      "range": [
+        15,
+        999
+      ],
+      "bid": 0.055,
+      "ask": 0.055,
+      "price": 0.055,
+      "spread": 0,
+      "volume": 0
+    }
+  ],
+  "created_at": "2026-12-06T07:44:03.674Z"
+}

@@ -7,8 +7,58 @@
   "event_end_date": "2026-12-07T12:00:00Z",
   "hours_at_discovery": 50.8,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "7596560",
+    "question": "Will the highest temperature in Munich be -1°C on December 7?",
+    "bucket_low": -1,
+    "bucket_high": -1,
+    "entry_price": 0.16,
+    "bid_at_entry": 0.13,
+    "spread": 0.03,
+    "shares": 250,
+    "cost": 40,
+    "p": 0.44,
+    "ev": 1.75,
+    "edge": 0.1483,
+    "kelly": 0.0863,
+    "forecast_temp": -1.22,
+    "forecast_src": "ensemble",
+    "sigma": 2.9,
+    "opened_at": "2026-12-06T07:44:07.051Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.104
+  },
+  "positions": [
+    {
+      "market_id": "7596560",
+      "question": "Will the highest temperature in Munich be -1°C on December 7?",
+      "bucket_low": -1,
+      "bucket_high": -1,
+      "entry_price": 0.16,
+      "bid_at_entry": 0.13,
+      "spread": 0.03,
+      "shares": 250,
+      "cost": 40,
+      "p": 0.44,
+      "ev": 1.75,
+      "edge": 0.1483,
+      "kelly": 0.0863,
+      "forecast_temp": -1.22,
+      "forecast_src": "ensemble",
+      "sigma": 2.9,
+      "opened_at": "2026-12-06T07:44:07.051Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.104
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -237,6 +287,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-06T07:44:07.051Z",
+      "horizon": "D+1",
+      "hours_left": 28.3,
+      "ecmwf": -0.6,
+      "hrrr": 3,
+      "metar": null,
+      "best": 0.1,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": -0.6,
+          "gfs_seamless": 3,
+          "icon_seamless": -2.6
+        },
+        "mean": 0.1,
+        "spread": 2.9,
+        "gap": 3.6,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          -0.3,
+          -0.9,
+          -1.8,
+          -1.9,
+          -1.8,
+          -2.3,
+          -2.9,
+          -2.6,
+          -0.9,
+          1.9,
+          -0.5,
+          0.4,
+          -2,
+          -0.1,
+          -2.8,
+          -2.3,
+          -1.1,
+          -1,
+          0.1,
+          -0.6,
+          -1.2,
+          1.4,
+          -1.7,
+          -1,
+          -1.2,
+          -1.1,
+          -2.1,
+          -2.5,
+          -1,
+          -1,
+          -2.9,
+          -1.3,
+          -1.4,
+          -0.8,
+          -1.5,
+          -2.4,
+          0.5,
+          -2.6,
+          -1.1,
+          -0.7,
+          -0.6,
+          -2.5,
+          -0.9,
+          -2.9,
+          -1.5,
+          -2.6,
+          -1,
+          -0.2,
+          0.6,
+          -2
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -263,6 +388,14 @@
       "top2_bucket": "-3--2C",
       "top2_price": 0.38,
       "top2_sum": 0.74
+    },
+    {
+      "ts": "2026-12-06T07:44:07.051Z",
+      "top_bucket": "-2--2C",
+      "top_price": 0.405,
+      "top2_bucket": "-3--2C",
+      "top2_price": 0.405,
+      "top2_sum": 0.74
     }
   ],
   "all_outcomes": [
@@ -273,11 +406,11 @@
         -999,
         -6
       ],
-      "bid": 0.008,
-      "ask": 0.008,
-      "price": 0.008,
+      "bid": 0.004,
+      "ask": 0.004,
+      "price": 0.004,
       "spread": 0,
-      "volume": 218
+      "volume": 240
     },
     {
       "question": "Will the highest temperature in Munich be -5°C on December 7?",
@@ -286,11 +419,11 @@
         -5,
         -5
       ],
-      "bid": 0.019,
-      "ask": 0.019,
-      "price": 0.019,
+      "bid": 0.014,
+      "ask": 0.014,
+      "price": 0.014,
       "spread": 0,
-      "volume": 275
+      "volume": 301
     },
     {
       "question": "Will the highest temperature in Munich be -4°C on December 7?",
@@ -299,11 +432,11 @@
         -4,
         -4
       ],
-      "bid": 0.095,
-      "ask": 0.095,
-      "price": 0.095,
+      "bid": 0.09,
+      "ask": 0.09,
+      "price": 0.09,
       "spread": 0,
-      "volume": 1255
+      "volume": 1704
     },
     {
       "question": "Will the highest temperature in Munich be -3°C on December 7?",
@@ -312,11 +445,11 @@
         -3,
         -3
       ],
-      "bid": 0.36,
-      "ask": 0.36,
-      "price": 0.36,
+      "bid": 0.335,
+      "ask": 0.335,
+      "price": 0.335,
       "spread": 0,
-      "volume": 2537
+      "volume": 2973
     },
     {
       "question": "Will the highest temperature in Munich be -2°C on December 7?",
@@ -325,11 +458,11 @@
         -2,
         -2
       ],
-      "bid": 0.38,
-      "ask": 0.38,
-      "price": 0.38,
+      "bid": 0.405,
+      "ask": 0.405,
+      "price": 0.405,
       "spread": 0,
-      "volume": 1727
+      "volume": 2572
     },
     {
       "question": "Will the highest temperature in Munich be -1°C on December 7?",
@@ -338,11 +471,11 @@
         -1,
         -1
       ],
-      "bid": 0.13,
-      "ask": 0.13,
-      "price": 0.13,
+      "bid": 0.145,
+      "ask": 0.145,
+      "price": 0.145,
       "spread": 0,
-      "volume": 892
+      "volume": 1243
     },
     {
       "question": "Will the highest temperature in Munich be 0°C on December 7?",
@@ -351,11 +484,11 @@
         0,
         0
       ],
-      "bid": 0.023,
-      "ask": 0.023,
-      "price": 0.023,
+      "bid": 0.019,
+      "ask": 0.019,
+      "price": 0.019,
       "spread": 0,
-      "volume": 330
+      "volume": 367
     },
     {
       "question": "Will the highest temperature in Munich be 1°C on December 7?",
@@ -368,7 +501,7 @@
       "ask": 0.011,
       "price": 0.011,
       "spread": 0,
-      "volume": 199
+      "volume": 225
     },
     {
       "question": "Will the highest temperature in Munich be 2°C on December 7?",
@@ -377,11 +510,11 @@
         2,
         2
       ],
-      "bid": 0.0095,
-      "ask": 0.0095,
-      "price": 0.0095,
+      "bid": 0.0075,
+      "ask": 0.0075,
+      "price": 0.0075,
       "spread": 0,
-      "volume": 746
+      "volume": 788
     },
     {
       "question": "Will the highest temperature in Munich be 3°C on December 7?",
@@ -390,11 +523,11 @@
         3,
         3
       ],
-      "bid": 0.007,
-      "ask": 0.007,
-      "price": 0.007,
+      "bid": 0.003,
+      "ask": 0.003,
+      "price": 0.003,
       "spread": 0,
-      "volume": 670
+      "volume": 692
     },
     {
       "question": "Will the highest temperature in Munich be 4°C or higher on December 7?",
