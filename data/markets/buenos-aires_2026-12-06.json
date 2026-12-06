@@ -6,7 +6,7 @@
   "station": "SAEZ",
   "event_end_date": "2026-12-06T12:00:00Z",
   "hours_at_discovery": 41.9,
-  "status": "open",
+  "status": "closed",
   "position": null,
   "positions": [],
   "actual_temp": null,
@@ -461,6 +461,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-06T17:15:11.385Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 31.8,
+      "hrrr": 32.6,
+      "metar": 28,
+      "best": 31.9,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 31.8,
+          "gfs_seamless": 32.6,
+          "icon_seamless": 30.9
+        },
+        "mean": 31.9,
+        "spread": 1,
+        "gap": 0.8,
+        "llmEnhanced": false,
+        "membersMax": [
+          31.8,
+          31.4,
+          32.4,
+          31.5,
+          30.8,
+          30.6,
+          30.6,
+          31.7,
+          30.8,
+          30.4,
+          31.6,
+          30.4,
+          31.8,
+          30.1,
+          32.2,
+          32.8,
+          31.2,
+          31.7,
+          32,
+          30.4,
+          31.3,
+          30.3,
+          31.3,
+          30.6,
+          30.6,
+          30.1,
+          30.7,
+          31,
+          30,
+          31.9,
+          30.6,
+          31.7,
+          32.4,
+          32,
+          29.8,
+          30.8,
+          29.7,
+          31.4,
+          30.6,
+          30.4,
+          30.6,
+          30.6,
+          30.7,
+          30,
+          31.4,
+          32.2,
+          31.1,
+          31.2,
+          30.7,
+          31.6
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -511,6 +585,14 @@
       "top2_bucket": "30-31C",
       "top2_price": 0.3,
       "top2_sum": 0.61
+    },
+    {
+      "ts": "2026-12-06T17:15:11.385Z",
+      "top_bucket": "31-31C",
+      "top_price": 0.42,
+      "top2_bucket": "30-31C",
+      "top2_price": 0.42,
+      "top2_sum": 0.655
     }
   ],
   "all_outcomes": [
@@ -525,7 +607,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 340
+      "volume": 736
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 25°C on December 6?",
@@ -534,11 +616,11 @@
         25,
         25
       ],
-      "bid": 0.001,
-      "ask": 0.001,
-      "price": 0.001,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 140
+      "volume": 425
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 26°C on December 6?",
@@ -547,11 +629,11 @@
         26,
         26
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 35
+      "volume": 1221
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 27°C on December 6?",
@@ -560,11 +642,11 @@
         27,
         27
       ],
-      "bid": 0.013,
-      "ask": 0.013,
-      "price": 0.013,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 38
+      "volume": 1184
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 28°C on December 6?",
@@ -573,11 +655,11 @@
         28,
         28
       ],
-      "bid": 0.049,
-      "ask": 0.049,
-      "price": 0.049,
+      "bid": 0.066,
+      "ask": 0.066,
+      "price": 0.066,
       "spread": 0,
-      "volume": 780
+      "volume": 1402
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 29°C on December 6?",
@@ -586,11 +668,11 @@
         29,
         29
       ],
-      "bid": 0.16,
-      "ask": 0.16,
-      "price": 0.16,
+      "bid": 0.0435,
+      "ask": 0.0435,
+      "price": 0.0435,
       "spread": 0,
-      "volume": 780
+      "volume": 1198
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 30°C on December 6?",
@@ -599,11 +681,11 @@
         30,
         30
       ],
-      "bid": 0.31,
-      "ask": 0.31,
-      "price": 0.31,
+      "bid": 0.235,
+      "ask": 0.235,
+      "price": 0.235,
       "spread": 0,
-      "volume": 2016
+      "volume": 2258
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 31°C on December 6?",
@@ -612,11 +694,11 @@
         31,
         31
       ],
-      "bid": 0.3,
-      "ask": 0.3,
-      "price": 0.3,
+      "bid": 0.42,
+      "ask": 0.42,
+      "price": 0.42,
       "spread": 0,
-      "volume": 1611
+      "volume": 2172
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 32°C on December 6?",
@@ -625,11 +707,11 @@
         32,
         32
       ],
-      "bid": 0.13,
-      "ask": 0.13,
-      "price": 0.13,
+      "bid": 0.135,
+      "ask": 0.135,
+      "price": 0.135,
       "spread": 0,
-      "volume": 2124
+      "volume": 2447
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 33°C on December 6?",
@@ -638,11 +720,11 @@
         33,
         33
       ],
-      "bid": 0.0305,
-      "ask": 0.0305,
-      "price": 0.0305,
+      "bid": 0.0485,
+      "ask": 0.0485,
+      "price": 0.0485,
       "spread": 0,
-      "volume": 538
+      "volume": 810
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 34°C or higher on December 6?",
@@ -651,11 +733,11 @@
         34,
         999
       ],
-      "bid": 0.007,
-      "ask": 0.007,
-      "price": 0.007,
+      "bid": 0.0105,
+      "ask": 0.0105,
+      "price": 0.0105,
       "spread": 0,
-      "volume": 184
+      "volume": 648
     }
   ],
   "created_at": "2026-12-04T18:06:38.096Z"
