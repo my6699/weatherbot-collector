@@ -51,11 +51,11 @@
       "forecast_src": "ensemble",
       "sigma": 1.5,
       "opened_at": "2026-12-06T00:12:18.584Z",
-      "status": "open",
-      "pnl": null,
-      "exit_price": null,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "closed",
+      "pnl": -39.9,
+      "exit_price": 0.0005,
+      "close_reason": "stop_loss",
+      "closed_at": "2026-12-07T08:27:09.587Z",
       "stop_price": 0.19,
       "trailing_activated": true,
       "forecast_change_streak": 0
@@ -508,6 +508,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-07T08:27:09.587Z",
+      "horizon": "D+0",
+      "hours_left": 3.5,
+      "ecmwf": 66,
+      "hrrr": 68,
+      "metar": 66,
+      "best": 67,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 66,
+          "gfs_seamless": 68,
+          "icon_seamless": 68
+        },
+        "mean": 67,
+        "spread": 1,
+        "gap": 2,
+        "llmEnhanced": false,
+        "membersMax": [
+          67,
+          66,
+          68,
+          66,
+          68,
+          67,
+          67,
+          67,
+          66,
+          66,
+          67,
+          67,
+          66,
+          67,
+          67,
+          65,
+          65,
+          64,
+          68,
+          66,
+          67,
+          66,
+          66,
+          66,
+          66,
+          67,
+          68,
+          66,
+          67,
+          67,
+          68,
+          68,
+          66,
+          66,
+          66,
+          66,
+          66,
+          67,
+          67,
+          65,
+          67,
+          68,
+          66,
+          67,
+          66,
+          66,
+          67,
+          68,
+          67,
+          67
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -558,6 +632,14 @@
       "top2_bucket": "66-69F",
       "top2_price": 0.57,
       "top2_sum": 0.84
+    },
+    {
+      "ts": "2026-12-07T08:27:09.587Z",
+      "top_bucket": "68-69F",
+      "top_price": 0.9845,
+      "top2_bucket": "68-71F",
+      "top2_price": 0.017,
+      "top2_sum": 1.0015
     }
   ],
   "all_outcomes": [
@@ -568,9 +650,9 @@
         -999,
         59
       ],
-      "bid": 0.001,
-      "ask": 0.001,
-      "price": 0.001,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
       "volume": 125
     },
@@ -581,11 +663,11 @@
         60,
         61
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 180
+      "volume": 190
     },
     {
       "question": "Will the highest temperature in Atlanta be between 62-63°F on December 7?",
@@ -594,11 +676,11 @@
         62,
         63
       ],
-      "bid": 0.0015,
-      "ask": 0.0015,
-      "price": 0.0015,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 425
+      "volume": 490
     },
     {
       "question": "Will the highest temperature in Atlanta be between 64-65°F on December 7?",
@@ -607,11 +689,11 @@
         64,
         65
       ],
-      "bid": 0.008,
-      "ask": 0.008,
-      "price": 0.008,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1006
+      "volume": 1892
     },
     {
       "question": "Will the highest temperature in Atlanta be between 66-67°F on December 7?",
@@ -620,11 +702,11 @@
         66,
         67
       ],
-      "bid": 0.27,
-      "ask": 0.27,
-      "price": 0.27,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 3081
+      "volume": 5444
     },
     {
       "question": "Will the highest temperature in Atlanta be between 68-69°F on December 7?",
@@ -633,11 +715,11 @@
         68,
         69
       ],
-      "bid": 0.57,
-      "ask": 0.57,
-      "price": 0.57,
+      "bid": 0.9845,
+      "ask": 0.9845,
+      "price": 0.9845,
       "spread": 0,
-      "volume": 2822
+      "volume": 5844
     },
     {
       "question": "Will the highest temperature in Atlanta be between 70-71°F on December 7?",
@@ -646,11 +728,11 @@
         70,
         71
       ],
-      "bid": 0.15,
-      "ask": 0.15,
-      "price": 0.15,
+      "bid": 0.017,
+      "ask": 0.017,
+      "price": 0.017,
       "spread": 0,
-      "volume": 3719
+      "volume": 4561
     },
     {
       "question": "Will the highest temperature in Atlanta be between 72-73°F on December 7?",
@@ -663,7 +745,7 @@
       "ask": 0.0075,
       "price": 0.0075,
       "spread": 0,
-      "volume": 1365
+      "volume": 1905
     },
     {
       "question": "Will the highest temperature in Atlanta be between 74-75°F on December 7?",
@@ -676,7 +758,7 @@
       "ask": 0.0025,
       "price": 0.0025,
       "spread": 0,
-      "volume": 487
+      "volume": 686
     },
     {
       "question": "Will the highest temperature in Atlanta be between 76-77°F on December 7?",
