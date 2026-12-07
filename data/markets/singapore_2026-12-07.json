@@ -6,10 +6,10 @@
   "station": "WSSS",
   "event_end_date": "2026-12-07T12:00:00Z",
   "hours_at_discovery": 50.8,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 33,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -531,6 +531,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-07T22:58:59.947Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 26,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -589,6 +600,14 @@
       "top2_bucket": "33-34C",
       "top2_price": 0.019,
       "top2_sum": 1.008
+    },
+    {
+      "ts": "2026-12-07T22:58:59.947Z",
+      "top_bucket": "33-33C",
+      "top_price": 1,
+      "top2_bucket": "32-33C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -599,9 +618,9 @@
         -999,
         27
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 142
     },
@@ -612,9 +631,9 @@
         28,
         28
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 591
     },
@@ -625,9 +644,9 @@
         29,
         29
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 555
     },
@@ -638,9 +657,9 @@
         30,
         30
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 299
     },
@@ -651,9 +670,9 @@
         31,
         31
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 971
     },
@@ -664,11 +683,11 @@
         32,
         32
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 4870
+      "volume": 4875
     },
     {
       "question": "Will the highest temperature in Singapore be 33°C on December 7?",
@@ -677,11 +696,11 @@
         33,
         33
       ],
-      "bid": 0.989,
-      "ask": 0.989,
-      "price": 0.989,
-      "spread": 0,
-      "volume": 2434
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 3279
     },
     {
       "question": "Will the highest temperature in Singapore be 34°C on December 7?",
@@ -690,11 +709,11 @@
         34,
         34
       ],
-      "bid": 0.019,
-      "ask": 0.019,
-      "price": 0.019,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 3002
+      "volume": 3544
     },
     {
       "question": "Will the highest temperature in Singapore be 35°C on December 7?",
@@ -703,9 +722,9 @@
         35,
         35
       ],
-      "bid": 0.0035,
-      "ask": 0.0035,
-      "price": 0.0035,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 731
     },
@@ -716,9 +735,9 @@
         36,
         36
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 859
     },
@@ -729,12 +748,13 @@
         37,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 203
     }
   ],
-  "created_at": "2026-12-05T09:11:06.825Z"
+  "created_at": "2026-12-05T09:11:06.825Z",
+  "metar_max": 33
 }
