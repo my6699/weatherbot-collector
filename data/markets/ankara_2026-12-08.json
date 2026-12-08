@@ -6,10 +6,10 @@
   "station": "LTAC",
   "event_end_date": "2026-12-08T12:00:00Z",
   "hours_at_discovery": 52.3,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 0,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -456,6 +456,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-08T20:31:45.714Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 0.4,
+      "hrrr": 0,
+      "metar": -2,
+      "best": 0.2,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 0.4,
+          "gfs_seamless": 0,
+          "icon_seamless": -0.2
+        },
+        "mean": 0.2,
+        "spread": 0.4,
+        "gap": 0.4,
+        "llmEnhanced": false,
+        "membersMax": [
+          -1.3,
+          -0.1,
+          -0.5,
+          0.3,
+          -0.1,
+          -0.7,
+          0.5,
+          0.6,
+          -0.1,
+          -0.5,
+          -0.8,
+          0.7,
+          0,
+          -0.4,
+          0.2,
+          0.3,
+          0.2,
+          -0.3,
+          0.1,
+          0.7,
+          -0.5,
+          0.4,
+          -0.4,
+          0.4,
+          0.3,
+          -0.5,
+          0.6,
+          0.2,
+          -0.1,
+          0.3,
+          0.7,
+          0.5,
+          0.7,
+          -1,
+          0.1,
+          -0.5,
+          -0.2,
+          0.7,
+          0.1,
+          0.7,
+          -0.4,
+          -0.9,
+          -0.2,
+          -0.1,
+          0.8,
+          -0.8,
+          0.8,
+          0.4,
+          -0.6,
+          -0.9
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -506,6 +580,14 @@
       "top2_bucket": "-1-0C",
       "top2_price": 0.53,
       "top2_sum": 0.87
+    },
+    {
+      "ts": "2026-12-08T20:31:45.714Z",
+      "top_bucket": "0-0C",
+      "top_price": 0.995,
+      "top2_bucket": "0-1C",
+      "top2_price": 0.005,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -520,7 +602,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 257
+      "volume": 262
     },
     {
       "question": "Will the highest temperature in Ankara be -2°C on December 8?",
@@ -529,11 +611,11 @@
         -2,
         -2
       ],
-      "bid": 0.015,
-      "ask": 0.015,
-      "price": 0.015,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 420
+      "volume": 785
     },
     {
       "question": "Will the highest temperature in Ankara be -1°C on December 8?",
@@ -542,11 +624,11 @@
         -1,
         -1
       ],
-      "bid": 0.34,
-      "ask": 0.34,
-      "price": 0.34,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1223
+      "volume": 3282
     },
     {
       "question": "Will the highest temperature in Ankara be 0°C on December 8?",
@@ -555,11 +637,11 @@
         0,
         0
       ],
-      "bid": 0.53,
-      "ask": 0.53,
-      "price": 0.53,
+      "bid": 0.995,
+      "ask": 0.995,
+      "price": 0.995,
       "spread": 0,
-      "volume": 1464
+      "volume": 4614
     },
     {
       "question": "Will the highest temperature in Ankara be 1°C on December 8?",
@@ -568,11 +650,11 @@
         1,
         1
       ],
-      "bid": 0.165,
-      "ask": 0.165,
-      "price": 0.165,
+      "bid": 0.005,
+      "ask": 0.005,
+      "price": 0.005,
       "spread": 0,
-      "volume": 534
+      "volume": 1881
     },
     {
       "question": "Will the highest temperature in Ankara be 2°C on December 8?",
@@ -581,11 +663,11 @@
         2,
         2
       ],
-      "bid": 0.0085,
-      "ask": 0.0085,
-      "price": 0.0085,
+      "bid": 0.005,
+      "ask": 0.005,
+      "price": 0.005,
       "spread": 0,
-      "volume": 170
+      "volume": 696
     },
     {
       "question": "Will the highest temperature in Ankara be 3°C on December 8?",
@@ -598,7 +680,7 @@
       "ask": 0.002,
       "price": 0.002,
       "spread": 0,
-      "volume": 252
+      "volume": 603
     },
     {
       "question": "Will the highest temperature in Ankara be 4°C on December 8?",
@@ -607,11 +689,11 @@
         4,
         4
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 133
+      "volume": 435
     },
     {
       "question": "Will the highest temperature in Ankara be 5°C on December 8?",
@@ -653,5 +735,6 @@
       "volume": 140
     }
   ],
-  "created_at": "2026-12-06T07:44:09.230Z"
+  "created_at": "2026-12-06T07:44:09.230Z",
+  "metar_max": -2
 }

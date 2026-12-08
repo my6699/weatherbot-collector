@@ -6,10 +6,10 @@
   "station": "RKSI",
   "event_end_date": "2026-12-08T12:00:00Z",
   "hours_at_discovery": 52.3,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 7,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -460,6 +460,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-08T20:31:50.939Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 7,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -510,6 +521,14 @@
       "top2_bucket": "7-8C",
       "top2_price": 0.125,
       "top2_sum": 0.9875
+    },
+    {
+      "ts": "2026-12-08T20:31:50.939Z",
+      "top_bucket": "7-7C",
+      "top_price": 1,
+      "top2_bucket": "6-7C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -520,9 +539,9 @@
         -999,
         3
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 270
     },
@@ -533,9 +552,9 @@
         4,
         4
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 276
     },
@@ -546,9 +565,9 @@
         5,
         5
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 484
     },
@@ -559,11 +578,11 @@
         6,
         6
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 3827
+      "volume": 3860
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 7°C on December 8?",
@@ -572,11 +591,11 @@
         7,
         7
       ],
-      "bid": 0.8625,
-      "ask": 0.8625,
-      "price": 0.8625,
-      "spread": 0,
-      "volume": 5759
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 10349
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 8°C on December 8?",
@@ -585,11 +604,11 @@
         8,
         8
       ],
-      "bid": 0.125,
-      "ask": 0.125,
-      "price": 0.125,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6121
+      "volume": 9232
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 9°C on December 8?",
@@ -598,11 +617,11 @@
         9,
         9
       ],
-      "bid": 0.023,
-      "ask": 0.023,
-      "price": 0.023,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6690
+      "volume": 7796
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 10°C on December 8?",
@@ -611,11 +630,11 @@
         10,
         10
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 2727
+      "volume": 3704
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 11°C on December 8?",
@@ -624,11 +643,11 @@
         11,
         11
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1088
+      "volume": 2422
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 12°C on December 8?",
@@ -637,11 +656,11 @@
         12,
         12
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1168
+      "volume": 1200
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 13°C or higher on December 8?",
@@ -650,12 +669,13 @@
         13,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1057
+      "volume": 1089
     }
   ],
-  "created_at": "2026-12-06T07:44:10.962Z"
+  "created_at": "2026-12-06T07:44:10.962Z",
+  "metar_max": 7
 }

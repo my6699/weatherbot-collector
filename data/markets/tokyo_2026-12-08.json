@@ -6,10 +6,10 @@
   "station": "RJTT",
   "event_end_date": "2026-12-08T12:00:00Z",
   "hours_at_discovery": 52.3,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 19,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -461,6 +461,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-08T20:31:52.359Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 13,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -511,6 +522,14 @@
       "top2_bucket": "19-20C",
       "top2_price": 0.003,
       "top2_sum": 1
+    },
+    {
+      "ts": "2026-12-08T20:31:52.359Z",
+      "top_bucket": "19-19C",
+      "top_price": 1,
+      "top2_bucket": "18-19C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -521,9 +540,9 @@
         -999,
         12
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 429
     },
@@ -534,9 +553,9 @@
         13,
         13
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 448
     },
@@ -547,9 +566,9 @@
         14,
         14
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 451
     },
@@ -560,9 +579,9 @@
         15,
         15
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 353
     },
@@ -573,9 +592,9 @@
         16,
         16
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 949
     },
@@ -586,11 +605,11 @@
         17,
         17
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 4472
+      "volume": 4574
     },
     {
       "question": "Will the highest temperature in Tokyo be 18°C on December 8?",
@@ -599,11 +618,11 @@
         18,
         18
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 7407
+      "volume": 7521
     },
     {
       "question": "Will the highest temperature in Tokyo be 19°C on December 8?",
@@ -612,11 +631,11 @@
         19,
         19
       ],
-      "bid": 0.997,
-      "ask": 0.997,
-      "price": 0.997,
-      "spread": 0,
-      "volume": 9526
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 12087
     },
     {
       "question": "Will the highest temperature in Tokyo be 20°C on December 8?",
@@ -625,11 +644,11 @@
         20,
         20
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6859
+      "volume": 8973
     },
     {
       "question": "Will the highest temperature in Tokyo be 21°C on December 8?",
@@ -638,11 +657,11 @@
         21,
         21
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 8663
+      "volume": 10340
     },
     {
       "question": "Will the highest temperature in Tokyo be 22°C or higher on December 8?",
@@ -651,12 +670,13 @@
         22,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6998
+      "volume": 9455
     }
   ],
-  "created_at": "2026-12-06T07:44:12.091Z"
+  "created_at": "2026-12-06T07:44:12.091Z",
+  "metar_max": 19
 }
