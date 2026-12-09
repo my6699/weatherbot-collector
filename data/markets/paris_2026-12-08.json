@@ -6,7 +6,7 @@
   "station": "LFPG",
   "event_end_date": "2026-12-08T12:00:00Z",
   "hours_at_discovery": 52.3,
-  "status": "closed",
+  "status": "resolved",
   "position": {
     "market_id": "7625993",
     "question": "Will the highest temperature in Paris be 2°C on December 8?",
@@ -57,10 +57,11 @@
       "close_reason": "stop_loss",
       "closed_at": "2026-12-08T08:17:26.686Z",
       "stop_price": 0.088,
-      "forecast_change_streak": 1
+      "forecast_change_streak": 1,
+      "resolved_hit": false
     }
   ],
-  "actual_temp": null,
+  "actual_temp": 4,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -793,5 +794,6 @@
       "volume": 268
     }
   ],
-  "created_at": "2026-12-06T07:44:05.867Z"
+  "created_at": "2026-12-06T07:44:05.867Z",
+  "metar_max": 3
 }

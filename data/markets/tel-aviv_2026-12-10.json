@@ -7,8 +7,58 @@
   "event_end_date": "2026-12-10T12:00:00Z",
   "hours_at_discovery": 51.7,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "7673768",
+    "question": "Will the highest temperature in Tel Aviv be 16°C on December 10?",
+    "bucket_low": 16,
+    "bucket_high": 16,
+    "entry_price": 0.22,
+    "bid_at_entry": 0.19,
+    "spread": 0.03,
+    "shares": 181.82,
+    "cost": 40,
+    "p": 0.7,
+    "ev": 2.1818,
+    "edge": 0.3632,
+    "kelly": 0.1557,
+    "forecast_temp": 16.56,
+    "forecast_src": "ensemble",
+    "sigma": 1.15,
+    "opened_at": "2026-12-09T05:53:18.101Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.152
+  },
+  "positions": [
+    {
+      "market_id": "7673768",
+      "question": "Will the highest temperature in Tel Aviv be 16°C on December 10?",
+      "bucket_low": 16,
+      "bucket_high": 16,
+      "entry_price": 0.22,
+      "bid_at_entry": 0.19,
+      "spread": 0.03,
+      "shares": 181.82,
+      "cost": 40,
+      "p": 0.7,
+      "ev": 2.1818,
+      "edge": 0.3632,
+      "kelly": 0.1557,
+      "forecast_temp": 16.56,
+      "forecast_src": "ensemble",
+      "sigma": 1.15,
+      "opened_at": "2026-12-09T05:53:18.101Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.152
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -160,6 +210,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-09T05:53:18.101Z",
+      "horizon": "D+1",
+      "hours_left": 30.1,
+      "ecmwf": 16.5,
+      "hrrr": 16.5,
+      "metar": null,
+      "best": 16.4,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 16.5,
+          "gfs_seamless": 16.5,
+          "icon_seamless": 16.2
+        },
+        "mean": 16.4,
+        "spread": 0.2,
+        "gap": 0,
+        "llmEnhanced": false,
+        "membersMax": [
+          16,
+          16,
+          15.4,
+          16.1,
+          15.5,
+          16.6,
+          17.3,
+          15.8,
+          15.9,
+          16.4,
+          15.9,
+          16,
+          15.8,
+          16.6,
+          15.9,
+          16,
+          15.5,
+          16.6,
+          16.5,
+          16.4,
+          15.4,
+          16.3,
+          15.5,
+          16.2,
+          16.3,
+          16.4,
+          16.3,
+          15.2,
+          15.3,
+          16.5,
+          16.1,
+          16.6,
+          15.7,
+          15.5,
+          17.2,
+          16.6,
+          16.1,
+          15.6,
+          16.7,
+          16.1,
+          16.4,
+          16.1,
+          16.1,
+          16.5,
+          17.1,
+          16.6,
+          15.3,
+          16.3,
+          15.9,
+          16.3
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -178,6 +302,14 @@
       "top2_bucket": "17-18C",
       "top2_price": 0.28,
       "top2_sum": 0.765
+    },
+    {
+      "ts": "2026-12-09T05:53:18.101Z",
+      "top_bucket": "17-17C",
+      "top_price": 0.515,
+      "top2_bucket": "17-18C",
+      "top2_price": 0.245,
+      "top2_sum": 0.76
     }
   ],
   "all_outcomes": [
@@ -214,11 +346,11 @@
         12,
         12
       ],
-      "bid": 0.009,
-      "ask": 0.009,
-      "price": 0.009,
+      "bid": 0.003,
+      "ask": 0.003,
+      "price": 0.003,
       "spread": 0,
-      "volume": 392
+      "volume": 784
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 13°C on December 10?",
@@ -227,11 +359,11 @@
         13,
         13
       ],
-      "bid": 0.0135,
-      "ask": 0.0135,
-      "price": 0.0135,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 25
+      "volume": 210
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 14°C on December 10?",
@@ -240,11 +372,11 @@
         14,
         14
       ],
-      "bid": 0.031,
-      "ask": 0.031,
-      "price": 0.031,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 23
+      "volume": 318
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 15°C on December 10?",
@@ -253,11 +385,11 @@
         15,
         15
       ],
-      "bid": 0.0525,
-      "ask": 0.0525,
-      "price": 0.0525,
+      "bid": 0.024,
+      "ask": 0.024,
+      "price": 0.024,
       "spread": 0,
-      "volume": 264
+      "volume": 517
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 16°C on December 10?",
@@ -266,11 +398,11 @@
         16,
         16
       ],
-      "bid": 0.175,
-      "ask": 0.175,
-      "price": 0.175,
+      "bid": 0.205,
+      "ask": 0.205,
+      "price": 0.205,
       "spread": 0,
-      "volume": 465
+      "volume": 1190
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 17°C on December 10?",
@@ -279,11 +411,11 @@
         17,
         17
       ],
-      "bid": 0.485,
-      "ask": 0.485,
-      "price": 0.485,
+      "bid": 0.515,
+      "ask": 0.515,
+      "price": 0.515,
       "spread": 0,
-      "volume": 680
+      "volume": 1904
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 18°C on December 10?",
@@ -292,11 +424,11 @@
         18,
         18
       ],
-      "bid": 0.28,
-      "ask": 0.28,
-      "price": 0.28,
+      "bid": 0.245,
+      "ask": 0.245,
+      "price": 0.245,
       "spread": 0,
-      "volume": 334
+      "volume": 1540
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 19°C on December 10?",
@@ -305,11 +437,11 @@
         19,
         19
       ],
-      "bid": 0.0445,
-      "ask": 0.0445,
-      "price": 0.0445,
+      "bid": 0.0255,
+      "ask": 0.0255,
+      "price": 0.0255,
       "spread": 0,
-      "volume": 50
+      "volume": 397
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 20°C or higher on December 10?",

@@ -6,7 +6,7 @@
   "station": "EGLC",
   "event_end_date": "2026-12-08T12:00:00Z",
   "hours_at_discovery": 52.3,
-  "status": "closed",
+  "status": "resolved",
   "position": {
     "market_id": "7625985",
     "question": "Will the highest temperature in London be 11°C on December 8?",
@@ -57,10 +57,11 @@
       "close_reason": "stop_loss",
       "closed_at": "2026-12-06T17:15:19.670Z",
       "stop_price": 0.128,
-      "forecast_change_streak": 0
+      "forecast_change_streak": 0,
+      "resolved_hit": false
     }
   ],
-  "actual_temp": null,
+  "actual_temp": 10,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -788,5 +789,6 @@
       "volume": 45
     }
   ],
-  "created_at": "2026-12-06T07:44:03.674Z"
+  "created_at": "2026-12-06T07:44:03.674Z",
+  "metar_max": 10
 }
