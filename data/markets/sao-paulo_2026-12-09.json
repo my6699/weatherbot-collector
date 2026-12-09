@@ -6,10 +6,10 @@
   "station": "SBGR",
   "event_end_date": "2026-12-09T12:00:00Z",
   "hours_at_discovery": 37,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 29,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -311,6 +311,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-09T21:15:24.642Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 29.1,
+      "hrrr": 28.2,
+      "metar": 21,
+      "best": 28.9,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 29.1,
+          "gfs_seamless": 28.2,
+          "icon_seamless": 29.3
+        },
+        "mean": 28.9,
+        "spread": 0.7,
+        "gap": 0.9,
+        "llmEnhanced": false,
+        "membersMax": [
+          27.7,
+          29,
+          28.2,
+          28.4,
+          27.9,
+          28,
+          26.1,
+          27.4,
+          28.1,
+          28,
+          27.8,
+          26.5,
+          26,
+          26,
+          26.1,
+          27.3,
+          27.5,
+          26,
+          28.4,
+          28.1,
+          26.3,
+          27.7,
+          25.7,
+          27.6,
+          28.2,
+          27.4,
+          25.5,
+          28.4,
+          28,
+          28,
+          27.6,
+          26.8,
+          26.5,
+          26.8,
+          27.3,
+          27.7,
+          28,
+          28.2,
+          24.7,
+          24.7,
+          24.4,
+          28,
+          28.2,
+          27.6,
+          28.2,
+          27.9,
+          25.8,
+          27.5,
+          28.3,
+          27
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -345,6 +419,14 @@
       "top2_bucket": "27-28C",
       "top2_price": 0.195,
       "top2_sum": 0.275
+    },
+    {
+      "ts": "2026-12-09T21:15:24.642Z",
+      "top_bucket": "29-999C",
+      "top_price": 0.9995,
+      "top2_bucket": "20-21C",
+      "top2_price": 0.0005,
+      "top2_sum": 0.001
     }
   ],
   "all_outcomes": [
@@ -407,11 +489,11 @@
         23,
         23
       ],
-      "bid": 0.001,
-      "ask": 0.001,
-      "price": 0.001,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 165
+      "volume": 467
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 24°C on December 9?",
@@ -420,11 +502,11 @@
         24,
         24
       ],
-      "bid": 0.001,
-      "ask": 0.001,
-      "price": 0.001,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 191
+      "volume": 434
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 25°C on December 9?",
@@ -433,11 +515,11 @@
         25,
         25
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 242
+      "volume": 797
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 26°C on December 9?",
@@ -446,11 +528,11 @@
         26,
         26
       ],
-      "bid": 0.008,
-      "ask": 0.008,
-      "price": 0.008,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 396
+      "volume": 1899
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 27°C on December 9?",
@@ -459,11 +541,11 @@
         27,
         27
       ],
-      "bid": 0.08,
-      "ask": 0.08,
-      "price": 0.08,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1156
+      "volume": 1955
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 28°C on December 9?",
@@ -472,11 +554,11 @@
         28,
         28
       ],
-      "bid": 0.195,
-      "ask": 0.195,
-      "price": 0.195,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 594
+      "volume": 3456
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 29°C or higher on December 9?",
@@ -485,12 +567,13 @@
         29,
         999
       ],
-      "bid": 0.725,
-      "ask": 0.725,
-      "price": 0.725,
-      "spread": 0,
-      "volume": 3784
+      "bid": 0.9995,
+      "ask": 0.999,
+      "price": 0.9995,
+      "spread": -0.0005,
+      "volume": 5139
     }
   ],
-  "created_at": "2026-12-07T22:59:21.078Z"
+  "created_at": "2026-12-07T22:59:21.078Z",
+  "metar_max": 20
 }

@@ -6,10 +6,10 @@
   "station": "RJTT",
   "event_end_date": "2026-12-09T12:00:00Z",
   "hours_at_discovery": 51.5,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 15,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -383,6 +383,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-09T21:15:11.087Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 10,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -425,6 +436,14 @@
       "top2_bucket": "15-16C",
       "top2_price": 0.0035,
       "top2_sum": 1
+    },
+    {
+      "ts": "2026-12-09T21:15:11.087Z",
+      "top_bucket": "15-15C",
+      "top_price": 1,
+      "top2_bucket": "14-15C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -435,11 +454,11 @@
         -999,
         10
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 70
+      "volume": 2050
     },
     {
       "question": "Will the highest temperature in Tokyo be 11°C on December 9?",
@@ -448,11 +467,11 @@
         11,
         11
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 251
+      "volume": 2241
     },
     {
       "question": "Will the highest temperature in Tokyo be 12°C on December 9?",
@@ -461,9 +480,9 @@
         12,
         12
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1755
     },
@@ -474,11 +493,11 @@
         13,
         13
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 5166
+      "volume": 5267
     },
     {
       "question": "Will the highest temperature in Tokyo be 14°C on December 9?",
@@ -487,9 +506,9 @@
         14,
         14
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 9612
     },
@@ -500,11 +519,11 @@
         15,
         15
       ],
-      "bid": 0.9965,
-      "ask": 0.9965,
-      "price": 0.9965,
-      "spread": 0,
-      "volume": 6440
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 7745
     },
     {
       "question": "Will the highest temperature in Tokyo be 16°C on December 9?",
@@ -513,11 +532,11 @@
         16,
         16
       ],
-      "bid": 0.0035,
-      "ask": 0.0035,
-      "price": 0.0035,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 10988
+      "volume": 11909
     },
     {
       "question": "Will the highest temperature in Tokyo be 17°C on December 9?",
@@ -526,9 +545,9 @@
         17,
         17
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 4447
     },
@@ -539,11 +558,11 @@
         18,
         18
       ],
-      "bid": 0.001,
-      "ask": 0.001,
-      "price": 0.001,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 2268
+      "volume": 2273
     },
     {
       "question": "Will the highest temperature in Tokyo be 19°C on December 9?",
@@ -552,9 +571,9 @@
         19,
         19
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1245
     },
@@ -565,12 +584,13 @@
         20,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 823
     }
   ],
-  "created_at": "2026-12-07T08:27:19.500Z"
+  "created_at": "2026-12-07T08:27:19.500Z",
+  "metar_max": 15
 }

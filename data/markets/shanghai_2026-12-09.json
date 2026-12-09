@@ -6,10 +6,10 @@
   "station": "ZSPD",
   "event_end_date": "2026-12-09T12:00:00Z",
   "hours_at_discovery": 51.5,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 11,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -384,6 +384,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-09T21:15:11.920Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 7,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -426,6 +437,14 @@
       "top2_bucket": "11-12C",
       "top2_price": 0.0095,
       "top2_sum": 0.997
+    },
+    {
+      "ts": "2026-12-09T21:15:11.920Z",
+      "top_bucket": "11-11C",
+      "top_price": 1,
+      "top2_bucket": "10-11C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -436,9 +455,9 @@
         -999,
         6
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 531
     },
@@ -449,9 +468,9 @@
         7,
         7
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1586
     },
@@ -462,9 +481,9 @@
         8,
         8
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 4095
     },
@@ -475,11 +494,11 @@
         9,
         9
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 9907
+      "volume": 10195
     },
     {
       "question": "Will the highest temperature in Shanghai be 10°C on December 9?",
@@ -488,11 +507,11 @@
         10,
         10
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 10642
+      "volume": 11725
     },
     {
       "question": "Will the highest temperature in Shanghai be 11°C on December 9?",
@@ -501,11 +520,11 @@
         11,
         11
       ],
-      "bid": 0.9875,
-      "ask": 0.9875,
-      "price": 0.9875,
-      "spread": 0,
-      "volume": 10414
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 12932
     },
     {
       "question": "Will the highest temperature in Shanghai be 12°C on December 9?",
@@ -514,11 +533,11 @@
         12,
         12
       ],
-      "bid": 0.0095,
-      "ask": 0.0115,
-      "price": 0.0095,
-      "spread": 0.002,
-      "volume": 3569
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
+      "spread": 0,
+      "volume": 4894
     },
     {
       "question": "Will the highest temperature in Shanghai be 13°C on December 9?",
@@ -527,11 +546,11 @@
         13,
         13
       ],
-      "bid": 0.004,
-      "ask": 0.004,
-      "price": 0.004,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1880
+      "volume": 1890
     },
     {
       "question": "Will the highest temperature in Shanghai be 14°C on December 9?",
@@ -540,9 +559,9 @@
         14,
         14
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 552
     },
@@ -553,9 +572,9 @@
         15,
         15
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 597
     },
@@ -566,12 +585,13 @@
         16,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 777
     }
   ],
-  "created_at": "2026-12-07T08:27:22.027Z"
+  "created_at": "2026-12-07T08:27:22.027Z",
+  "metar_max": 11
 }
