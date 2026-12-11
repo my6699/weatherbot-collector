@@ -6,10 +6,10 @@
   "station": "RJTT",
   "event_end_date": "2026-12-11T12:00:00Z",
   "hours_at_discovery": 54.1,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 13,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -312,6 +312,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-11T20:59:51.737Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 12,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -346,6 +357,14 @@
       "top2_bucket": "12-13C",
       "top2_price": 0.53,
       "top2_sum": 0.81
+    },
+    {
+      "ts": "2026-12-11T20:59:51.737Z",
+      "top_bucket": "13-13C",
+      "top_price": 1,
+      "top2_bucket": "12-13C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -356,9 +375,9 @@
         -999,
         8
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 135
     },
@@ -369,9 +388,9 @@
         9,
         9
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 535
     },
@@ -382,9 +401,9 @@
         10,
         10
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 703
     },
@@ -395,11 +414,11 @@
         11,
         11
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 3937
+      "volume": 3979
     },
     {
       "question": "Will the highest temperature in Tokyo be 12°C on December 11?",
@@ -408,11 +427,11 @@
         12,
         12
       ],
-      "bid": 0.28,
-      "ask": 0.28,
-      "price": 0.28,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 4955
+      "volume": 13039
     },
     {
       "question": "Will the highest temperature in Tokyo be 13°C on December 11?",
@@ -421,11 +440,11 @@
         13,
         13
       ],
-      "bid": 0.53,
-      "ask": 0.53,
-      "price": 0.53,
-      "spread": 0,
-      "volume": 3262
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 6102
     },
     {
       "question": "Will the highest temperature in Tokyo be 14°C on December 11?",
@@ -434,11 +453,11 @@
         14,
         14
       ],
-      "bid": 0.165,
-      "ask": 0.165,
-      "price": 0.165,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 4142
+      "volume": 6659
     },
     {
       "question": "Will the highest temperature in Tokyo be 15°C on December 11?",
@@ -447,11 +466,11 @@
         15,
         15
       ],
-      "bid": 0.0085,
-      "ask": 0.0085,
-      "price": 0.0085,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 2109
+      "volume": 5609
     },
     {
       "question": "Will the highest temperature in Tokyo be 16°C on December 11?",
@@ -460,11 +479,11 @@
         16,
         16
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1862
+      "volume": 3399
     },
     {
       "question": "Will the highest temperature in Tokyo be 17°C on December 11?",
@@ -473,11 +492,11 @@
         17,
         17
       ],
-      "bid": 0.0015,
-      "ask": 0.0015,
-      "price": 0.0015,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1140
+      "volume": 1179
     },
     {
       "question": "Will the highest temperature in Tokyo be 18°C or higher on December 11?",
@@ -486,12 +505,13 @@
         18,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1680
     }
   ],
-  "created_at": "2026-12-09T05:53:09.511Z"
+  "created_at": "2026-12-09T05:53:09.511Z",
+  "metar_max": 12
 }

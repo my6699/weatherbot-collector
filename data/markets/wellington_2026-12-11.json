@@ -6,10 +6,10 @@
   "station": "NZWN",
   "event_end_date": "2026-12-11T12:00:00Z",
   "hours_at_discovery": 54.1,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 21,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -308,6 +308,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-11T21:01:00.365Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 20,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -342,6 +353,14 @@
       "top2_bucket": "21-22C",
       "top2_price": 0.006,
       "top2_sum": 0.995
+    },
+    {
+      "ts": "2026-12-11T21:01:00.365Z",
+      "top_bucket": "21-21C",
+      "top_price": 1,
+      "top2_bucket": "20-21C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -352,9 +371,9 @@
         -999,
         13
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 319
     },
@@ -365,9 +384,9 @@
         14,
         14
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 319
     },
@@ -378,9 +397,9 @@
         15,
         15
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 237
     },
@@ -391,9 +410,9 @@
         16,
         16
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 338
     },
@@ -404,9 +423,9 @@
         17,
         17
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 793
     },
@@ -417,9 +436,9 @@
         18,
         18
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 2797
     },
@@ -430,11 +449,11 @@
         19,
         19
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6468
+      "volume": 6520
     },
     {
       "question": "Will the highest temperature in Wellington be 20°C on December 11?",
@@ -443,11 +462,11 @@
         20,
         20
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 8570
+      "volume": 8618
     },
     {
       "question": "Will the highest temperature in Wellington be 21°C on December 11?",
@@ -456,11 +475,11 @@
         21,
         21
       ],
-      "bid": 0.989,
-      "ask": 0.989,
-      "price": 0.989,
-      "spread": 0,
-      "volume": 6060
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 7553
     },
     {
       "question": "Will the highest temperature in Wellington be 22°C on December 11?",
@@ -469,11 +488,11 @@
         22,
         22
       ],
-      "bid": 0.006,
-      "ask": 0.006,
-      "price": 0.006,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 5019
+      "volume": 5466
     },
     {
       "question": "Will the highest temperature in Wellington be 23°C or higher on December 11?",
@@ -482,12 +501,13 @@
         23,
         999
       ],
-      "bid": 0.009,
-      "ask": 0.009,
-      "price": 0.009,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 3172
+      "volume": 3210
     }
   ],
-  "created_at": "2026-12-09T05:53:25.560Z"
+  "created_at": "2026-12-09T05:53:25.560Z",
+  "metar_max": 21
 }

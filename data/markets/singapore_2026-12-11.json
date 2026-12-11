@@ -6,10 +6,10 @@
   "station": "WSSS",
   "event_end_date": "2026-12-11T12:00:00Z",
   "hours_at_discovery": 54.1,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 33,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -309,6 +309,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-11T20:59:55.174Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 27,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -343,6 +354,14 @@
       "top2_bucket": "32-33C",
       "top2_price": 0.55,
       "top2_sum": 0.92
+    },
+    {
+      "ts": "2026-12-11T20:59:55.174Z",
+      "top_bucket": "33-33C",
+      "top_price": 1,
+      "top2_bucket": "32-33C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -353,9 +372,9 @@
         -999,
         27
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 135
     },
@@ -366,9 +385,9 @@
         28,
         28
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 296
     },
@@ -379,9 +398,9 @@
         29,
         29
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 361
     },
@@ -392,9 +411,9 @@
         30,
         30
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1399
     },
@@ -405,11 +424,11 @@
         31,
         31
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 830
+      "volume": 1304
     },
     {
       "question": "Will the highest temperature in Singapore be 32°C on December 11?",
@@ -418,11 +437,11 @@
         32,
         32
       ],
-      "bid": 0.37,
-      "ask": 0.37,
-      "price": 0.37,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1228
+      "volume": 2529
     },
     {
       "question": "Will the highest temperature in Singapore be 33°C on December 11?",
@@ -431,11 +450,11 @@
         33,
         33
       ],
-      "bid": 0.55,
-      "ask": 0.55,
-      "price": 0.55,
-      "spread": 0,
-      "volume": 2863
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 4534
     },
     {
       "question": "Will the highest temperature in Singapore be 34°C on December 11?",
@@ -444,11 +463,11 @@
         34,
         34
       ],
-      "bid": 0.0395,
-      "ask": 0.0395,
-      "price": 0.0395,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1220
+      "volume": 2585
     },
     {
       "question": "Will the highest temperature in Singapore be 35°C on December 11?",
@@ -457,11 +476,11 @@
         35,
         35
       ],
-      "bid": 0.0035,
-      "ask": 0.0035,
-      "price": 0.0035,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 758
+      "volume": 930
     },
     {
       "question": "Will the highest temperature in Singapore be 36°C on December 11?",
@@ -470,9 +489,9 @@
         36,
         36
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 45
     },
@@ -483,12 +502,13 @@
         37,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 35
     }
   ],
-  "created_at": "2026-12-09T05:53:15.988Z"
+  "created_at": "2026-12-09T05:53:15.988Z",
+  "metar_max": 32
 }

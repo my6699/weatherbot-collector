@@ -6,10 +6,10 @@
   "station": "VILK",
   "event_end_date": "2026-12-11T12:00:00Z",
   "hours_at_discovery": 54.1,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 26,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -310,6 +310,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-11T21:00:06.036Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 17,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -344,6 +355,14 @@
       "top2_bucket": "26-27C",
       "top2_price": 0.215,
       "top2_sum": 0.865
+    },
+    {
+      "ts": "2026-12-11T21:00:06.036Z",
+      "top_bucket": "26-26C",
+      "top_price": 1,
+      "top2_bucket": "25-26C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -354,11 +373,11 @@
         -999,
         22
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 189
+      "volume": 194
     },
     {
       "question": "Will the highest temperature in Lucknow be 23°C on December 11?",
@@ -367,11 +386,11 @@
         23,
         23
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 261
+      "volume": 266
     },
     {
       "question": "Will the highest temperature in Lucknow be 24°C on December 11?",
@@ -380,11 +399,11 @@
         24,
         24
       ],
-      "bid": 0.0035,
-      "ask": 0.0035,
-      "price": 0.0035,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 729
+      "volume": 816
     },
     {
       "question": "Will the highest temperature in Lucknow be 25°C on December 11?",
@@ -393,11 +412,11 @@
         25,
         25
       ],
-      "bid": 0.115,
-      "ask": 0.115,
-      "price": 0.115,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1459
+      "volume": 3198
     },
     {
       "question": "Will the highest temperature in Lucknow be 26°C on December 11?",
@@ -406,11 +425,11 @@
         26,
         26
       ],
-      "bid": 0.65,
-      "ask": 0.65,
-      "price": 0.65,
-      "spread": 0,
-      "volume": 5335
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 8006
     },
     {
       "question": "Will the highest temperature in Lucknow be 27°C on December 11?",
@@ -419,11 +438,11 @@
         27,
         27
       ],
-      "bid": 0.215,
-      "ask": 0.215,
-      "price": 0.215,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 3541
+      "volume": 5139
     },
     {
       "question": "Will the highest temperature in Lucknow be 28°C on December 11?",
@@ -432,11 +451,11 @@
         28,
         28
       ],
-      "bid": 0.0055,
-      "ask": 0.0055,
-      "price": 0.0055,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 677
+      "volume": 886
     },
     {
       "question": "Will the highest temperature in Lucknow be 29°C on December 11?",
@@ -445,9 +464,9 @@
         29,
         29
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 291
     },
@@ -458,9 +477,9 @@
         30,
         30
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 197
     },
@@ -471,9 +490,9 @@
         31,
         31
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 209
     },
@@ -484,12 +503,13 @@
         32,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 155
     }
   ],
-  "created_at": "2026-12-09T05:53:17.623Z"
+  "created_at": "2026-12-09T05:53:17.623Z",
+  "metar_max": 18
 }
