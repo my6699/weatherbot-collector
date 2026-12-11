@@ -6,7 +6,7 @@
   "station": "LLBG",
   "event_end_date": "2026-12-10T12:00:00Z",
   "hours_at_discovery": 51.7,
-  "status": "open",
+  "status": "resolved",
   "position": {
     "market_id": "7673768",
     "question": "Will the highest temperature in Tel Aviv be 16°C on December 10?",
@@ -51,19 +51,20 @@
       "forecast_src": "ensemble",
       "sigma": 1.15,
       "opened_at": "2026-12-09T05:53:18.101Z",
-      "status": "open",
-      "pnl": null,
-      "exit_price": null,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "closed",
+      "pnl": 141.82,
+      "exit_price": 1,
+      "close_reason": "resolved",
+      "closed_at": "2026-12-11T03:34:34.425Z",
       "stop_price": 0.22,
       "forecast_change_streak": 0,
-      "trailing_activated": true
+      "trailing_activated": true,
+      "resolved_hit": true
     }
   ],
-  "actual_temp": null,
-  "resolved_outcome": null,
-  "pnl": null,
+  "actual_temp": 16,
+  "resolved_outcome": "win",
+  "pnl": 141.82,
   "forecast_snapshots": [
     {
       "ts": "2026-12-08T08:17:19.774Z",
@@ -623,5 +624,6 @@
       "volume": 676
     }
   ],
-  "created_at": "2026-12-08T08:17:20.322Z"
+  "created_at": "2026-12-08T08:17:20.322Z",
+  "metar_max": 16
 }
