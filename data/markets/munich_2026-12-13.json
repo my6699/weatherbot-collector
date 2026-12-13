@@ -6,7 +6,7 @@
   "station": "EDDM",
   "event_end_date": "2026-12-13T12:00:00Z",
   "hours_at_discovery": 39,
-  "status": "open",
+  "status": "closed",
   "position": null,
   "positions": [],
   "actual_temp": null,
@@ -234,6 +234,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-13T17:56:22.354Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 5.1,
+      "hrrr": 6.4,
+      "metar": 6,
+      "best": 5.6,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 5.1,
+          "gfs_seamless": 6.4,
+          "icon_seamless": 5.8
+        },
+        "mean": 5.6,
+        "spread": 0.8,
+        "gap": 1.3,
+        "llmEnhanced": false,
+        "membersMax": [
+          5,
+          4.5,
+          4.5,
+          4.4,
+          4.7,
+          4.8,
+          4.6,
+          4.7,
+          4.3,
+          4.8,
+          4.3,
+          4.3,
+          5.1,
+          4.2,
+          5.1,
+          4,
+          4.9,
+          4.5,
+          4.6,
+          3.9,
+          4.4,
+          4.5,
+          4.7,
+          4.3,
+          3.8,
+          4.1,
+          4.1,
+          4.6,
+          4.2,
+          4.2,
+          4.9,
+          5,
+          3.9,
+          4.7,
+          4.5,
+          4.7,
+          4.7,
+          4,
+          4.5,
+          4.1,
+          4.6,
+          4.3,
+          3.9,
+          4.6,
+          4.7,
+          4.3,
+          3.8,
+          4.7,
+          4.3,
+          4
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -260,6 +334,14 @@
       "top2_bucket": "6-7C",
       "top2_price": 0.705,
       "top2_sum": 0.95
+    },
+    {
+      "ts": "2026-12-13T17:56:22.354Z",
+      "top_bucket": "6-6C",
+      "top_price": 0.895,
+      "top2_bucket": "6-7C",
+      "top2_price": 0.125,
+      "top2_sum": 1.02
     }
   ],
   "all_outcomes": [
@@ -300,7 +382,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 100
+      "volume": 110
     },
     {
       "question": "Will the highest temperature in Munich be 4°C on December 13?",
@@ -309,11 +391,11 @@
         4,
         4
       ],
-      "bid": 0.0015,
-      "ask": 0.0015,
-      "price": 0.0015,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 756
+      "volume": 1010
     },
     {
       "question": "Will the highest temperature in Munich be 5°C on December 13?",
@@ -322,11 +404,11 @@
         5,
         5
       ],
-      "bid": 0.017,
-      "ask": 0.017,
-      "price": 0.017,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1234
+      "volume": 4448
     },
     {
       "question": "Will the highest temperature in Munich be 6°C on December 13?",
@@ -335,11 +417,11 @@
         6,
         6
       ],
-      "bid": 0.245,
-      "ask": 0.245,
-      "price": 0.245,
+      "bid": 0.895,
+      "ask": 0.895,
+      "price": 0.895,
       "spread": 0,
-      "volume": 4855
+      "volume": 7843
     },
     {
       "question": "Will the highest temperature in Munich be 7°C on December 13?",
@@ -348,11 +430,11 @@
         7,
         7
       ],
-      "bid": 0.705,
-      "ask": 0.705,
-      "price": 0.705,
+      "bid": 0.125,
+      "ask": 0.125,
+      "price": 0.125,
       "spread": 0,
-      "volume": 4221
+      "volume": 6614
     },
     {
       "question": "Will the highest temperature in Munich be 8°C on December 13?",
@@ -361,11 +443,11 @@
         8,
         8
       ],
-      "bid": 0.042,
-      "ask": 0.042,
-      "price": 0.042,
+      "bid": 0.0015,
+      "ask": 0.0015,
+      "price": 0.0015,
       "spread": 0,
-      "volume": 1530
+      "volume": 3130
     },
     {
       "question": "Will the highest temperature in Munich be 9°C on December 13?",
@@ -374,11 +456,11 @@
         9,
         9
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 322
+      "volume": 409
     },
     {
       "question": "Will the highest temperature in Munich be 10°C on December 13?",

@@ -6,10 +6,10 @@
   "station": "RJTT",
   "event_end_date": "2026-12-13T12:00:00Z",
   "hours_at_discovery": 39,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 11,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -236,6 +236,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-13T17:56:26.670Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 9,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -262,6 +273,14 @@
       "top2_bucket": "11-12C",
       "top2_price": 0.36,
       "top2_sum": 0.995
+    },
+    {
+      "ts": "2026-12-13T17:56:26.670Z",
+      "top_bucket": "11-11C",
+      "top_price": 1,
+      "top2_bucket": "10-11C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -272,9 +291,9 @@
         -999,
         6
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 135
     },
@@ -285,9 +304,9 @@
         7,
         7
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 183
     },
@@ -298,9 +317,9 @@
         8,
         8
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 282
     },
@@ -311,9 +330,9 @@
         9,
         9
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 883
     },
@@ -324,11 +343,11 @@
         10,
         10
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 4642
+      "volume": 4671
     },
     {
       "question": "Will the highest temperature in Tokyo be 11°C on December 13?",
@@ -337,11 +356,11 @@
         11,
         11
       ],
-      "bid": 0.635,
-      "ask": 0.635,
-      "price": 0.635,
-      "spread": 0,
-      "volume": 5350
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 8279
     },
     {
       "question": "Will the highest temperature in Tokyo be 12°C on December 13?",
@@ -350,11 +369,11 @@
         12,
         12
       ],
-      "bid": 0.36,
-      "ask": 0.36,
-      "price": 0.36,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 4879
+      "volume": 6646
     },
     {
       "question": "Will the highest temperature in Tokyo be 13°C on December 13?",
@@ -363,11 +382,11 @@
         13,
         13
       ],
-      "bid": 0.01,
-      "ask": 0.01,
-      "price": 0.01,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 2131
+      "volume": 2981
     },
     {
       "question": "Will the highest temperature in Tokyo be 14°C on December 13?",
@@ -376,11 +395,11 @@
         14,
         14
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1345
+      "volume": 1508
     },
     {
       "question": "Will the highest temperature in Tokyo be 15°C on December 13?",
@@ -389,9 +408,9 @@
         15,
         15
       ],
-      "bid": 0.001,
-      "ask": 0.001,
-      "price": 0.001,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1011
     },
@@ -402,12 +421,13 @@
         16,
         999
       ],
-      "bid": 0.001,
-      "ask": 0.001,
-      "price": 0.001,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 674
     }
   ],
-  "created_at": "2026-12-11T20:59:52.314Z"
+  "created_at": "2026-12-11T20:59:52.314Z",
+  "metar_max": 11
 }

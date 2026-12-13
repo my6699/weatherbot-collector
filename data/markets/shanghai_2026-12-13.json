@@ -6,10 +6,10 @@
   "station": "ZSPD",
   "event_end_date": "2026-12-13T12:00:00Z",
   "hours_at_discovery": 39,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 15,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -236,6 +236,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-13T17:56:27.489Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 10,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -262,6 +273,14 @@
       "top2_bucket": "15-16C",
       "top2_price": 0.0305,
       "top2_sum": 0.961
+    },
+    {
+      "ts": "2026-12-13T17:56:27.489Z",
+      "top_bucket": "15-15C",
+      "top_price": 1,
+      "top2_bucket": "14-15C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -272,9 +291,9 @@
         -999,
         8
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 367
     },
@@ -285,9 +304,9 @@
         9,
         9
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 809
     },
@@ -298,9 +317,9 @@
         10,
         10
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 160
     },
@@ -311,9 +330,9 @@
         11,
         11
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1097
     },
@@ -324,11 +343,11 @@
         12,
         12
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 3702
+      "volume": 3803
     },
     {
       "question": "Will the highest temperature in Shanghai be 13°C on December 13?",
@@ -337,11 +356,11 @@
         13,
         13
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 13874
+      "volume": 13879
     },
     {
       "question": "Will the highest temperature in Shanghai be 14°C on December 13?",
@@ -350,11 +369,11 @@
         14,
         14
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 7490
+      "volume": 7537
     },
     {
       "question": "Will the highest temperature in Shanghai be 15°C on December 13?",
@@ -363,11 +382,11 @@
         15,
         15
       ],
-      "bid": 0.9305,
-      "ask": 0.9305,
-      "price": 0.9305,
-      "spread": 0,
-      "volume": 7597
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 9141
     },
     {
       "question": "Will the highest temperature in Shanghai be 16°C on December 13?",
@@ -376,11 +395,11 @@
         16,
         16
       ],
-      "bid": 0.0305,
-      "ask": 0.0305,
-      "price": 0.0305,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 3260
+      "volume": 4306
     },
     {
       "question": "Will the highest temperature in Shanghai be 17°C on December 13?",
@@ -389,11 +408,11 @@
         17,
         17
       ],
-      "bid": 0.0405,
-      "ask": 0.0405,
-      "price": 0.0405,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 2115
+      "volume": 2696
     },
     {
       "question": "Will the highest temperature in Shanghai be 18°C or higher on December 13?",
@@ -402,12 +421,13 @@
         18,
         999
       ],
-      "bid": 0.0015,
-      "ask": 0.0015,
-      "price": 0.0015,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1483
     }
   ],
-  "created_at": "2026-12-11T20:59:53.303Z"
+  "created_at": "2026-12-11T20:59:53.303Z",
+  "metar_max": 15
 }
