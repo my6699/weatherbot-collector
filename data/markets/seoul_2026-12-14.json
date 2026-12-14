@@ -51,11 +51,11 @@
       "forecast_src": "ensemble",
       "sigma": 1.15,
       "opened_at": "2026-12-13T03:00:13.565Z",
-      "status": "open",
-      "pnl": null,
-      "exit_price": null,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "closed",
+      "pnl": -39.83,
+      "exit_price": 0.0005,
+      "close_reason": "stop_loss",
+      "closed_at": "2026-12-14T08:01:36.751Z",
       "stop_price": 0.072,
       "forecast_change_streak": 0
     }
@@ -286,6 +286,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-14T08:01:36.751Z",
+      "horizon": "D+0",
+      "hours_left": 4,
+      "ecmwf": 7.3,
+      "hrrr": 7.8,
+      "metar": 8,
+      "best": 7.6,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 7.3,
+          "gfs_seamless": 7.8,
+          "icon_seamless": 8.2
+        },
+        "mean": 7.6,
+        "spread": 0.6,
+        "gap": 0.5,
+        "llmEnhanced": false,
+        "membersMax": [
+          7.3,
+          5.4,
+          7.2,
+          6.5,
+          6,
+          7.9,
+          6.2,
+          6.8,
+          6.3,
+          6.3,
+          6.4,
+          6,
+          5.5,
+          6.9,
+          6.6,
+          6.4,
+          6.7,
+          6.3,
+          6.7,
+          7.5,
+          7.3,
+          7.2,
+          6.9,
+          6.4,
+          6,
+          6.2,
+          6.7,
+          7.1,
+          6.3,
+          5.3,
+          6.3,
+          7,
+          7.3,
+          7.3,
+          6.9,
+          7.4,
+          7.1,
+          6.1,
+          6.8,
+          6.5,
+          7.3,
+          6.6,
+          6.8,
+          6.8,
+          6,
+          5.8,
+          6.2,
+          5.7,
+          6.1,
+          6
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -312,6 +386,14 @@
       "top2_bucket": "8-9C",
       "top2_price": 0.33,
       "top2_sum": 0.865
+    },
+    {
+      "ts": "2026-12-14T08:01:36.751Z",
+      "top_bucket": "9-9C",
+      "top_price": 0.7475,
+      "top2_bucket": "9-10C",
+      "top2_price": 0.0585,
+      "top2_sum": 0.806
     }
   ],
   "all_outcomes": [
@@ -348,11 +430,11 @@
         6,
         6
       ],
-      "bid": 0.0085,
-      "ask": 0.0085,
-      "price": 0.0085,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 454
+      "volume": 621
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 7°C on December 14?",
@@ -361,11 +443,11 @@
         7,
         7
       ],
-      "bid": 0.105,
-      "ask": 0.105,
-      "price": 0.105,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1749
+      "volume": 6885
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 8°C on December 14?",
@@ -374,11 +456,11 @@
         8,
         8
       ],
-      "bid": 0.535,
-      "ask": 0.535,
-      "price": 0.535,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 2669
+      "volume": 7229
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 9°C on December 14?",
@@ -387,11 +469,11 @@
         9,
         9
       ],
-      "bid": 0.33,
-      "ask": 0.33,
-      "price": 0.33,
+      "bid": 0.7475,
+      "ask": 0.7475,
+      "price": 0.7475,
       "spread": 0,
-      "volume": 3522
+      "volume": 5352
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 10°C on December 14?",
@@ -400,11 +482,11 @@
         10,
         10
       ],
-      "bid": 0.0245,
-      "ask": 0.0245,
-      "price": 0.0245,
+      "bid": 0.0585,
+      "ask": 0.0585,
+      "price": 0.0585,
       "spread": 0,
-      "volume": 806
+      "volume": 3459
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 11°C on December 14?",
@@ -413,11 +495,11 @@
         11,
         11
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 326
+      "volume": 671
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 12°C on December 14?",
