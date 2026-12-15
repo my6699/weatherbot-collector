@@ -6,7 +6,7 @@
   "station": "SBGR",
   "event_end_date": "2026-12-14T12:00:00Z",
   "hours_at_discovery": 48.8,
-  "status": "open",
+  "status": "resolved",
   "position": {
     "market_id": "7764929",
     "question": "Will the highest temperature in Sao Paulo be 33°C on December 14?",
@@ -51,18 +51,19 @@
       "forecast_src": "ensemble",
       "sigma": 1.3,
       "opened_at": "2026-12-13T17:56:34.977Z",
-      "status": "open",
-      "pnl": null,
-      "exit_price": null,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "closed",
+      "pnl": -40,
+      "exit_price": 0,
+      "close_reason": "resolved",
+      "closed_at": "2026-12-15T05:16:48.283Z",
       "stop_price": 0.072,
-      "forecast_change_streak": 0
+      "forecast_change_streak": 0,
+      "resolved_hit": false
     }
   ],
-  "actual_temp": null,
-  "resolved_outcome": null,
-  "pnl": null,
+  "actual_temp": 34,
+  "resolved_outcome": "loss",
+  "pnl": -40,
   "forecast_snapshots": [
     {
       "ts": "2026-12-12T11:12:39.625Z",
@@ -543,5 +544,6 @@
       "volume": 641
     }
   ],
-  "created_at": "2026-12-12T11:12:40.168Z"
+  "created_at": "2026-12-12T11:12:40.168Z",
+  "metar_max": 34
 }
