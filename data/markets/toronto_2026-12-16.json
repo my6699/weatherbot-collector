@@ -6,7 +6,7 @@
   "station": "CYYZ",
   "event_end_date": "2026-12-16T12:00:00Z",
   "hours_at_discovery": 30.7,
-  "status": "open",
+  "status": "closed",
   "position": null,
   "positions": [],
   "actual_temp": null,
@@ -161,6 +161,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-16T12:30:24.332Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 0.9,
+      "hrrr": 1.6,
+      "metar": 0,
+      "best": 1.4,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 0.9,
+          "gfs_seamless": 1.6,
+          "icon_seamless": 2.4
+        },
+        "mean": 1.4,
+        "spread": 1,
+        "gap": 0.7,
+        "llmEnhanced": false,
+        "membersMax": [
+          0.7,
+          0.3,
+          0.9,
+          1.4,
+          0.7,
+          0.8,
+          0.7,
+          0.2,
+          0,
+          0.3,
+          0.2,
+          0.2,
+          0.7,
+          0.4,
+          0.6,
+          0.4,
+          0.6,
+          1.4,
+          0.3,
+          0.4,
+          0.7,
+          0.6,
+          1.1,
+          1.1,
+          0.6,
+          0.8,
+          -0.1,
+          0.3,
+          0.6,
+          0.5,
+          0.3,
+          0.6,
+          0.8,
+          0.6,
+          0.7,
+          0.4,
+          0.2,
+          0.4,
+          0.2,
+          -0.1,
+          0.7,
+          0.7,
+          0.5,
+          1.1,
+          1.2,
+          0.5,
+          0.2,
+          0.5,
+          0.2,
+          0.5
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -179,6 +253,14 @@
       "top2_bucket": "2-3C",
       "top2_price": 0.415,
       "top2_sum": 0.9
+    },
+    {
+      "ts": "2026-12-16T12:30:24.332Z",
+      "top_bucket": "3-3C",
+      "top_price": 0.53,
+      "top2_bucket": "2-3C",
+      "top2_price": 0.53,
+      "top2_sum": 0.915
     }
   ],
   "all_outcomes": [
@@ -189,11 +271,11 @@
         -999,
         -4
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 35
+      "volume": 60
     },
     {
       "question": "Will the highest temperature in Toronto be -3°C on December 16?",
@@ -202,11 +284,11 @@
         -3,
         -3
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 35
+      "volume": 60
     },
     {
       "question": "Will the highest temperature in Toronto be -2°C on December 16?",
@@ -215,11 +297,11 @@
         -2,
         -2
       ],
-      "bid": 0.0035,
-      "ask": 0.0035,
-      "price": 0.0035,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 35
+      "volume": 60
     },
     {
       "question": "Will the highest temperature in Toronto be -1°C on December 16?",
@@ -228,11 +310,11 @@
         -1,
         -1
       ],
-      "bid": 0.0135,
-      "ask": 0.0135,
-      "price": 0.0135,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 94
+      "volume": 102
     },
     {
       "question": "Will the highest temperature in Toronto be 0°C on December 16?",
@@ -241,11 +323,11 @@
         0,
         0
       ],
-      "bid": 0.0105,
-      "ask": 0.0105,
-      "price": 0.0105,
+      "bid": 0.0135,
+      "ask": 0.0135,
+      "price": 0.0135,
       "spread": 0,
-      "volume": 147
+      "volume": 308
     },
     {
       "question": "Will the highest temperature in Toronto be 1°C on December 16?",
@@ -254,11 +336,11 @@
         1,
         1
       ],
-      "bid": 0.075,
-      "ask": 0.075,
-      "price": 0.075,
+      "bid": 0.05,
+      "ask": 0.05,
+      "price": 0.05,
       "spread": 0,
-      "volume": 473
+      "volume": 697
     },
     {
       "question": "Will the highest temperature in Toronto be 2°C on December 16?",
@@ -267,11 +349,11 @@
         2,
         2
       ],
-      "bid": 0.485,
-      "ask": 0.485,
-      "price": 0.485,
+      "bid": 0.385,
+      "ask": 0.385,
+      "price": 0.385,
       "spread": 0,
-      "volume": 799
+      "volume": 1166
     },
     {
       "question": "Will the highest temperature in Toronto be 3°C on December 16?",
@@ -280,11 +362,11 @@
         3,
         3
       ],
-      "bid": 0.415,
-      "ask": 0.415,
-      "price": 0.415,
+      "bid": 0.53,
+      "ask": 0.53,
+      "price": 0.53,
       "spread": 0,
-      "volume": 1196
+      "volume": 1592
     },
     {
       "question": "Will the highest temperature in Toronto be 4°C on December 16?",
@@ -293,11 +375,11 @@
         4,
         4
       ],
-      "bid": 0.0175,
-      "ask": 0.0175,
-      "price": 0.0175,
+      "bid": 0.0255,
+      "ask": 0.0255,
+      "price": 0.0255,
       "spread": 0,
-      "volume": 850
+      "volume": 1495
     },
     {
       "question": "Will the highest temperature in Toronto be 5°C on December 16?",
