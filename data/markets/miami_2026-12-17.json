@@ -6,10 +6,10 @@
   "station": "KMIA",
   "event_end_date": "2026-12-17T12:00:00Z",
   "hours_at_discovery": 34.7,
-  "status": "closed",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 74.5,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -458,6 +458,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-17T21:17:35.210Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 73,
+      "hrrr": 73,
+      "metar": 72,
+      "best": 73.2,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 73,
+          "gfs_seamless": 73,
+          "icon_seamless": 74
+        },
+        "mean": 73.2,
+        "spread": 0.8,
+        "gap": 0,
+        "llmEnhanced": false,
+        "membersMax": [
+          73,
+          71,
+          72,
+          72,
+          72,
+          72,
+          71,
+          72,
+          71,
+          71,
+          70,
+          71,
+          71,
+          71,
+          72,
+          71,
+          70,
+          70,
+          72,
+          71,
+          70,
+          71,
+          71,
+          72,
+          70,
+          74,
+          71,
+          71,
+          72,
+          72,
+          72,
+          72,
+          73,
+          72,
+          73,
+          71,
+          71,
+          71,
+          71,
+          72,
+          72,
+          74,
+          72,
+          71,
+          71,
+          71,
+          70,
+          71,
+          72,
+          72
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -508,6 +582,14 @@
       "top2_bucket": "74-77F",
       "top2_price": 0.085,
       "top2_sum": 0.985
+    },
+    {
+      "ts": "2026-12-17T21:17:35.210Z",
+      "top_bucket": "74-75F",
+      "top_price": 0.983,
+      "top2_bucket": "74-77F",
+      "top2_price": 0.015,
+      "top2_sum": 0.998
     }
   ],
   "all_outcomes": [
@@ -583,11 +665,11 @@
         74,
         75
       ],
-      "bid": 0.9,
-      "ask": 0.9,
-      "price": 0.9,
+      "bid": 0.983,
+      "ask": 0.983,
+      "price": 0.983,
       "spread": 0,
-      "volume": 7194
+      "volume": 7861
     },
     {
       "question": "Will the highest temperature in Miami be between 76-77°F on December 17?",
@@ -596,11 +678,11 @@
         76,
         77
       ],
-      "bid": 0.085,
-      "ask": 0.085,
-      "price": 0.085,
+      "bid": 0.015,
+      "ask": 0.015,
+      "price": 0.015,
       "spread": 0,
-      "volume": 6308
+      "volume": 7099
     },
     {
       "question": "Will the highest temperature in Miami be between 78-79°F on December 17?",
@@ -609,11 +691,11 @@
         78,
         79
       ],
-      "bid": 0.007,
-      "ask": 0.007,
-      "price": 0.007,
+      "bid": 0.0015,
+      "ask": 0.0015,
+      "price": 0.0015,
       "spread": 0,
-      "volume": 3265
+      "volume": 5145
     },
     {
       "question": "Will the highest temperature in Miami be between 80-81°F on December 17?",
@@ -622,11 +704,11 @@
         80,
         81
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1253
+      "volume": 1261
     },
     {
       "question": "Will the highest temperature in Miami be between 82-83°F on December 17?",

@@ -56,7 +56,8 @@
       "exit_price": null,
       "close_reason": null,
       "closed_at": null,
-      "stop_price": 0.168
+      "stop_price": 0.168,
+      "forecast_change_streak": 0
     }
   ],
   "actual_temp": null,
@@ -212,6 +213,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-17T21:18:12.774Z",
+      "horizon": "D+2",
+      "hours_left": 38.7,
+      "ecmwf": 0.1,
+      "hrrr": 1.5,
+      "metar": null,
+      "best": 0.6,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 0.1,
+          "gfs_seamless": 1.5,
+          "icon_seamless": 0.3
+        },
+        "mean": 0.6,
+        "spread": 0.9,
+        "gap": 1.4,
+        "llmEnhanced": false,
+        "membersMax": [
+          0,
+          -0.3,
+          0.3,
+          0.2,
+          -0.4,
+          -0.7,
+          -0.2,
+          0.2,
+          -1.5,
+          0.4,
+          1.1,
+          -0.2,
+          0.8,
+          -0.1,
+          0.1,
+          -0.4,
+          -1,
+          -0.3,
+          -0.1,
+          -0.3,
+          0,
+          0.4,
+          -0.6,
+          0,
+          -1.1,
+          -0.7,
+          -0.3,
+          -0.2,
+          -0.7,
+          -0.8,
+          0.2,
+          -0.8,
+          -0.1,
+          -0.7,
+          -0.1,
+          0.4,
+          -0.8,
+          -0.4,
+          -0.2,
+          0.1,
+          -0.9,
+          -0.8,
+          0.8,
+          0.3,
+          0.5,
+          -0.8,
+          0.2,
+          0.3,
+          -1.4,
+          0.3
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -230,6 +305,14 @@
       "top2_bucket": "0-1C",
       "top2_price": 0.545,
       "top2_sum": 0.76
+    },
+    {
+      "ts": "2026-12-17T21:18:12.774Z",
+      "top_bucket": "1-1C",
+      "top_price": 0.605,
+      "top2_bucket": "0-1C",
+      "top2_price": 0.605,
+      "top2_sum": 0.815
     }
   ],
   "all_outcomes": [
@@ -266,9 +349,9 @@
         -2,
         -2
       ],
-      "bid": 0.012,
-      "ask": 0.012,
-      "price": 0.012,
+      "bid": 0.0095,
+      "ask": 0.0095,
+      "price": 0.0095,
       "spread": 0,
       "volume": 93
     },
@@ -279,11 +362,11 @@
         -1,
         -1
       ],
-      "bid": 0.025,
-      "ask": 0.025,
-      "price": 0.025,
+      "bid": 0.0105,
+      "ask": 0.0105,
+      "price": 0.0105,
       "spread": 0,
-      "volume": 91
+      "volume": 117
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 0°C on December 19?",
@@ -292,11 +375,11 @@
         0,
         0
       ],
-      "bid": 0.215,
-      "ask": 0.215,
-      "price": 0.215,
+      "bid": 0.21,
+      "ask": 0.21,
+      "price": 0.21,
       "spread": 0,
-      "volume": 1050
+      "volume": 1093
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 1°C on December 19?",
@@ -305,11 +388,11 @@
         1,
         1
       ],
-      "bid": 0.545,
-      "ask": 0.545,
-      "price": 0.545,
+      "bid": 0.605,
+      "ask": 0.605,
+      "price": 0.605,
       "spread": 0,
-      "volume": 583
+      "volume": 789
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 2°C on December 19?",
@@ -318,11 +401,11 @@
         2,
         2
       ],
-      "bid": 0.185,
-      "ask": 0.185,
-      "price": 0.185,
+      "bid": 0.18,
+      "ask": 0.18,
+      "price": 0.18,
       "spread": 0,
-      "volume": 547
+      "volume": 683
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 3°C on December 19?",
@@ -331,9 +414,9 @@
         3,
         3
       ],
-      "bid": 0.0155,
-      "ask": 0.0155,
-      "price": 0.0155,
+      "bid": 0.0135,
+      "ask": 0.0135,
+      "price": 0.0135,
       "spread": 0,
       "volume": 91
     },
@@ -344,9 +427,9 @@
         4,
         4
       ],
-      "bid": 0.0035,
-      "ask": 0.0035,
-      "price": 0.0035,
+      "bid": 0.0085,
+      "ask": 0.0085,
+      "price": 0.0085,
       "spread": 0,
       "volume": 71
     },
@@ -357,9 +440,9 @@
         5,
         5
       ],
-      "bid": 0.011,
-      "ask": 0.011,
-      "price": 0.011,
+      "bid": 0.0075,
+      "ask": 0.0075,
+      "price": 0.0075,
       "spread": 0,
       "volume": 161
     },

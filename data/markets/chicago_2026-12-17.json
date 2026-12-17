@@ -6,10 +6,10 @@
   "station": "KORD",
   "event_end_date": "2026-12-17T12:00:00Z",
   "hours_at_discovery": 34.7,
-  "status": "closed",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 34.5,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -458,6 +458,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-17T21:17:33.721Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 35,
+      "hrrr": 34,
+      "metar": 34,
+      "best": 34.5,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 35,
+          "gfs_seamless": 34,
+          "icon_seamless": 34
+        },
+        "mean": 34.5,
+        "spread": 0.5,
+        "gap": 1,
+        "llmEnhanced": false,
+        "membersMax": [
+          34,
+          35,
+          36,
+          35,
+          35,
+          36,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          36,
+          35,
+          34,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          34,
+          35,
+          35,
+          36,
+          34,
+          35,
+          35,
+          35,
+          35,
+          35,
+          36,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          36,
+          35
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -508,6 +582,14 @@
       "top2_bucket": "34-37F",
       "top2_price": 0.165,
       "top2_sum": 0.965
+    },
+    {
+      "ts": "2026-12-17T21:17:33.721Z",
+      "top_bucket": "34-35F",
+      "top_price": 0.957,
+      "top2_bucket": "34-37F",
+      "top2_price": 0.0375,
+      "top2_sum": 0.9945
     }
   ],
   "all_outcomes": [
@@ -522,7 +604,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 1247
+      "volume": 1577
     },
     {
       "question": "Will the highest temperature in Chicago be between 30-31°F on December 17?",
@@ -544,11 +626,11 @@
         32,
         33
       ],
-      "bid": 0.022,
-      "ask": 0.022,
-      "price": 0.022,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 363
+      "volume": 1170
     },
     {
       "question": "Will the highest temperature in Chicago be between 34-35°F on December 17?",
@@ -557,11 +639,11 @@
         34,
         35
       ],
-      "bid": 0.8,
-      "ask": 0.8,
-      "price": 0.8,
+      "bid": 0.957,
+      "ask": 0.957,
+      "price": 0.957,
       "spread": 0,
-      "volume": 2456
+      "volume": 2794
     },
     {
       "question": "Will the highest temperature in Chicago be between 36-37°F on December 17?",
@@ -570,11 +652,11 @@
         36,
         37
       ],
-      "bid": 0.165,
-      "ask": 0.165,
-      "price": 0.165,
+      "bid": 0.0375,
+      "ask": 0.0375,
+      "price": 0.0375,
       "spread": 0,
-      "volume": 2032
+      "volume": 2251
     },
     {
       "question": "Will the highest temperature in Chicago be between 38-39°F on December 17?",
@@ -583,11 +665,11 @@
         38,
         39
       ],
-      "bid": 0.0045,
-      "ask": 0.0045,
-      "price": 0.0045,
+      "bid": 0.003,
+      "ask": 0.003,
+      "price": 0.003,
       "spread": 0,
-      "volume": 1031
+      "volume": 1121
     },
     {
       "question": "Will the highest temperature in Chicago be between 40-41°F on December 17?",
