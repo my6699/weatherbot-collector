@@ -7,8 +7,58 @@
   "event_end_date": "2026-12-19T12:00:00Z",
   "hours_at_discovery": 50,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "7875868",
+    "question": "Will the highest temperature in Seoul (Incheon) be 0°C on December 19?",
+    "bucket_low": 0,
+    "bucket_high": 0,
+    "entry_price": 0.23,
+    "bid_at_entry": 0.21,
+    "spread": 0.02,
+    "shares": 173.91,
+    "cost": 40,
+    "p": 0.54,
+    "ev": 1.3478,
+    "edge": 0.1965,
+    "kelly": 0.1035,
+    "forecast_temp": -0.28,
+    "forecast_src": "ensemble",
+    "sigma": 1.2,
+    "opened_at": "2026-12-17T16:40:08.905Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.168
+  },
+  "positions": [
+    {
+      "market_id": "7875868",
+      "question": "Will the highest temperature in Seoul (Incheon) be 0°C on December 19?",
+      "bucket_low": 0,
+      "bucket_high": 0,
+      "entry_price": 0.23,
+      "bid_at_entry": 0.21,
+      "spread": 0.02,
+      "shares": 173.91,
+      "cost": 40,
+      "p": 0.54,
+      "ev": 1.3478,
+      "edge": 0.1965,
+      "kelly": 0.1035,
+      "forecast_temp": -0.28,
+      "forecast_src": "ensemble",
+      "sigma": 1.2,
+      "opened_at": "2026-12-17T16:40:08.905Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.168
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -87,6 +137,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-17T16:40:08.905Z",
+      "horizon": "D+2",
+      "hours_left": 43.3,
+      "ecmwf": -0.2,
+      "hrrr": 1.7,
+      "metar": null,
+      "best": 0.5,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": -0.2,
+          "gfs_seamless": 1.7,
+          "icon_seamless": 0.3
+        },
+        "mean": 0.5,
+        "spread": 1.2,
+        "gap": 1.9,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          -0.3,
+          -0.6,
+          0,
+          -0.1,
+          -0.7,
+          -1,
+          -0.5,
+          -0.1,
+          -1.8,
+          0.1,
+          0.8,
+          -0.5,
+          0.5,
+          -0.4,
+          -0.2,
+          -0.7,
+          -1.3,
+          -0.6,
+          -0.4,
+          -0.6,
+          -0.3,
+          0.1,
+          -0.9,
+          -0.3,
+          -1.4,
+          -1,
+          -0.6,
+          -0.5,
+          -1,
+          -1.1,
+          -0.1,
+          -1.1,
+          -0.4,
+          -1,
+          -0.4,
+          0.1,
+          -1.1,
+          -0.7,
+          -0.5,
+          -0.2,
+          -1.2,
+          -1.1,
+          0.5,
+          0,
+          0.2,
+          -1.1,
+          -0.1,
+          0,
+          -1.7,
+          0
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -97,6 +222,14 @@
       "top2_bucket": "0-1C",
       "top2_price": 0.56,
       "top2_sum": 0.815
+    },
+    {
+      "ts": "2026-12-17T16:40:08.905Z",
+      "top_bucket": "1-1C",
+      "top_price": 0.545,
+      "top2_bucket": "0-1C",
+      "top2_price": 0.545,
+      "top2_sum": 0.76
     }
   ],
   "all_outcomes": [
@@ -124,7 +257,7 @@
       "ask": 0.0055,
       "price": 0.0055,
       "spread": 0,
-      "volume": 80
+      "volume": 151
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be -2°C on December 19?",
@@ -133,11 +266,11 @@
         -2,
         -2
       ],
-      "bid": 0.0295,
-      "ask": 0.0295,
-      "price": 0.0295,
+      "bid": 0.012,
+      "ask": 0.012,
+      "price": 0.012,
       "spread": 0,
-      "volume": 0
+      "volume": 93
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be -1°C on December 19?",
@@ -146,11 +279,11 @@
         -1,
         -1
       ],
-      "bid": 0.0485,
-      "ask": 0.0485,
-      "price": 0.0485,
+      "bid": 0.025,
+      "ask": 0.025,
+      "price": 0.025,
       "spread": 0,
-      "volume": 0
+      "volume": 91
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 0°C on December 19?",
@@ -159,11 +292,11 @@
         0,
         0
       ],
-      "bid": 0.255,
-      "ask": 0.255,
-      "price": 0.255,
+      "bid": 0.215,
+      "ask": 0.215,
+      "price": 0.215,
       "spread": 0,
-      "volume": 215
+      "volume": 1050
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 1°C on December 19?",
@@ -172,11 +305,11 @@
         1,
         1
       ],
-      "bid": 0.56,
-      "ask": 0.56,
-      "price": 0.56,
+      "bid": 0.545,
+      "ask": 0.545,
+      "price": 0.545,
       "spread": 0,
-      "volume": 206
+      "volume": 583
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 2°C on December 19?",
@@ -185,11 +318,11 @@
         2,
         2
       ],
-      "bid": 0.145,
-      "ask": 0.145,
-      "price": 0.145,
+      "bid": 0.185,
+      "ask": 0.185,
+      "price": 0.185,
       "spread": 0,
-      "volume": 199
+      "volume": 547
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 3°C on December 19?",
@@ -198,11 +331,11 @@
         3,
         3
       ],
-      "bid": 0.0345,
-      "ask": 0.0345,
-      "price": 0.0345,
+      "bid": 0.0155,
+      "ask": 0.0155,
+      "price": 0.0155,
       "spread": 0,
-      "volume": 0
+      "volume": 91
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 4°C on December 19?",
@@ -211,11 +344,11 @@
         4,
         4
       ],
-      "bid": 0.0295,
-      "ask": 0.0295,
-      "price": 0.0295,
+      "bid": 0.0035,
+      "ask": 0.0035,
+      "price": 0.0035,
       "spread": 0,
-      "volume": 0
+      "volume": 71
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 5°C on December 19?",
@@ -224,11 +357,11 @@
         5,
         5
       ],
-      "bid": 0.0105,
-      "ask": 0.0105,
-      "price": 0.0105,
+      "bid": 0.011,
+      "ask": 0.011,
+      "price": 0.011,
       "spread": 0,
-      "volume": 80
+      "volume": 161
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 6°C or higher on December 19?",

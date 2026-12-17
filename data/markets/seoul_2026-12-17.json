@@ -6,10 +6,10 @@
   "station": "RKSI",
   "event_end_date": "2026-12-17T12:00:00Z",
   "hours_at_discovery": 54.7,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 6,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -462,6 +462,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-17T16:40:08.905Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 6,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -512,6 +523,14 @@
       "top2_bucket": "6-7C",
       "top2_price": 0.131,
       "top2_sum": 0.981
+    },
+    {
+      "ts": "2026-12-17T16:40:08.905Z",
+      "top_bucket": "6-6C",
+      "top_price": 1,
+      "top2_bucket": "5-6C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -522,9 +541,9 @@
         -999,
         1
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 40
     },
@@ -535,9 +554,9 @@
         2,
         2
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 40
     },
@@ -548,9 +567,9 @@
         3,
         3
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 40
     },
@@ -561,9 +580,9 @@
         4,
         4
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 371
     },
@@ -574,9 +593,9 @@
         5,
         5
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1478
     },
@@ -587,11 +606,11 @@
         6,
         6
       ],
-      "bid": 0.85,
-      "ask": 0.85,
-      "price": 0.85,
-      "spread": 0,
-      "volume": 8706
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 22482
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 7°C on December 17?",
@@ -600,11 +619,11 @@
         7,
         7
       ],
-      "bid": 0.131,
-      "ask": 0.131,
-      "price": 0.131,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 9555
+      "volume": 11023
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 8°C on December 17?",
@@ -613,11 +632,11 @@
         8,
         8
       ],
-      "bid": 0.005,
-      "ask": 0.005,
-      "price": 0.005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6066
+      "volume": 6941
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 9°C on December 17?",
@@ -626,11 +645,11 @@
         9,
         9
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1745
+      "volume": 2181
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 10°C on December 17?",
@@ -639,9 +658,9 @@
         10,
         10
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 135
     },
@@ -652,12 +671,13 @@
         11,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 40
     }
   ],
-  "created_at": "2026-12-15T05:19:05.012Z"
+  "created_at": "2026-12-15T05:19:05.012Z",
+  "metar_max": 6
 }
