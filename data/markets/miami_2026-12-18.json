@@ -6,7 +6,7 @@
   "station": "KMIA",
   "event_end_date": "2026-12-18T12:00:00Z",
   "hours_at_discovery": 47.5,
-  "status": "closed",
+  "status": "resolved",
   "position": {
     "market_id": "7857403",
     "question": "Will the highest temperature in Miami be between 74-75°F on December 18?",
@@ -51,19 +51,20 @@
       "forecast_src": "ensemble",
       "sigma": 1.4,
       "opened_at": "2026-12-17T02:30:57.856Z",
-      "status": "open",
-      "pnl": null,
-      "exit_price": null,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "closed",
+      "pnl": 126.67,
+      "exit_price": 1,
+      "close_reason": "resolved",
+      "closed_at": "2026-12-18T18:59:03.813Z",
       "stop_price": 0.24,
       "trailing_activated": true,
-      "forecast_change_streak": 0
+      "forecast_change_streak": 0,
+      "resolved_hit": true
     }
   ],
-  "actual_temp": null,
-  "resolved_outcome": null,
-  "pnl": null,
+  "actual_temp": 74.5,
+  "resolved_outcome": "win",
+  "pnl": 126.67,
   "forecast_snapshots": [
     {
       "ts": "2026-12-16T12:29:50.203Z",
@@ -733,6 +734,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-18T18:59:07.468Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 75,
+      "hrrr": 74,
+      "metar": 73,
+      "best": 74.9,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 75,
+          "gfs_seamless": 74,
+          "icon_seamless": 76
+        },
+        "mean": 74.9,
+        "spread": 1.1,
+        "gap": 1,
+        "llmEnhanced": false,
+        "membersMax": [
+          75,
+          75,
+          73,
+          74,
+          74,
+          74,
+          74,
+          75,
+          74,
+          73,
+          75,
+          75,
+          75,
+          75,
+          74,
+          73,
+          75,
+          74,
+          74,
+          76,
+          74,
+          74,
+          74,
+          74,
+          74,
+          75,
+          76,
+          75,
+          74,
+          74,
+          74,
+          75,
+          73,
+          74,
+          76,
+          73,
+          75,
+          76,
+          78,
+          77,
+          76,
+          75,
+          73,
+          75,
+          75,
+          74,
+          75,
+          75,
+          75,
+          74
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -807,6 +882,14 @@
       "top2_bucket": "74-77F",
       "top2_price": 0.27,
       "top2_sum": 0.805
+    },
+    {
+      "ts": "2026-12-18T18:59:07.468Z",
+      "top_bucket": "74-75F",
+      "top_price": 0.94,
+      "top2_bucket": "74-77F",
+      "top2_price": 0.0215,
+      "top2_sum": 0.9615
     }
   ],
   "all_outcomes": [
@@ -856,11 +939,11 @@
         70,
         71
       ],
-      "bid": 0.008,
-      "ask": 0.008,
-      "price": 0.008,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 283
+      "volume": 402
     },
     {
       "question": "Will the highest temperature in Miami be between 72-73°F on December 18?",
@@ -869,11 +952,11 @@
         72,
         73
       ],
-      "bid": 0.1345,
-      "ask": 0.1345,
-      "price": 0.1345,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 2173
+      "volume": 3423
     },
     {
       "question": "Will the highest temperature in Miami be between 74-75°F on December 18?",
@@ -882,11 +965,11 @@
         74,
         75
       ],
-      "bid": 0.535,
-      "ask": 0.535,
-      "price": 0.535,
+      "bid": 0.94,
+      "ask": 0.94,
+      "price": 0.94,
       "spread": 0,
-      "volume": 5748
+      "volume": 6487
     },
     {
       "question": "Will the highest temperature in Miami be between 76-77°F on December 18?",
@@ -895,11 +978,11 @@
         76,
         77
       ],
-      "bid": 0.27,
-      "ask": 0.27,
-      "price": 0.27,
+      "bid": 0.0215,
+      "ask": 0.0215,
+      "price": 0.0215,
       "spread": 0,
-      "volume": 5718
+      "volume": 6072
     },
     {
       "question": "Will the highest temperature in Miami be between 78-79°F on December 18?",
@@ -908,11 +991,11 @@
         78,
         79
       ],
-      "bid": 0.04,
-      "ask": 0.04,
-      "price": 0.04,
+      "bid": 0.0055,
+      "ask": 0.0055,
+      "price": 0.0055,
       "spread": 0,
-      "volume": 3627
+      "volume": 3839
     },
     {
       "question": "Will the highest temperature in Miami be between 80-81°F on December 18?",
@@ -921,11 +1004,11 @@
         80,
         81
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.0015,
+      "ask": 0.0015,
+      "price": 0.0015,
       "spread": 0,
-      "volume": 1047
+      "volume": 1663
     },
     {
       "question": "Will the highest temperature in Miami be between 82-83°F on December 18?",
@@ -934,11 +1017,11 @@
         82,
         83
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 286
+      "volume": 424
     },
     {
       "question": "Will the highest temperature in Miami be 84°F or higher on December 18?",
