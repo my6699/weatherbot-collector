@@ -6,10 +6,10 @@
   "station": "KLGA",
   "event_end_date": "2026-12-18T12:00:00Z",
   "hours_at_discovery": 47.5,
-  "status": "closed",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 48.5,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -757,6 +757,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-18T22:51:27.040Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 45,
+      "hrrr": 47,
+      "metar": 45,
+      "best": 45.6,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 45,
+          "gfs_seamless": 47,
+          "icon_seamless": 45
+        },
+        "mean": 45.6,
+        "spread": 1.4,
+        "gap": 2,
+        "llmEnhanced": false,
+        "membersMax": [
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          46,
+          46,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -839,6 +913,14 @@
       "top2_bucket": "46-49F",
       "top2_price": 0.28,
       "top2_sum": 0.88
+    },
+    {
+      "ts": "2026-12-18T22:51:27.040Z",
+      "top_bucket": "48-49F",
+      "top_price": 0.9975,
+      "top2_bucket": "46-49F",
+      "top2_price": 0.9975,
+      "top2_sum": 0.998
     }
   ],
   "all_outcomes": [
@@ -853,7 +935,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 1143
+      "volume": 1203
     },
     {
       "question": "Will the highest temperature in New York City be between 38-39°F on December 18?",
@@ -866,7 +948,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 240
+      "volume": 300
     },
     {
       "question": "Will the highest temperature in New York City be between 40-41°F on December 18?",
@@ -879,7 +961,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 393
+      "volume": 453
     },
     {
       "question": "Will the highest temperature in New York City be between 42-43°F on December 18?",
@@ -892,7 +974,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 1030
+      "volume": 1091
     },
     {
       "question": "Will the highest temperature in New York City be between 44-45°F on December 18?",
@@ -905,7 +987,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 3264
+      "volume": 3324
     },
     {
       "question": "Will the highest temperature in New York City be between 46-47°F on December 18?",
@@ -914,11 +996,11 @@
         46,
         47
       ],
-      "bid": 0.6,
-      "ask": 0.6,
-      "price": 0.6,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 4740
+      "volume": 7727
     },
     {
       "question": "Will the highest temperature in New York City be between 48-49°F on December 18?",
@@ -927,11 +1009,11 @@
         48,
         49
       ],
-      "bid": 0.28,
-      "ask": 0.28,
-      "price": 0.28,
+      "bid": 0.9975,
+      "ask": 0.9975,
+      "price": 0.9975,
       "spread": 0,
-      "volume": 4771
+      "volume": 6811
     },
     {
       "question": "Will the highest temperature in New York City be between 50-51°F on December 18?",
@@ -940,11 +1022,11 @@
         50,
         51
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1819
+      "volume": 2324
     },
     {
       "question": "Will the highest temperature in New York City be between 52-53°F on December 18?",
@@ -957,7 +1039,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 677
+      "volume": 1059
     },
     {
       "question": "Will the highest temperature in New York City be between 54-55°F on December 18?",
@@ -970,7 +1052,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 257
+      "volume": 1318
     },
     {
       "question": "Will the highest temperature in New York City be 56°F or higher on December 18?",
@@ -983,7 +1065,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 240
+      "volume": 1300
     }
   ],
   "created_at": "2026-12-16T12:29:48.067Z"
