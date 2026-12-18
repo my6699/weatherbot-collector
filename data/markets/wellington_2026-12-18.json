@@ -6,10 +6,10 @@
   "station": "NZWN",
   "event_end_date": "2026-12-18T12:00:00Z",
   "hours_at_discovery": 47.5,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 20,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -604,6 +604,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-18T14:00:09.903Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 17,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -670,6 +681,14 @@
       "top2_bucket": "19-20C",
       "top2_price": 0.999,
       "top2_sum": 0.9995
+    },
+    {
+      "ts": "2026-12-18T14:00:09.903Z",
+      "top_bucket": "20-20C",
+      "top_price": 1,
+      "top2_bucket": "19-20C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -680,9 +699,9 @@
         -999,
         13
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 275
     },
@@ -693,9 +712,9 @@
         14,
         14
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 155
     },
@@ -706,9 +725,9 @@
         15,
         15
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 296
     },
@@ -719,9 +738,9 @@
         16,
         16
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 298
     },
@@ -732,9 +751,9 @@
         17,
         17
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 946
     },
@@ -745,11 +764,11 @@
         18,
         18
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 3123
+      "volume": 3186
     },
     {
       "question": "Will the highest temperature in Wellington be 19°C on December 18?",
@@ -758,11 +777,11 @@
         19,
         19
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6171
+      "volume": 6206
     },
     {
       "question": "Will the highest temperature in Wellington be 20°C on December 18?",
@@ -771,11 +790,11 @@
         20,
         20
       ],
-      "bid": 0.999,
+      "bid": 1,
       "ask": 0.999,
-      "price": 0.999,
-      "spread": 0,
-      "volume": 8531
+      "price": 1,
+      "spread": -0.001,
+      "volume": 8714
     },
     {
       "question": "Will the highest temperature in Wellington be 21°C on December 18?",
@@ -784,11 +803,11 @@
         21,
         21
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6239
+      "volume": 6559
     },
     {
       "question": "Will the highest temperature in Wellington be 22°C on December 18?",
@@ -797,9 +816,9 @@
         22,
         22
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 4190
     },
@@ -810,12 +829,13 @@
         23,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 5277
+      "volume": 5282
     }
   ],
-  "created_at": "2026-12-16T12:30:59.398Z"
+  "created_at": "2026-12-16T12:30:59.398Z",
+  "metar_max": 20
 }
