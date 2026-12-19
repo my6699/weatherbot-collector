@@ -56,8 +56,9 @@
       "exit_price": null,
       "close_reason": null,
       "closed_at": null,
-      "stop_price": 0.152,
-      "forecast_change_streak": 0
+      "stop_price": 0.21,
+      "forecast_change_streak": 0,
+      "trailing_activated": true
     }
   ],
   "actual_temp": null,
@@ -660,6 +661,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-19T22:17:14.385Z",
+      "horizon": "D+1",
+      "hours_left": 13.7,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": null,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -726,6 +738,14 @@
       "top2_bucket": "30-31C",
       "top2_price": 0.225,
       "top2_sum": 0.55
+    },
+    {
+      "ts": "2026-12-19T22:17:14.385Z",
+      "top_bucket": "29-29C",
+      "top_price": 0.285,
+      "top2_bucket": "29-30C",
+      "top2_price": 0.26,
+      "top2_sum": 0.545
     }
   ],
   "all_outcomes": [
@@ -775,11 +795,11 @@
         27,
         27
       ],
-      "bid": 0.011,
-      "ask": 0.011,
-      "price": 0.011,
+      "bid": 0.091,
+      "ask": 0.091,
+      "price": 0.091,
       "spread": 0,
-      "volume": 145
+      "volume": 321
     },
     {
       "question": "Will the highest temperature in Singapore be 28°C on December 20?",
@@ -788,11 +808,11 @@
         28,
         28
       ],
-      "bid": 0.08,
-      "ask": 0.08,
-      "price": 0.08,
+      "bid": 0.175,
+      "ask": 0.175,
+      "price": 0.175,
       "spread": 0,
-      "volume": 739
+      "volume": 790
     },
     {
       "question": "Will the highest temperature in Singapore be 29°C on December 20?",
@@ -801,11 +821,11 @@
         29,
         29
       ],
-      "bid": 0.2,
-      "ask": 0.2,
-      "price": 0.2,
+      "bid": 0.285,
+      "ask": 0.285,
+      "price": 0.285,
       "spread": 0,
-      "volume": 1758
+      "volume": 1892
     },
     {
       "question": "Will the highest temperature in Singapore be 30°C on December 20?",
@@ -814,11 +834,11 @@
         30,
         30
       ],
-      "bid": 0.325,
-      "ask": 0.325,
-      "price": 0.325,
+      "bid": 0.26,
+      "ask": 0.26,
+      "price": 0.26,
       "spread": 0,
-      "volume": 1959
+      "volume": 2015
     },
     {
       "question": "Will the highest temperature in Singapore be 31°C on December 20?",
@@ -827,11 +847,11 @@
         31,
         31
       ],
-      "bid": 0.225,
-      "ask": 0.225,
-      "price": 0.225,
+      "bid": 0.135,
+      "ask": 0.135,
+      "price": 0.135,
       "spread": 0,
-      "volume": 2833
+      "volume": 2911
     },
     {
       "question": "Will the highest temperature in Singapore be 32°C on December 20?",
@@ -840,11 +860,11 @@
         32,
         32
       ],
-      "bid": 0.1085,
-      "ask": 0.1085,
-      "price": 0.1085,
+      "bid": 0.0695,
+      "ask": 0.0695,
+      "price": 0.0695,
       "spread": 0,
-      "volume": 528
+      "volume": 706
     },
     {
       "question": "Will the highest temperature in Singapore be 33°C on December 20?",
@@ -853,11 +873,11 @@
         33,
         33
       ],
-      "bid": 0.035,
-      "ask": 0.035,
-      "price": 0.035,
+      "bid": 0.0035,
+      "ask": 0.0035,
+      "price": 0.0035,
       "spread": 0,
-      "volume": 490
+      "volume": 702
     },
     {
       "question": "Will the highest temperature in Singapore be 34°C or higher on December 20?",

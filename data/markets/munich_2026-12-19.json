@@ -6,7 +6,7 @@
   "station": "EDDM",
   "event_end_date": "2026-12-19T12:00:00Z",
   "hours_at_discovery": 50,
-  "status": "closed",
+  "status": "resolved",
   "position": {
     "market_id": "7875912",
     "question": "Will the highest temperature in Munich be 6°C on December 19?",
@@ -58,10 +58,11 @@
       "closed_at": "2026-12-18T18:59:42.810Z",
       "stop_price": 0.144,
       "forecast_change_streak": 0,
-      "stop_pending": true
+      "stop_pending": true,
+      "resolved_hit": false
     }
   ],
-  "actual_temp": null,
+  "actual_temp": 2,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -960,6 +961,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-19T22:16:35.109Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": -1,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -1058,6 +1070,14 @@
       "top2_bucket": "3-4C",
       "top2_price": 0.0025,
       "top2_sum": 0.0645
+    },
+    {
+      "ts": "2026-12-19T22:16:35.109Z",
+      "top_bucket": "-999-2C",
+      "top_price": 0.9995,
+      "top2_bucket": "3-4C",
+      "top2_price": 0.0005,
+      "top2_sum": 0.001
     }
   ],
   "all_outcomes": [
@@ -1068,11 +1088,11 @@
         -999,
         2
       ],
-      "bid": 0.9235,
-      "ask": 0.9235,
-      "price": 0.9235,
-      "spread": 0,
-      "volume": 7628
+      "bid": 0.9995,
+      "ask": 0.999,
+      "price": 0.9995,
+      "spread": -0.0005,
+      "volume": 9229
     },
     {
       "question": "Will the highest temperature in Munich be 3°C on December 19?",
@@ -1081,11 +1101,11 @@
         3,
         3
       ],
-      "bid": 0.062,
-      "ask": 0.062,
-      "price": 0.062,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 3950
+      "volume": 4837
     },
     {
       "question": "Will the highest temperature in Munich be 4°C on December 19?",
@@ -1094,11 +1114,11 @@
         4,
         4
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 5749
+      "volume": 5889
     },
     {
       "question": "Will the highest temperature in Munich be 5°C on December 19?",
@@ -1111,7 +1131,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 5501
+      "volume": 5507
     },
     {
       "question": "Will the highest temperature in Munich be 6°C on December 19?",
@@ -1205,5 +1225,6 @@
       "volume": 176
     }
   ],
-  "created_at": "2026-12-17T09:59:45.721Z"
+  "created_at": "2026-12-17T09:59:45.721Z",
+  "metar_max": -1
 }

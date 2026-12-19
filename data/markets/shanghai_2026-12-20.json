@@ -56,7 +56,8 @@
       "exit_price": null,
       "close_reason": null,
       "closed_at": null,
-      "stop_price": 0.112
+      "stop_price": 0.17,
+      "trailing_activated": true
     }
   ],
   "actual_temp": null,
@@ -660,6 +661,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-19T22:17:06.376Z",
+      "horizon": "D+1",
+      "hours_left": 13.7,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": null,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -726,6 +738,14 @@
       "top2_bucket": "6-7C",
       "top2_price": 0.695,
       "top2_sum": 0.85
+    },
+    {
+      "ts": "2026-12-19T22:17:06.376Z",
+      "top_bucket": "7-7C",
+      "top_price": 0.625,
+      "top2_bucket": "7-8C",
+      "top2_price": 0.24,
+      "top2_sum": 0.865
     }
   ],
   "all_outcomes": [
@@ -762,11 +782,11 @@
         5,
         5
       ],
-      "bid": 0.0035,
-      "ask": 0.0035,
-      "price": 0.0035,
+      "bid": 0.003,
+      "ask": 0.003,
+      "price": 0.003,
       "spread": 0,
-      "volume": 197
+      "volume": 400
     },
     {
       "question": "Will the highest temperature in Shanghai be 6°C on December 20?",
@@ -779,7 +799,7 @@
       "ask": 0.155,
       "price": 0.155,
       "spread": 0,
-      "volume": 1285
+      "volume": 1501
     },
     {
       "question": "Will the highest temperature in Shanghai be 7°C on December 20?",
@@ -788,11 +808,11 @@
         7,
         7
       ],
-      "bid": 0.695,
-      "ask": 0.695,
-      "price": 0.695,
+      "bid": 0.625,
+      "ask": 0.625,
+      "price": 0.625,
       "spread": 0,
-      "volume": 2717
+      "volume": 3048
     },
     {
       "question": "Will the highest temperature in Shanghai be 8°C on December 20?",
@@ -801,11 +821,11 @@
         8,
         8
       ],
-      "bid": 0.15,
-      "ask": 0.15,
-      "price": 0.15,
+      "bid": 0.24,
+      "ask": 0.24,
+      "price": 0.24,
       "spread": 0,
-      "volume": 2277
+      "volume": 2865
     },
     {
       "question": "Will the highest temperature in Shanghai be 9°C on December 20?",
@@ -814,11 +834,11 @@
         9,
         9
       ],
-      "bid": 0.017,
-      "ask": 0.017,
-      "price": 0.017,
+      "bid": 0.007,
+      "ask": 0.007,
+      "price": 0.007,
       "spread": 0,
-      "volume": 186
+      "volume": 392
     },
     {
       "question": "Will the highest temperature in Shanghai be 10°C on December 20?",
@@ -827,11 +847,11 @@
         10,
         10
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.002,
+      "ask": 0.002,
+      "price": 0.002,
       "spread": 0,
-      "volume": 200
+      "volume": 355
     },
     {
       "question": "Will the highest temperature in Shanghai be 11°C on December 20?",
