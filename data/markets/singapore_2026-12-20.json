@@ -7,8 +7,58 @@
   "event_end_date": "2026-12-20T12:00:00Z",
   "hours_at_discovery": 53.3,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "7895830",
+    "question": "Will the highest temperature in Singapore be 29°C on December 20?",
+    "bucket_low": 29,
+    "bucket_high": 29,
+    "entry_price": 0.21,
+    "bid_at_entry": 0.19,
+    "spread": 0.02,
+    "shares": 190.48,
+    "cost": 40,
+    "p": 0.48,
+    "ev": 1.2857,
+    "edge": 0.1467,
+    "kelly": 0.0875,
+    "forecast_temp": 29.43,
+    "forecast_src": "ensemble",
+    "sigma": 1.2,
+    "opened_at": "2026-12-19T08:00:59.386Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.152
+  },
+  "positions": [
+    {
+      "market_id": "7895830",
+      "question": "Will the highest temperature in Singapore be 29°C on December 20?",
+      "bucket_low": 29,
+      "bucket_high": 29,
+      "entry_price": 0.21,
+      "bid_at_entry": 0.19,
+      "spread": 0.02,
+      "shares": 190.48,
+      "cost": 40,
+      "p": 0.48,
+      "ev": 1.2857,
+      "edge": 0.1467,
+      "kelly": 0.0875,
+      "forecast_temp": 29.43,
+      "forecast_src": "ensemble",
+      "sigma": 1.2,
+      "opened_at": "2026-12-19T08:00:59.386Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.152
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -386,6 +436,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-19T08:00:59.386Z",
+      "horizon": "D+1",
+      "hours_left": 28,
+      "ecmwf": 28.4,
+      "hrrr": 28,
+      "metar": null,
+      "best": 28.6,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 28.4,
+          "gfs_seamless": 28,
+          "icon_seamless": 29.8
+        },
+        "mean": 28.6,
+        "spread": 1.2,
+        "gap": 0.4,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          29.5,
+          29.9,
+          28.1,
+          30.3,
+          28.8,
+          29.6,
+          30.1,
+          28.2,
+          28.2,
+          28.3,
+          29.2,
+          30,
+          30.8,
+          29.4,
+          29.6,
+          29.4,
+          30.9,
+          30.6,
+          28.5,
+          29.5,
+          28.9,
+          31.2,
+          29.4,
+          30.1,
+          28.9,
+          31.2,
+          27.2,
+          28.6,
+          28.6,
+          30,
+          27.8,
+          27.4,
+          29.2,
+          28,
+          29,
+          29.9,
+          28.5,
+          29.4,
+          29.5,
+          29,
+          29.7,
+          28.9,
+          28.5,
+          30,
+          29.5,
+          28.9,
+          28.8,
+          28.9,
+          30.4,
+          27.4
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -428,6 +553,14 @@
       "top2_bucket": "29-30C",
       "top2_price": 0.315,
       "top2_sum": 0.57
+    },
+    {
+      "ts": "2026-12-19T08:00:59.386Z",
+      "top_bucket": "30-30C",
+      "top_price": 0.315,
+      "top2_bucket": "30-31C",
+      "top2_price": 0.215,
+      "top2_sum": 0.53
     }
   ],
   "all_outcomes": [
@@ -438,11 +571,11 @@
         -999,
         24
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 135
+      "volume": 190
     },
     {
       "question": "Will the highest temperature in Singapore be 25°C on December 20?",
@@ -464,11 +597,11 @@
         26,
         26
       ],
-      "bid": 0.0255,
-      "ask": 0.0255,
-      "price": 0.0255,
+      "bid": 0.0135,
+      "ask": 0.0135,
+      "price": 0.0135,
       "spread": 0,
-      "volume": 2
+      "volume": 82
     },
     {
       "question": "Will the highest temperature in Singapore be 27°C on December 20?",
@@ -477,9 +610,9 @@
         27,
         27
       ],
-      "bid": 0.04,
-      "ask": 0.04,
-      "price": 0.04,
+      "bid": 0.0365,
+      "ask": 0.0365,
+      "price": 0.0365,
       "spread": 0,
       "volume": 20
     },
@@ -490,11 +623,11 @@
         28,
         28
       ],
-      "bid": 0.12,
-      "ask": 0.12,
-      "price": 0.12,
+      "bid": 0.1,
+      "ask": 0.1,
+      "price": 0.1,
       "spread": 0,
-      "volume": 307
+      "volume": 526
     },
     {
       "question": "Will the highest temperature in Singapore be 29°C on December 20?",
@@ -503,11 +636,11 @@
         29,
         29
       ],
-      "bid": 0.255,
-      "ask": 0.255,
-      "price": 0.255,
+      "bid": 0.2,
+      "ask": 0.2,
+      "price": 0.2,
       "spread": 0,
-      "volume": 928
+      "volume": 1315
     },
     {
       "question": "Will the highest temperature in Singapore be 30°C on December 20?",
@@ -520,7 +653,7 @@
       "ask": 0.315,
       "price": 0.315,
       "spread": 0,
-      "volume": 1359
+      "volume": 1560
     },
     {
       "question": "Will the highest temperature in Singapore be 31°C on December 20?",
@@ -529,11 +662,11 @@
         31,
         31
       ],
-      "bid": 0.18,
-      "ask": 0.18,
-      "price": 0.18,
+      "bid": 0.215,
+      "ask": 0.215,
+      "price": 0.215,
       "spread": 0,
-      "volume": 1727
+      "volume": 1929
     },
     {
       "question": "Will the highest temperature in Singapore be 32°C on December 20?",
@@ -542,11 +675,11 @@
         32,
         32
       ],
-      "bid": 0.057,
-      "ask": 0.057,
-      "price": 0.057,
+      "bid": 0.0635,
+      "ask": 0.0635,
+      "price": 0.0635,
       "spread": 0,
-      "volume": 170
+      "volume": 202
     },
     {
       "question": "Will the highest temperature in Singapore be 33°C on December 20?",
@@ -555,11 +688,11 @@
         33,
         33
       ],
-      "bid": 0.0255,
-      "ask": 0.0255,
-      "price": 0.0255,
+      "bid": 0.0145,
+      "ask": 0.0145,
+      "price": 0.0145,
       "spread": 0,
-      "volume": 45
+      "volume": 65
     },
     {
       "question": "Will the highest temperature in Singapore be 34°C or higher on December 20?",
@@ -568,11 +701,11 @@
         34,
         999
       ],
-      "bid": 0.011,
-      "ask": 0.011,
-      "price": 0.011,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 160
+      "volume": 440
     }
   ],
   "created_at": "2026-12-18T06:43:10.833Z"
