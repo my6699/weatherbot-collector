@@ -6,7 +6,7 @@
   "station": "LTAC",
   "event_end_date": "2026-12-20T12:00:00Z",
   "hours_at_discovery": 53.3,
-  "status": "open",
+  "status": "resolved",
   "position": {
     "market_id": "7895742",
     "question": "Will the highest temperature in Ankara be 10°C on December 20?",
@@ -58,10 +58,11 @@
       "closed_at": "2026-12-20T13:30:25.601Z",
       "stop_price": 0.14,
       "forecast_change_streak": 3,
-      "trailing_activated": true
+      "trailing_activated": true,
+      "resolved_hit": true
     }
   ],
-  "actual_temp": null,
+  "actual_temp": 10,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -822,6 +823,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-20T18:32:57.124Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 9,
+      "hrrr": 7.6,
+      "metar": 1,
+      "best": 8.3,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 9,
+          "gfs_seamless": 7.6,
+          "icon_seamless": 7.4
+        },
+        "mean": 8.3,
+        "spread": 0.9,
+        "gap": 1.4,
+        "llmEnhanced": false,
+        "membersMax": [
+          8.4,
+          9.4,
+          9.3,
+          8.5,
+          8.5,
+          8.9,
+          9.1,
+          9,
+          9,
+          9.3,
+          9.4,
+          9,
+          9.1,
+          9.4,
+          9.5,
+          9.1,
+          8.9,
+          9.3,
+          9.4,
+          8.4,
+          9,
+          9.4,
+          8.6,
+          9.4,
+          9,
+          8.9,
+          9.4,
+          8.9,
+          9.3,
+          9,
+          9.1,
+          9.6,
+          9.4,
+          9.3,
+          9.1,
+          9,
+          9.3,
+          8.9,
+          9.3,
+          9,
+          9.3,
+          9,
+          9.3,
+          8.8,
+          9.5,
+          9,
+          8.9,
+          8.9,
+          9,
+          9.1
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -912,6 +987,14 @@
       "top2_bucket": "8-9C",
       "top2_price": 0.39,
       "top2_sum": 0.64
+    },
+    {
+      "ts": "2026-12-20T18:32:57.124Z",
+      "top_bucket": "10-10C",
+      "top_price": 0.9995,
+      "top2_bucket": "9-10C",
+      "top2_price": 0.9995,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -922,11 +1005,11 @@
         -999,
         3
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 185
+      "volume": 258
     },
     {
       "question": "Will the highest temperature in Ankara be 4°C on December 20?",
@@ -935,11 +1018,11 @@
         4,
         4
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 254
+      "volume": 327
     },
     {
       "question": "Will the highest temperature in Ankara be 5°C on December 20?",
@@ -948,11 +1031,11 @@
         5,
         5
       ],
-      "bid": 0.007,
-      "ask": 0.007,
-      "price": 0.007,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 607
+      "volume": 1613
     },
     {
       "question": "Will the highest temperature in Ankara be 6°C on December 20?",
@@ -961,11 +1044,11 @@
         6,
         6
       ],
-      "bid": 0.0235,
-      "ask": 0.0235,
-      "price": 0.0235,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 962
+      "volume": 1936
     },
     {
       "question": "Will the highest temperature in Ankara be 7°C on December 20?",
@@ -974,11 +1057,11 @@
         7,
         7
       ],
-      "bid": 0.06,
-      "ask": 0.06,
-      "price": 0.06,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 880
+      "volume": 2037
     },
     {
       "question": "Will the highest temperature in Ankara be 8°C on December 20?",
@@ -987,11 +1070,11 @@
         8,
         8
       ],
-      "bid": 0.25,
-      "ask": 0.25,
-      "price": 0.25,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1764
+      "volume": 3335
     },
     {
       "question": "Will the highest temperature in Ankara be 9°C on December 20?",
@@ -1000,11 +1083,11 @@
         9,
         9
       ],
-      "bid": 0.39,
-      "ask": 0.39,
-      "price": 0.39,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 2528
+      "volume": 4291
     },
     {
       "question": "Will the highest temperature in Ankara be 10°C on December 20?",
@@ -1013,11 +1096,11 @@
         10,
         10
       ],
-      "bid": 0.22,
-      "ask": 0.22,
-      "price": 0.22,
-      "spread": 0,
-      "volume": 1505
+      "bid": 0.9995,
+      "ask": 0.999,
+      "price": 0.9995,
+      "spread": -0.0005,
+      "volume": 3883
     },
     {
       "question": "Will the highest temperature in Ankara be 11°C on December 20?",
@@ -1026,11 +1109,11 @@
         11,
         11
       ],
-      "bid": 0.047,
-      "ask": 0.047,
-      "price": 0.047,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 374
+      "volume": 1871
     },
     {
       "question": "Will the highest temperature in Ankara be 12°C on December 20?",
@@ -1039,11 +1122,11 @@
         12,
         12
       ],
-      "bid": 0.004,
-      "ask": 0.004,
-      "price": 0.004,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 190
+      "volume": 754
     },
     {
       "question": "Will the highest temperature in Ankara be 13°C or higher on December 20?",
@@ -1052,12 +1135,13 @@
         13,
         999
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 190
+      "volume": 263
     }
   ],
-  "created_at": "2026-12-18T06:42:30.340Z"
+  "created_at": "2026-12-18T06:42:30.340Z",
+  "metar_max": -2
 }

@@ -7,8 +7,58 @@
   "event_end_date": "2026-12-22T12:00:00Z",
   "hours_at_discovery": 53.5,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "7935779",
+    "question": "Will the highest temperature in Lucknow be 23°C on December 22?",
+    "bucket_low": 23,
+    "bucket_high": 23,
+    "entry_price": 0.23,
+    "bid_at_entry": 0.2,
+    "spread": 0.03,
+    "shares": 173.91,
+    "cost": 40,
+    "p": 0.52,
+    "ev": 1.2609,
+    "edge": 0.1798,
+    "kelly": 0.0981,
+    "forecast_temp": 22.31,
+    "forecast_src": "ensemble",
+    "sigma": 1.9,
+    "opened_at": "2026-12-20T18:33:06.294Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.16
+  },
+  "positions": [
+    {
+      "market_id": "7935779",
+      "question": "Will the highest temperature in Lucknow be 23°C on December 22?",
+      "bucket_low": 23,
+      "bucket_high": 23,
+      "entry_price": 0.23,
+      "bid_at_entry": 0.2,
+      "spread": 0.03,
+      "shares": 173.91,
+      "cost": 40,
+      "p": 0.52,
+      "ev": 1.2609,
+      "edge": 0.1798,
+      "kelly": 0.0981,
+      "forecast_temp": 22.31,
+      "forecast_src": "ensemble",
+      "sigma": 1.9,
+      "opened_at": "2026-12-20T18:33:06.294Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.16
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -87,6 +137,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-20T18:33:06.294Z",
+      "horizon": "D+2",
+      "hours_left": 41.4,
+      "ecmwf": 23.1,
+      "hrrr": 24.2,
+      "metar": null,
+      "best": 23.1,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 23.1,
+          "gfs_seamless": 24.2,
+          "icon_seamless": 21.2
+        },
+        "mean": 23.1,
+        "spread": 1.9,
+        "gap": 1.1,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          22.3,
+          22.4,
+          22.6,
+          22.4,
+          22.5,
+          22.3,
+          20.9,
+          21.8,
+          22.2,
+          22.7,
+          21.9,
+          22.7,
+          21.3,
+          22.5,
+          21.5,
+          22.5,
+          22.9,
+          22.5,
+          23.6,
+          22.8,
+          22.7,
+          22.7,
+          22.7,
+          23.2,
+          22.1,
+          22.7,
+          21.6,
+          22.6,
+          23.1,
+          22.4,
+          22.9,
+          22.3,
+          23.2,
+          23.3,
+          23.5,
+          22.1,
+          22.9,
+          21.6,
+          23,
+          21.5,
+          22.7,
+          22.1,
+          22.3,
+          22.9,
+          23.1,
+          22.9,
+          22.4,
+          22.3,
+          21.7,
+          22.1
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -97,6 +222,14 @@
       "top2_bucket": "21-22C",
       "top2_price": 0.21,
       "top2_sum": 0.455
+    },
+    {
+      "ts": "2026-12-20T18:33:06.294Z",
+      "top_bucket": "22-22C",
+      "top_price": 0.23,
+      "top2_bucket": "21-22C",
+      "top2_price": 0.23,
+      "top2_sum": 0.45
     }
   ],
   "all_outcomes": [
@@ -107,11 +240,11 @@
         -999,
         16
       ],
-      "bid": 0.0245,
-      "ask": 0.0245,
-      "price": 0.0245,
+      "bid": 0.008,
+      "ask": 0.008,
+      "price": 0.008,
       "spread": 0,
-      "volume": 0
+      "volume": 494
     },
     {
       "question": "Will the highest temperature in Lucknow be 17°C on December 22?",
@@ -120,11 +253,11 @@
         17,
         17
       ],
-      "bid": 0.0275,
-      "ask": 0.0275,
-      "price": 0.0275,
+      "bid": 0.02,
+      "ask": 0.02,
+      "price": 0.02,
       "spread": 0,
-      "volume": 0
+      "volume": 337
     },
     {
       "question": "Will the highest temperature in Lucknow be 18°C on December 22?",
@@ -133,11 +266,11 @@
         18,
         18
       ],
-      "bid": 0.0265,
-      "ask": 0.0265,
-      "price": 0.0265,
+      "bid": 0.0345,
+      "ask": 0.0345,
+      "price": 0.0345,
       "spread": 0,
-      "volume": 0
+      "volume": 179
     },
     {
       "question": "Will the highest temperature in Lucknow be 19°C on December 22?",
@@ -146,11 +279,11 @@
         19,
         19
       ],
-      "bid": 0.085,
-      "ask": 0.085,
-      "price": 0.085,
+      "bid": 0.065,
+      "ask": 0.065,
+      "price": 0.065,
       "spread": 0,
-      "volume": 48
+      "volume": 840
     },
     {
       "question": "Will the highest temperature in Lucknow be 20°C on December 22?",
@@ -159,11 +292,11 @@
         20,
         20
       ],
-      "bid": 0.185,
-      "ask": 0.185,
-      "price": 0.185,
+      "bid": 0.13,
+      "ask": 0.13,
+      "price": 0.13,
       "spread": 0,
-      "volume": 31
+      "volume": 702
     },
     {
       "question": "Will the highest temperature in Lucknow be 21°C on December 22?",
@@ -172,11 +305,11 @@
         21,
         21
       ],
-      "bid": 0.245,
-      "ask": 0.245,
-      "price": 0.245,
+      "bid": 0.22,
+      "ask": 0.22,
+      "price": 0.22,
       "spread": 0,
-      "volume": 91
+      "volume": 2707
     },
     {
       "question": "Will the highest temperature in Lucknow be 22°C on December 22?",
@@ -185,11 +318,11 @@
         22,
         22
       ],
-      "bid": 0.21,
-      "ask": 0.21,
-      "price": 0.21,
+      "bid": 0.23,
+      "ask": 0.23,
+      "price": 0.23,
       "spread": 0,
-      "volume": 67
+      "volume": 964
     },
     {
       "question": "Will the highest temperature in Lucknow be 23°C on December 22?",
@@ -198,11 +331,11 @@
         23,
         23
       ],
-      "bid": 0.115,
-      "ask": 0.115,
-      "price": 0.115,
+      "bid": 0.21,
+      "ask": 0.21,
+      "price": 0.21,
       "spread": 0,
-      "volume": 222
+      "volume": 718
     },
     {
       "question": "Will the highest temperature in Lucknow be 24°C on December 22?",
@@ -211,11 +344,11 @@
         24,
         24
       ],
-      "bid": 0.045,
-      "ask": 0.045,
-      "price": 0.045,
+      "bid": 0.0595,
+      "ask": 0.0595,
+      "price": 0.0595,
       "spread": 0,
-      "volume": 40
+      "volume": 475
     },
     {
       "question": "Will the highest temperature in Lucknow be 25°C on December 22?",
@@ -224,11 +357,11 @@
         25,
         25
       ],
-      "bid": 0.0315,
-      "ask": 0.0315,
-      "price": 0.0315,
+      "bid": 0.035,
+      "ask": 0.035,
+      "price": 0.035,
       "spread": 0,
-      "volume": 0
+      "volume": 48
     },
     {
       "question": "Will the highest temperature in Lucknow be 26°C or higher on December 22?",
@@ -237,11 +370,11 @@
         26,
         999
       ],
-      "bid": 0.0195,
-      "ask": 0.0195,
-      "price": 0.0195,
+      "bid": 0.011,
+      "ask": 0.011,
+      "price": 0.011,
       "spread": 0,
-      "volume": 5
+      "volume": 138
     }
   ],
   "created_at": "2026-12-20T06:32:55.377Z"

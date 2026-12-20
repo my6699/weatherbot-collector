@@ -1,0 +1,131 @@
+{
+  "city": "nyc",
+  "city_name": "New York City",
+  "date": "2026-12-22",
+  "unit": "F",
+  "station": "KLGA",
+  "event_end_date": "2026-12-22T12:00:00Z",
+  "hours_at_discovery": 41.5,
+  "status": "open",
+  "position": null,
+  "positions": [],
+  "actual_temp": null,
+  "resolved_outcome": null,
+  "pnl": null,
+  "forecast_snapshots": [
+    {
+      "ts": "2026-12-20T18:32:32.050Z",
+      "horizon": "D+2",
+      "hours_left": 41.5,
+      "ecmwf": 39,
+      "hrrr": 45,
+      "metar": null,
+      "best": 42.2,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 39,
+          "gfs_seamless": 45,
+          "icon_seamless": 46
+        },
+        "mean": 42.2,
+        "spread": 3.8,
+        "gap": 6,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          38,
+          38,
+          38,
+          38,
+          39,
+          38,
+          39,
+          38,
+          38,
+          39,
+          40,
+          38,
+          39,
+          37,
+          39,
+          39,
+          40,
+          39,
+          38,
+          39,
+          38,
+          39,
+          39,
+          39,
+          38,
+          38,
+          40,
+          40,
+          39,
+          38,
+          38,
+          39,
+          40,
+          37,
+          39,
+          39,
+          39,
+          37,
+          40,
+          39,
+          39,
+          39,
+          38,
+          38,
+          39,
+          42,
+          39,
+          39,
+          39,
+          39
+        ],
+        "membersSource": "ecmwf_ens"
+      }
+    }
+  ],
+  "market_snapshots": [
+    {
+      "ts": "2026-12-20T18:32:32.050Z",
+      "top_bucket": "56-999F",
+      "top_price": 0.007,
+      "top2_bucket": null,
+      "top2_price": null,
+      "top2_sum": null
+    }
+  ],
+  "all_outcomes": [
+    {
+      "question": "Will the highest temperature in New York City be 37°F or below on December 22?",
+      "market_id": "7936894",
+      "range": [
+        -999,
+        37
+      ],
+      "bid": 0.006,
+      "ask": 0.006,
+      "price": 0.006,
+      "spread": 0,
+      "volume": 236
+    },
+    {
+      "question": "Will the highest temperature in New York City be 56°F or higher on December 22?",
+      "market_id": "7936904",
+      "range": [
+        56,
+        999
+      ],
+      "bid": 0.007,
+      "ask": 0.007,
+      "price": 0.007,
+      "spread": 0,
+      "volume": 146
+    }
+  ],
+  "created_at": "2026-12-20T18:32:32.646Z"
+}
