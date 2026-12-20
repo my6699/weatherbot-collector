@@ -7,8 +7,58 @@
   "event_end_date": "2026-12-21T12:00:00Z",
   "hours_at_discovery": 52,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "7917247",
+    "question": "Will the highest temperature in London be 8°C on December 21?",
+    "bucket_low": 8,
+    "bucket_high": 8,
+    "entry_price": 0.14,
+    "bid_at_entry": 0.11,
+    "spread": 0.03,
+    "shares": 285.71,
+    "cost": 40,
+    "p": 0.66,
+    "ev": 3.7143,
+    "edge": 0.3857,
+    "kelly": 0.1529,
+    "forecast_temp": 8.66,
+    "forecast_src": "ensemble",
+    "sigma": 1.15,
+    "opened_at": "2026-12-20T01:04:42.620Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.088
+  },
+  "positions": [
+    {
+      "market_id": "7917247",
+      "question": "Will the highest temperature in London be 8°C on December 21?",
+      "bucket_low": 8,
+      "bucket_high": 8,
+      "entry_price": 0.14,
+      "bid_at_entry": 0.11,
+      "spread": 0.03,
+      "shares": 285.71,
+      "cost": 40,
+      "p": 0.66,
+      "ev": 3.7143,
+      "edge": 0.3857,
+      "kelly": 0.1529,
+      "forecast_temp": 8.66,
+      "forecast_src": "ensemble",
+      "sigma": 1.15,
+      "opened_at": "2026-12-20T01:04:42.620Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.088
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -245,6 +295,80 @@
       "best": null,
       "best_source": null,
       "ens": null
+    },
+    {
+      "ts": "2026-12-20T01:04:42.620Z",
+      "horizon": "D+1",
+      "hours_left": 34.9,
+      "ecmwf": 8.5,
+      "hrrr": 8.7,
+      "metar": null,
+      "best": 8.6,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 8.5,
+          "gfs_seamless": 8.7,
+          "icon_seamless": 8.5
+        },
+        "mean": 8.6,
+        "spread": 0.1,
+        "gap": 0.2,
+        "llmEnhanced": false,
+        "membersMax": [
+          9,
+          8.2,
+          8.2,
+          8.7,
+          7.9,
+          8.6,
+          8.6,
+          7.8,
+          8.3,
+          8.8,
+          8.7,
+          8.1,
+          8.4,
+          8.2,
+          8.3,
+          8.5,
+          8.1,
+          8.3,
+          7.6,
+          8.3,
+          8.4,
+          8.2,
+          7.4,
+          8.9,
+          8.6,
+          7.8,
+          7.8,
+          9.1,
+          8.5,
+          8.2,
+          8.8,
+          8.1,
+          8.4,
+          8.6,
+          7.6,
+          8.1,
+          8.2,
+          8.8,
+          8,
+          7.9,
+          8.7,
+          8.2,
+          8.3,
+          8.5,
+          8.7,
+          8.7,
+          8.5,
+          8.2,
+          8.7,
+          8.4
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -279,6 +403,14 @@
       "top2_bucket": "8-9C",
       "top2_price": 0.715,
       "top2_sum": 0.865
+    },
+    {
+      "ts": "2026-12-20T01:04:42.620Z",
+      "top_bucket": "9-9C",
+      "top_price": 0.73,
+      "top2_bucket": "9-10C",
+      "top2_price": 0.145,
+      "top2_sum": 0.875
     }
   ],
   "all_outcomes": [
@@ -315,11 +447,11 @@
         5,
         5
       ],
-      "bid": 0.004,
-      "ask": 0.004,
-      "price": 0.004,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 202
+      "volume": 225
     },
     {
       "question": "Will the highest temperature in London be 6°C on December 21?",
@@ -328,11 +460,11 @@
         6,
         6
       ],
-      "bid": 0.007,
-      "ask": 0.007,
-      "price": 0.007,
+      "bid": 0.005,
+      "ask": 0.005,
+      "price": 0.005,
       "spread": 0,
-      "volume": 202
+      "volume": 251
     },
     {
       "question": "Will the highest temperature in London be 7°C on December 21?",
@@ -341,11 +473,11 @@
         7,
         7
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.003,
+      "ask": 0.003,
+      "price": 0.003,
       "spread": 0,
-      "volume": 187
+      "volume": 325
     },
     {
       "question": "Will the highest temperature in London be 8°C on December 21?",
@@ -354,11 +486,11 @@
         8,
         8
       ],
-      "bid": 0.15,
-      "ask": 0.15,
-      "price": 0.15,
+      "bid": 0.125,
+      "ask": 0.125,
+      "price": 0.125,
       "spread": 0,
-      "volume": 755
+      "volume": 1493
     },
     {
       "question": "Will the highest temperature in London be 9°C on December 21?",
@@ -367,11 +499,11 @@
         9,
         9
       ],
-      "bid": 0.715,
-      "ask": 0.715,
-      "price": 0.715,
+      "bid": 0.73,
+      "ask": 0.73,
+      "price": 0.73,
       "spread": 0,
-      "volume": 1876
+      "volume": 2152
     },
     {
       "question": "Will the highest temperature in London be 10°C on December 21?",
@@ -380,11 +512,11 @@
         10,
         10
       ],
-      "bid": 0.14,
-      "ask": 0.14,
-      "price": 0.14,
+      "bid": 0.145,
+      "ask": 0.145,
+      "price": 0.145,
       "spread": 0,
-      "volume": 2480
+      "volume": 2914
     },
     {
       "question": "Will the highest temperature in London be 11°C on December 21?",
@@ -393,11 +525,11 @@
         11,
         11
       ],
-      "bid": 0.006,
-      "ask": 0.006,
-      "price": 0.006,
+      "bid": 0.0055,
+      "ask": 0.0055,
+      "price": 0.0055,
       "spread": 0,
-      "volume": 206
+      "volume": 344
     },
     {
       "question": "Will the highest temperature in London be 12°C on December 21?",
@@ -410,7 +542,7 @@
       "ask": 0.0025,
       "price": 0.0025,
       "spread": 0,
-      "volume": 169
+      "volume": 308
     },
     {
       "question": "Will the highest temperature in London be 13°C or higher on December 21?",
@@ -419,9 +551,9 @@
         13,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0.003,
+      "ask": 0.003,
+      "price": 0.003,
       "spread": 0,
       "volume": 201
     }

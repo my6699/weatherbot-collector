@@ -245,6 +245,80 @@
       "best": null,
       "best_source": null,
       "ens": null
+    },
+    {
+      "ts": "2026-12-20T01:04:44.315Z",
+      "horizon": "D+1",
+      "hours_left": 34.9,
+      "ecmwf": 8.1,
+      "hrrr": 9,
+      "metar": null,
+      "best": 8.5,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 8.1,
+          "gfs_seamless": 9,
+          "icon_seamless": 8.7
+        },
+        "mean": 8.5,
+        "spread": 0.5,
+        "gap": 0.9,
+        "llmEnhanced": false,
+        "membersMax": [
+          8.1,
+          7.9,
+          7.9,
+          7.6,
+          7.7,
+          7.7,
+          7.5,
+          7.8,
+          7.2,
+          8,
+          8,
+          7.7,
+          7.9,
+          7.8,
+          7.7,
+          7.8,
+          8.1,
+          8.3,
+          7.1,
+          8.2,
+          7.9,
+          7.3,
+          7.7,
+          8.2,
+          7.3,
+          7.8,
+          7.8,
+          7.7,
+          7.5,
+          8.1,
+          7.2,
+          7.7,
+          7.4,
+          7.8,
+          8.2,
+          8.3,
+          7.7,
+          7.9,
+          8.1,
+          7.7,
+          8.1,
+          7.3,
+          7.7,
+          7.5,
+          7.6,
+          7.6,
+          7.9,
+          7.7,
+          7.7,
+          7.9
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -279,6 +353,14 @@
       "top2_bucket": "9-10C",
       "top2_price": 0.475,
       "top2_sum": 0.975
+    },
+    {
+      "ts": "2026-12-20T01:04:44.315Z",
+      "top_bucket": "10-10C",
+      "top_price": 0.535,
+      "top2_bucket": "9-10C",
+      "top2_price": 0.535,
+      "top2_sum": 0.985
     }
   ],
   "all_outcomes": [
@@ -354,11 +436,11 @@
         8,
         8
       ],
-      "bid": 0.0135,
-      "ask": 0.0135,
-      "price": 0.0135,
+      "bid": 0.006,
+      "ask": 0.006,
+      "price": 0.006,
       "spread": 0,
-      "volume": 645
+      "volume": 670
     },
     {
       "question": "Will the highest temperature in Paris be 9°C on December 21?",
@@ -367,11 +449,11 @@
         9,
         9
       ],
-      "bid": 0.5,
-      "ask": 0.5,
-      "price": 0.5,
+      "bid": 0.45,
+      "ask": 0.45,
+      "price": 0.45,
       "spread": 0,
-      "volume": 1731
+      "volume": 1858
     },
     {
       "question": "Will the highest temperature in Paris be 10°C on December 21?",
@@ -380,11 +462,11 @@
         10,
         10
       ],
-      "bid": 0.475,
-      "ask": 0.475,
-      "price": 0.475,
+      "bid": 0.535,
+      "ask": 0.535,
+      "price": 0.535,
       "spread": 0,
-      "volume": 2274
+      "volume": 2374
     },
     {
       "question": "Will the highest temperature in Paris be 11°C on December 21?",
@@ -397,7 +479,7 @@
       "ask": 0.0095,
       "price": 0.0095,
       "spread": 0,
-      "volume": 565
+      "volume": 590
     },
     {
       "question": "Will the highest temperature in Paris be 12°C on December 21?",

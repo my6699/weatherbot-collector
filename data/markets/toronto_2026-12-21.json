@@ -173,6 +173,80 @@
       "best": null,
       "best_source": null,
       "ens": null
+    },
+    {
+      "ts": "2026-12-20T01:04:57.919Z",
+      "horizon": "D+1",
+      "hours_left": 34.9,
+      "ecmwf": 4,
+      "hrrr": 3.6,
+      "metar": null,
+      "best": 4,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 4,
+          "gfs_seamless": 3.6,
+          "icon_seamless": 4.5
+        },
+        "mean": 4,
+        "spread": 0.5,
+        "gap": 0.4,
+        "llmEnhanced": false,
+        "membersMax": [
+          3.6,
+          4.2,
+          3.8,
+          3.7,
+          3.6,
+          3.8,
+          3.3,
+          4,
+          2.8,
+          3.5,
+          4.1,
+          3.8,
+          4,
+          3.7,
+          3.7,
+          3.2,
+          3.6,
+          4.3,
+          3.8,
+          3.3,
+          4.2,
+          4.4,
+          4.1,
+          4.3,
+          4,
+          3.3,
+          3.6,
+          3.6,
+          4.5,
+          3.9,
+          4.1,
+          4.3,
+          3.8,
+          3.4,
+          4.2,
+          3.3,
+          3.9,
+          3.5,
+          4.2,
+          4,
+          4.1,
+          3.1,
+          4.2,
+          4,
+          4.5,
+          4.1,
+          3.6,
+          3.7,
+          4,
+          4.1
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -199,6 +273,14 @@
       "top2_bucket": "5-6C",
       "top2_price": 0.255,
       "top2_sum": 0.81
+    },
+    {
+      "ts": "2026-12-20T01:04:57.919Z",
+      "top_bucket": "5-5C",
+      "top_price": 0.595,
+      "top2_bucket": "5-6C",
+      "top2_price": 0.225,
+      "top2_sum": 0.82
     }
   ],
   "all_outcomes": [
@@ -239,7 +321,7 @@
       "ask": 0.011,
       "price": 0.011,
       "spread": 0,
-      "volume": 35
+      "volume": 40
     },
     {
       "question": "Will the highest temperature in Toronto be 2°C on December 21?",
@@ -261,9 +343,9 @@
         3,
         3
       ],
-      "bid": 0.011,
-      "ask": 0.011,
-      "price": 0.011,
+      "bid": 0.0125,
+      "ask": 0.0125,
+      "price": 0.0125,
       "spread": 0,
       "volume": 31
     },
@@ -274,9 +356,9 @@
         4,
         4
       ],
-      "bid": 0.105,
-      "ask": 0.105,
-      "price": 0.105,
+      "bid": 0.14,
+      "ask": 0.14,
+      "price": 0.14,
       "spread": 0,
       "volume": 568
     },
@@ -287,11 +369,11 @@
         5,
         5
       ],
-      "bid": 0.555,
-      "ask": 0.555,
-      "price": 0.555,
+      "bid": 0.595,
+      "ask": 0.595,
+      "price": 0.595,
       "spread": 0,
-      "volume": 958
+      "volume": 984
     },
     {
       "question": "Will the highest temperature in Toronto be 6°C on December 21?",
@@ -300,11 +382,11 @@
         6,
         6
       ],
-      "bid": 0.255,
-      "ask": 0.255,
-      "price": 0.255,
+      "bid": 0.225,
+      "ask": 0.225,
+      "price": 0.225,
       "spread": 0,
-      "volume": 1642
+      "volume": 1691
     },
     {
       "question": "Will the highest temperature in Toronto be 7°C on December 21?",
@@ -313,9 +395,9 @@
         7,
         7
       ],
-      "bid": 0.0475,
-      "ask": 0.0475,
-      "price": 0.0475,
+      "bid": 0.037,
+      "ask": 0.037,
+      "price": 0.037,
       "spread": 0,
       "volume": 68
     },
@@ -326,11 +408,11 @@
         8,
         8
       ],
-      "bid": 0.0255,
-      "ask": 0.0255,
-      "price": 0.0255,
+      "bid": 0.022,
+      "ask": 0.022,
+      "price": 0.022,
       "spread": 0,
-      "volume": 35
+      "volume": 40
     },
     {
       "question": "Will the highest temperature in Toronto be 9°C or higher on December 21?",
@@ -339,9 +421,9 @@
         9,
         999
       ],
-      "bid": 0.02,
-      "ask": 0.02,
-      "price": 0.02,
+      "bid": 0.0225,
+      "ask": 0.0225,
+      "price": 0.0225,
       "spread": 0,
       "volume": 115
     }

@@ -248,6 +248,80 @@
       "best": null,
       "best_source": null,
       "ens": null
+    },
+    {
+      "ts": "2026-12-20T01:04:34.847Z",
+      "horizon": "D+1",
+      "hours_left": 34.9,
+      "ecmwf": 49,
+      "hrrr": 48,
+      "metar": null,
+      "best": 48.9,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 49,
+          "gfs_seamless": 48,
+          "icon_seamless": 50
+        },
+        "mean": 48.9,
+        "spread": 1.1,
+        "gap": 1,
+        "llmEnhanced": false,
+        "membersMax": [
+          48,
+          50,
+          52,
+          50,
+          48,
+          49,
+          49,
+          48,
+          52,
+          49,
+          51,
+          49,
+          50,
+          51,
+          49,
+          48,
+          49,
+          50,
+          49,
+          48,
+          50,
+          48,
+          49,
+          48,
+          50,
+          48,
+          49,
+          49,
+          50,
+          50,
+          51,
+          52,
+          50,
+          49,
+          50,
+          49,
+          52,
+          49,
+          49,
+          48,
+          52,
+          49,
+          47,
+          48,
+          49,
+          49,
+          49,
+          49,
+          49,
+          49
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -282,6 +356,14 @@
       "top2_bucket": null,
       "top2_price": null,
       "top2_sum": null
+    },
+    {
+      "ts": "2026-12-20T01:04:34.847Z",
+      "top_bucket": "56-999F",
+      "top_price": 0.0045,
+      "top2_bucket": null,
+      "top2_price": null,
+      "top2_sum": null
     }
   ],
   "all_outcomes": [
@@ -292,11 +374,11 @@
         -999,
         37
       ],
-      "bid": 0.0015,
-      "ask": 0.0015,
-      "price": 0.0015,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 177
+      "volume": 197
     },
     {
       "question": "Will the highest temperature in New York City be 56°F or higher on December 21?",
@@ -305,9 +387,9 @@
         56,
         999
       ],
-      "bid": 0.0035,
-      "ask": 0.0035,
-      "price": 0.0035,
+      "bid": 0.0045,
+      "ask": 0.0045,
+      "price": 0.0045,
       "spread": 0,
       "volume": 487
     }

@@ -57,7 +57,8 @@
       "close_reason": null,
       "closed_at": null,
       "stop_price": 0.17,
-      "trailing_activated": true
+      "trailing_activated": true,
+      "forecast_change_streak": 0
     }
   ],
   "actual_temp": null,
@@ -672,6 +673,80 @@
       "best": null,
       "best_source": null,
       "ens": null
+    },
+    {
+      "ts": "2026-12-20T01:04:51.900Z",
+      "horizon": "D+0",
+      "hours_left": 10.9,
+      "ecmwf": 7.9,
+      "hrrr": 6.7,
+      "metar": 4,
+      "best": 7.2,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 7.9,
+          "gfs_seamless": 6.7,
+          "icon_seamless": 6.3
+        },
+        "mean": 7.2,
+        "spread": 0.9,
+        "gap": 1.2,
+        "llmEnhanced": false,
+        "membersMax": [
+          6.9,
+          7.5,
+          7.3,
+          7.1,
+          7.3,
+          8.2,
+          7.9,
+          7.7,
+          7.5,
+          7.1,
+          7,
+          7.5,
+          7.3,
+          7.6,
+          7.2,
+          7.3,
+          7.8,
+          7.1,
+          8.2,
+          7.2,
+          7.5,
+          8,
+          7.4,
+          7.7,
+          7.3,
+          6.9,
+          7.9,
+          7.2,
+          7.5,
+          7.5,
+          7.9,
+          7.3,
+          8,
+          7.6,
+          7.1,
+          7.5,
+          7.8,
+          8,
+          7.2,
+          7.3,
+          8.1,
+          8.2,
+          7.7,
+          7.4,
+          7.9,
+          7.7,
+          7.4,
+          7.7,
+          6.9,
+          7.7
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -746,6 +821,14 @@
       "top2_bucket": "7-8C",
       "top2_price": 0.24,
       "top2_sum": 0.865
+    },
+    {
+      "ts": "2026-12-20T01:04:51.900Z",
+      "top_bucket": "7-7C",
+      "top_price": 0.675,
+      "top2_bucket": "7-8C",
+      "top2_price": 0.245,
+      "top2_sum": 0.92
     }
   ],
   "all_outcomes": [
@@ -782,11 +865,11 @@
         5,
         5
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.004,
+      "ask": 0.004,
+      "price": 0.004,
       "spread": 0,
-      "volume": 400
+      "volume": 407
     },
     {
       "question": "Will the highest temperature in Shanghai be 6°C on December 20?",
@@ -795,11 +878,11 @@
         6,
         6
       ],
-      "bid": 0.155,
-      "ask": 0.155,
-      "price": 0.155,
+      "bid": 0.09,
+      "ask": 0.09,
+      "price": 0.09,
       "spread": 0,
-      "volume": 1501
+      "volume": 1782
     },
     {
       "question": "Will the highest temperature in Shanghai be 7°C on December 20?",
@@ -808,11 +891,11 @@
         7,
         7
       ],
-      "bid": 0.625,
-      "ask": 0.625,
-      "price": 0.625,
+      "bid": 0.675,
+      "ask": 0.675,
+      "price": 0.675,
       "spread": 0,
-      "volume": 3048
+      "volume": 3119
     },
     {
       "question": "Will the highest temperature in Shanghai be 8°C on December 20?",
@@ -821,11 +904,11 @@
         8,
         8
       ],
-      "bid": 0.24,
-      "ask": 0.24,
-      "price": 0.24,
+      "bid": 0.245,
+      "ask": 0.245,
+      "price": 0.245,
       "spread": 0,
-      "volume": 2865
+      "volume": 2942
     },
     {
       "question": "Will the highest temperature in Shanghai be 9°C on December 20?",
@@ -834,11 +917,11 @@
         9,
         9
       ],
-      "bid": 0.007,
-      "ask": 0.007,
-      "price": 0.007,
+      "bid": 0.0095,
+      "ask": 0.0095,
+      "price": 0.0095,
       "spread": 0,
-      "volume": 392
+      "volume": 476
     },
     {
       "question": "Will the highest temperature in Shanghai be 10°C on December 20?",
