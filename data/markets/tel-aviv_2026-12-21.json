@@ -7,8 +7,58 @@
   "event_end_date": "2026-12-21T12:00:00Z",
   "hours_at_discovery": 52,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "7917363",
+    "question": "Will the highest temperature in Tel Aviv be 22°C on December 21?",
+    "bucket_low": 22,
+    "bucket_high": 22,
+    "entry_price": 0.23,
+    "bid_at_entry": 0.21,
+    "spread": 0.02,
+    "shares": 173.91,
+    "cost": 40,
+    "p": 0.64,
+    "ev": 1.7826,
+    "edge": 0.2931,
+    "kelly": 0.1346,
+    "forecast_temp": 21.75,
+    "forecast_src": "ensemble",
+    "sigma": 1.15,
+    "opened_at": "2026-12-20T06:32:56.844Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.168
+  },
+  "positions": [
+    {
+      "market_id": "7917363",
+      "question": "Will the highest temperature in Tel Aviv be 22°C on December 21?",
+      "bucket_low": 22,
+      "bucket_high": 22,
+      "entry_price": 0.23,
+      "bid_at_entry": 0.21,
+      "spread": 0.02,
+      "shares": 173.91,
+      "cost": 40,
+      "p": 0.64,
+      "ev": 1.7826,
+      "edge": 0.2931,
+      "kelly": 0.1346,
+      "forecast_temp": 21.75,
+      "forecast_src": "ensemble",
+      "sigma": 1.15,
+      "opened_at": "2026-12-20T06:32:56.844Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.168
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -321,6 +371,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-20T06:32:56.844Z",
+      "horizon": "D+1",
+      "hours_left": 29.5,
+      "ecmwf": 21.5,
+      "hrrr": 19.8,
+      "metar": null,
+      "best": 20.8,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 21.5,
+          "gfs_seamless": 19.8,
+          "icon_seamless": 20.3
+        },
+        "mean": 20.8,
+        "spread": 0.9,
+        "gap": 1.7,
+        "llmEnhanced": false,
+        "membersMax": [
+          22.3,
+          21.3,
+          21,
+          21.8,
+          22,
+          22,
+          21.5,
+          22,
+          21,
+          20.8,
+          21,
+          22,
+          21.5,
+          20.5,
+          21.2,
+          22,
+          20.2,
+          22.2,
+          21.5,
+          21.2,
+          22,
+          21.3,
+          21.5,
+          21.2,
+          21.8,
+          20.8,
+          21.3,
+          22,
+          22.3,
+          22.3,
+          21.5,
+          21.3,
+          21.2,
+          21.5,
+          20.8,
+          21.5,
+          21.7,
+          21.7,
+          22.2,
+          22.3,
+          21.7,
+          21.5,
+          21.5,
+          21.8,
+          20.8,
+          22.5,
+          20.5,
+          21.8,
+          21.8,
+          21.8
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -363,6 +487,14 @@
       "top2_bucket": "20-21C",
       "top2_price": 0.47,
       "top2_sum": 0.725
+    },
+    {
+      "ts": "2026-12-20T06:32:56.844Z",
+      "top_bucket": "21-21C",
+      "top_price": 0.54,
+      "top2_bucket": "21-22C",
+      "top2_price": 0.22,
+      "top2_sum": 0.76
     }
   ],
   "all_outcomes": [
@@ -412,9 +544,9 @@
         16,
         16
       ],
-      "bid": 0.006,
-      "ask": 0.006,
-      "price": 0.006,
+      "bid": 0.0065,
+      "ask": 0.0065,
+      "price": 0.0065,
       "spread": 0,
       "volume": 143
     },
@@ -425,9 +557,9 @@
         17,
         17
       ],
-      "bid": 0.008,
-      "ask": 0.008,
-      "price": 0.008,
+      "bid": 0.012,
+      "ask": 0.012,
+      "price": 0.012,
       "spread": 0,
       "volume": 43
     },
@@ -438,9 +570,9 @@
         18,
         18
       ],
-      "bid": 0.015,
-      "ask": 0.015,
-      "price": 0.015,
+      "bid": 0.0085,
+      "ask": 0.0085,
+      "price": 0.0085,
       "spread": 0,
       "volume": 126
     },
@@ -451,11 +583,11 @@
         19,
         19
       ],
-      "bid": 0.05,
-      "ask": 0.05,
-      "price": 0.05,
+      "bid": 0.04,
+      "ask": 0.04,
+      "price": 0.04,
       "spread": 0,
-      "volume": 63
+      "volume": 68
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 20°C on December 21?",
@@ -464,11 +596,11 @@
         20,
         20
       ],
-      "bid": 0.255,
-      "ask": 0.255,
-      "price": 0.255,
+      "bid": 0.205,
+      "ask": 0.205,
+      "price": 0.205,
       "spread": 0,
-      "volume": 968
+      "volume": 1115
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 21°C on December 21?",
@@ -477,11 +609,11 @@
         21,
         21
       ],
-      "bid": 0.47,
-      "ask": 0.47,
-      "price": 0.47,
+      "bid": 0.54,
+      "ask": 0.54,
+      "price": 0.54,
       "spread": 0,
-      "volume": 1278
+      "volume": 1571
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 22°C on December 21?",
@@ -490,11 +622,11 @@
         22,
         22
       ],
-      "bid": 0.2,
-      "ask": 0.2,
-      "price": 0.2,
+      "bid": 0.22,
+      "ask": 0.22,
+      "price": 0.22,
       "spread": 0,
-      "volume": 896
+      "volume": 946
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 23°C or higher on December 21?",
@@ -503,9 +635,9 @@
         23,
         999
       ],
-      "bid": 0.0085,
-      "ask": 0.0085,
-      "price": 0.0085,
+      "bid": 0.0075,
+      "ask": 0.0075,
+      "price": 0.0075,
       "spread": 0,
       "volume": 91
     }

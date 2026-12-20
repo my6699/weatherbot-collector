@@ -56,7 +56,8 @@
       "exit_price": null,
       "close_reason": null,
       "closed_at": null,
-      "stop_price": 0.088
+      "stop_price": 0.088,
+      "forecast_change_streak": 0
     }
   ],
   "actual_temp": null,
@@ -369,6 +370,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-20T06:31:15.852Z",
+      "horizon": "D+1",
+      "hours_left": 29.5,
+      "ecmwf": 8.3,
+      "hrrr": 8.9,
+      "metar": null,
+      "best": 8.4,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 8.3,
+          "gfs_seamless": 8.9,
+          "icon_seamless": 8
+        },
+        "mean": 8.4,
+        "spread": 0.5,
+        "gap": 0.6,
+        "llmEnhanced": false,
+        "membersMax": [
+          8.7,
+          8.7,
+          8.7,
+          8.1,
+          8.6,
+          8.7,
+          8.7,
+          7.6,
+          8.5,
+          9,
+          8.4,
+          8.6,
+          8.2,
+          8.4,
+          7.7,
+          8.1,
+          8.8,
+          8.2,
+          8,
+          7.8,
+          7.4,
+          7.4,
+          8.6,
+          8.7,
+          9.2,
+          8.5,
+          7.6,
+          7.8,
+          7.7,
+          8.4,
+          9,
+          8.9,
+          8.5,
+          8.3,
+          7.6,
+          8.4,
+          8.8,
+          7.4,
+          8.9,
+          8.5,
+          8.9,
+          8.2,
+          8.7,
+          7.9,
+          8.7,
+          8.2,
+          8.9,
+          9.2,
+          8.9,
+          8.6
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -411,6 +486,14 @@
       "top2_bucket": "9-10C",
       "top2_price": 0.145,
       "top2_sum": 0.875
+    },
+    {
+      "ts": "2026-12-20T06:31:15.852Z",
+      "top_bucket": "9-9C",
+      "top_price": 0.715,
+      "top2_bucket": "9-10C",
+      "top2_price": 0.195,
+      "top2_sum": 0.91
     }
   ],
   "all_outcomes": [
@@ -460,11 +543,11 @@
         6,
         6
       ],
-      "bid": 0.005,
-      "ask": 0.005,
-      "price": 0.005,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 251
+      "volume": 291
     },
     {
       "question": "Will the highest temperature in London be 7°C on December 21?",
@@ -473,11 +556,11 @@
         7,
         7
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.002,
+      "ask": 0.002,
+      "price": 0.002,
       "spread": 0,
-      "volume": 325
+      "volume": 442
     },
     {
       "question": "Will the highest temperature in London be 8°C on December 21?",
@@ -486,11 +569,11 @@
         8,
         8
       ],
-      "bid": 0.125,
-      "ask": 0.125,
-      "price": 0.125,
+      "bid": 0.095,
+      "ask": 0.095,
+      "price": 0.095,
       "spread": 0,
-      "volume": 1493
+      "volume": 2116
     },
     {
       "question": "Will the highest temperature in London be 9°C on December 21?",
@@ -499,11 +582,11 @@
         9,
         9
       ],
-      "bid": 0.73,
-      "ask": 0.73,
-      "price": 0.73,
+      "bid": 0.715,
+      "ask": 0.715,
+      "price": 0.715,
       "spread": 0,
-      "volume": 2152
+      "volume": 2549
     },
     {
       "question": "Will the highest temperature in London be 10°C on December 21?",
@@ -512,11 +595,11 @@
         10,
         10
       ],
-      "bid": 0.145,
-      "ask": 0.145,
-      "price": 0.145,
+      "bid": 0.195,
+      "ask": 0.195,
+      "price": 0.195,
       "spread": 0,
-      "volume": 2914
+      "volume": 3976
     },
     {
       "question": "Will the highest temperature in London be 11°C on December 21?",
@@ -525,11 +608,11 @@
         11,
         11
       ],
-      "bid": 0.0055,
-      "ask": 0.0055,
-      "price": 0.0055,
+      "bid": 0.0045,
+      "ask": 0.0045,
+      "price": 0.0045,
       "spread": 0,
-      "volume": 344
+      "volume": 527
     },
     {
       "question": "Will the highest temperature in London be 12°C on December 21?",
@@ -538,11 +621,11 @@
         12,
         12
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.002,
+      "ask": 0.002,
+      "price": 0.002,
       "spread": 0,
-      "volume": 308
+      "volume": 366
     },
     {
       "question": "Will the highest temperature in London be 13°C or higher on December 21?",
@@ -551,9 +634,9 @@
         13,
         999
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
       "volume": 201
     }
