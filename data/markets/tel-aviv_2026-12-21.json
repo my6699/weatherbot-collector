@@ -56,8 +56,9 @@
       "exit_price": null,
       "close_reason": null,
       "closed_at": null,
-      "stop_price": 0.168,
-      "forecast_change_streak": 0
+      "stop_price": 0.23,
+      "forecast_change_streak": 0,
+      "trailing_activated": true
     }
   ],
   "actual_temp": null,
@@ -521,6 +522,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-20T22:32:53.027Z",
+      "horizon": "D+1",
+      "hours_left": 13.5,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": null,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -579,6 +591,14 @@
       "top2_bucket": "21-22C",
       "top2_price": 0.24,
       "top2_sum": 0.79
+    },
+    {
+      "ts": "2026-12-20T22:32:53.027Z",
+      "top_bucket": "21-21C",
+      "top_price": 0.55,
+      "top2_bucket": "21-22C",
+      "top2_price": 0.325,
+      "top2_sum": 0.875
     }
   ],
   "all_outcomes": [
@@ -641,11 +661,11 @@
         17,
         17
       ],
-      "bid": 0.007,
-      "ask": 0.007,
-      "price": 0.007,
+      "bid": 0.005,
+      "ask": 0.005,
+      "price": 0.005,
       "spread": 0,
-      "volume": 133
+      "volume": 183
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 18°C on December 21?",
@@ -658,7 +678,7 @@
       "ask": 0.0025,
       "price": 0.0025,
       "spread": 0,
-      "volume": 200
+      "volume": 246
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 19°C on December 21?",
@@ -667,11 +687,11 @@
         19,
         19
       ],
-      "bid": 0.0205,
-      "ask": 0.0205,
-      "price": 0.0205,
+      "bid": 0.0155,
+      "ask": 0.0155,
+      "price": 0.0155,
       "spread": 0,
-      "volume": 160
+      "volume": 344
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 20°C on December 21?",
@@ -680,11 +700,11 @@
         20,
         20
       ],
-      "bid": 0.125,
-      "ask": 0.125,
-      "price": 0.125,
+      "bid": 0.08,
+      "ask": 0.08,
+      "price": 0.08,
       "spread": 0,
-      "volume": 1305
+      "volume": 1419
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 21°C on December 21?",
@@ -697,7 +717,7 @@
       "ask": 0.55,
       "price": 0.55,
       "spread": 0,
-      "volume": 2411
+      "volume": 2576
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 22°C on December 21?",
@@ -706,11 +726,11 @@
         22,
         22
       ],
-      "bid": 0.24,
-      "ask": 0.24,
-      "price": 0.24,
+      "bid": 0.325,
+      "ask": 0.325,
+      "price": 0.325,
       "spread": 0,
-      "volume": 1676
+      "volume": 1881
     },
     {
       "question": "Will the highest temperature in Tel Aviv be 23°C or higher on December 21?",
@@ -719,11 +739,11 @@
         23,
         999
       ],
-      "bid": 0.0205,
-      "ask": 0.0205,
-      "price": 0.0205,
+      "bid": 0.0305,
+      "ask": 0.0305,
+      "price": 0.0305,
       "spread": 0,
-      "volume": 268
+      "volume": 347
     }
   ],
   "created_at": "2026-12-19T08:01:05.057Z"
