@@ -484,6 +484,81 @@
       "best": null,
       "best_source": null,
       "ens": null
+    },
+    {
+      "ts": "2026-12-21T02:16:39.507Z",
+      "horizon": "D+0",
+      "hours_left": 9.7,
+      "ecmwf": 1.5,
+      "hrrr": 6.4,
+      "metar": 0,
+      "best": 3.9,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 1.5,
+          "gfs_seamless": 6.4,
+          "icon_seamless": 6
+        },
+        "mean": 3.9,
+        "spread": 2.5,
+        "gap": 4.9,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          2.2,
+          2.1,
+          0.9,
+          1.8,
+          4.5,
+          0.5,
+          3.5,
+          1,
+          2.4,
+          2.8,
+          1.7,
+          2.4,
+          2.5,
+          1.4,
+          4,
+          2.7,
+          3.6,
+          2.3,
+          1.6,
+          2.8,
+          1,
+          1.9,
+          1.7,
+          1.4,
+          1.3,
+          2.7,
+          1,
+          1.5,
+          1.9,
+          2.5,
+          2.4,
+          3.2,
+          2.6,
+          3.1,
+          2.2,
+          2.1,
+          3.2,
+          1.7,
+          0.9,
+          1.4,
+          1.4,
+          4,
+          1.7,
+          1.8,
+          3.2,
+          1.1,
+          2.6,
+          1.5,
+          3.7,
+          1.6
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -550,6 +625,14 @@
       "top2_bucket": "5-6C",
       "top2_price": 0.395,
       "top2_sum": 0.655
+    },
+    {
+      "ts": "2026-12-21T02:16:39.507Z",
+      "top_bucket": "6-6C",
+      "top_price": 0.415,
+      "top2_bucket": "6-7C",
+      "top2_price": 0.28,
+      "top2_sum": 0.695
     }
   ],
   "all_outcomes": [
@@ -560,11 +643,11 @@
         -999,
         1
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 111
+      "volume": 199
     },
     {
       "question": "Will the highest temperature in Munich be 2°C on December 21?",
@@ -573,11 +656,11 @@
         2,
         2
       ],
-      "bid": 0.0035,
-      "ask": 0.0035,
-      "price": 0.0035,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 136
+      "volume": 390
     },
     {
       "question": "Will the highest temperature in Munich be 3°C on December 21?",
@@ -590,7 +673,7 @@
       "ask": 0.0135,
       "price": 0.0135,
       "spread": 0,
-      "volume": 223
+      "volume": 351
     },
     {
       "question": "Will the highest temperature in Munich be 4°C on December 21?",
@@ -599,11 +682,11 @@
         4,
         4
       ],
-      "bid": 0.055,
-      "ask": 0.055,
-      "price": 0.055,
+      "bid": 0.0385,
+      "ask": 0.0385,
+      "price": 0.0385,
       "spread": 0,
-      "volume": 943
+      "volume": 1377
     },
     {
       "question": "Will the highest temperature in Munich be 5°C on December 21?",
@@ -612,11 +695,11 @@
         5,
         5
       ],
-      "bid": 0.26,
-      "ask": 0.26,
-      "price": 0.26,
+      "bid": 0.215,
+      "ask": 0.215,
+      "price": 0.215,
       "spread": 0,
-      "volume": 5448
+      "volume": 5842
     },
     {
       "question": "Will the highest temperature in Munich be 6°C on December 21?",
@@ -625,11 +708,11 @@
         6,
         6
       ],
-      "bid": 0.395,
-      "ask": 0.395,
-      "price": 0.395,
+      "bid": 0.415,
+      "ask": 0.415,
+      "price": 0.415,
       "spread": 0,
-      "volume": 2144
+      "volume": 2266
     },
     {
       "question": "Will the highest temperature in Munich be 7°C on December 21?",
@@ -638,11 +721,11 @@
         7,
         7
       ],
-      "bid": 0.21,
-      "ask": 0.21,
-      "price": 0.21,
+      "bid": 0.28,
+      "ask": 0.28,
+      "price": 0.28,
       "spread": 0,
-      "volume": 4767
+      "volume": 5217
     },
     {
       "question": "Will the highest temperature in Munich be 8°C on December 21?",
@@ -651,11 +734,11 @@
         8,
         8
       ],
-      "bid": 0.04,
-      "ask": 0.04,
-      "price": 0.04,
+      "bid": 0.0455,
+      "ask": 0.0455,
+      "price": 0.0455,
       "spread": 0,
-      "volume": 1634
+      "volume": 2248
     },
     {
       "question": "Will the highest temperature in Munich be 9°C on December 21?",
@@ -664,11 +747,11 @@
         9,
         9
       ],
-      "bid": 0.005,
-      "ask": 0.005,
-      "price": 0.005,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 245
+      "volume": 263
     },
     {
       "question": "Will the highest temperature in Munich be 10°C on December 21?",
@@ -677,11 +760,11 @@
         10,
         10
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.002,
+      "ask": 0.002,
+      "price": 0.002,
       "spread": 0,
-      "volume": 106
+      "volume": 124
     },
     {
       "question": "Will the highest temperature in Munich be 11°C or higher on December 21?",
