@@ -6,10 +6,10 @@
   "station": "NZWN",
   "event_end_date": "2026-12-21T12:00:00Z",
   "hours_at_discovery": 52,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 21,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -628,6 +628,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-21T19:09:04.673Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 13,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -710,6 +721,14 @@
       "top2_bucket": "20-21C",
       "top2_price": 0.9995,
       "top2_sum": 1
+    },
+    {
+      "ts": "2026-12-21T19:09:04.673Z",
+      "top_bucket": "21-21C",
+      "top_price": 1,
+      "top2_bucket": "20-21C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -720,9 +739,9 @@
         -999,
         14
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1365
     },
@@ -733,9 +752,9 @@
         15,
         15
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 251
     },
@@ -746,9 +765,9 @@
         16,
         16
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1339
     },
@@ -759,9 +778,9 @@
         17,
         17
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 5423
     },
@@ -772,9 +791,9 @@
         18,
         18
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 3415
     },
@@ -785,9 +804,9 @@
         19,
         19
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 4176
     },
@@ -798,11 +817,11 @@
         20,
         20
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 7126
+      "volume": 7138
     },
     {
       "question": "Will the highest temperature in Wellington be 21°C on December 21?",
@@ -811,11 +830,11 @@
         21,
         21
       ],
-      "bid": 0.9995,
+      "bid": 1,
       "ask": 0.999,
-      "price": 0.9995,
-      "spread": -0.0005,
-      "volume": 21872
+      "price": 1,
+      "spread": -0.001,
+      "volume": 22014
     },
     {
       "question": "Will the highest temperature in Wellington be 22°C on December 21?",
@@ -824,11 +843,11 @@
         22,
         22
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 11325
+      "volume": 11386
     },
     {
       "question": "Will the highest temperature in Wellington be 23°C on December 21?",
@@ -837,11 +856,11 @@
         23,
         23
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6244
+      "volume": 6366
     },
     {
       "question": "Will the highest temperature in Wellington be 24°C or higher on December 21?",
@@ -850,12 +869,13 @@
         24,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 5168
     }
   ],
-  "created_at": "2026-12-19T08:01:10.433Z"
+  "created_at": "2026-12-19T08:01:10.433Z",
+  "metar_max": 21
 }

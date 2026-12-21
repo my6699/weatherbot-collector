@@ -6,10 +6,10 @@
   "station": "LFPG",
   "event_end_date": "2026-12-21T12:00:00Z",
   "hours_at_discovery": 52,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 9,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -626,6 +626,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-21T19:08:37.932Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 9,
+      "hrrr": 9,
+      "metar": 7,
+      "best": 9,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 9,
+          "gfs_seamless": 9,
+          "icon_seamless": 8.9
+        },
+        "mean": 9,
+        "spread": 0.1,
+        "gap": 0,
+        "llmEnhanced": false,
+        "membersMax": [
+          8.8,
+          8.9,
+          8.3,
+          8.9,
+          9.2,
+          8.8,
+          8.9,
+          9,
+          8.8,
+          8.7,
+          8.9,
+          8.9,
+          8.7,
+          8.8,
+          8.7,
+          8.8,
+          8.9,
+          8.9,
+          9.1,
+          9,
+          8.7,
+          8.7,
+          8.7,
+          8.5,
+          8.7,
+          8.6,
+          8.6,
+          8.6,
+          8.9,
+          9,
+          8.9,
+          8.8,
+          8.4,
+          8.4,
+          8.5,
+          8.8,
+          8.7,
+          9,
+          8.9,
+          8.9,
+          8.9,
+          8.7,
+          8.3,
+          8.5,
+          8.8,
+          8.6,
+          8.4,
+          9.3,
+          8.5,
+          8.5
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -708,6 +782,14 @@
       "top2_bucket": "9-10C",
       "top2_price": 0.6,
       "top2_sum": 0.985
+    },
+    {
+      "ts": "2026-12-21T19:08:37.932Z",
+      "top_bucket": "9-9C",
+      "top_price": 0.9965,
+      "top2_bucket": "9-10C",
+      "top2_price": 0.003,
+      "top2_sum": 0.9995
     }
   ],
   "all_outcomes": [
@@ -722,7 +804,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 440
+      "volume": 512
     },
     {
       "question": "Will the highest temperature in Paris be 4°C on December 21?",
@@ -735,7 +817,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 441
+      "volume": 513
     },
     {
       "question": "Will the highest temperature in Paris be 5°C on December 21?",
@@ -748,7 +830,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 250
+      "volume": 322
     },
     {
       "question": "Will the highest temperature in Paris be 6°C on December 21?",
@@ -761,7 +843,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 1254
+      "volume": 1326
     },
     {
       "question": "Will the highest temperature in Paris be 7°C on December 21?",
@@ -774,7 +856,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 2482
+      "volume": 2555
     },
     {
       "question": "Will the highest temperature in Paris be 8°C on December 21?",
@@ -787,7 +869,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 2309
+      "volume": 3393
     },
     {
       "question": "Will the highest temperature in Paris be 9°C on December 21?",
@@ -796,11 +878,11 @@
         9,
         9
       ],
-      "bid": 0.385,
-      "ask": 0.385,
-      "price": 0.385,
+      "bid": 0.9965,
+      "ask": 0.9965,
+      "price": 0.9965,
       "spread": 0,
-      "volume": 6582
+      "volume": 11996
     },
     {
       "question": "Will the highest temperature in Paris be 10°C on December 21?",
@@ -809,11 +891,11 @@
         10,
         10
       ],
-      "bid": 0.6,
-      "ask": 0.6,
-      "price": 0.6,
+      "bid": 0.003,
+      "ask": 0.003,
+      "price": 0.003,
       "spread": 0,
-      "volume": 6618
+      "volume": 10594
     },
     {
       "question": "Will the highest temperature in Paris be 11°C on December 21?",
@@ -822,11 +904,11 @@
         11,
         11
       ],
-      "bid": 0.007,
-      "ask": 0.007,
-      "price": 0.007,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 2886
+      "volume": 4483
     },
     {
       "question": "Will the highest temperature in Paris be 12°C on December 21?",
@@ -839,7 +921,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 305
+      "volume": 383
     },
     {
       "question": "Will the highest temperature in Paris be 13°C or higher on December 21?",
@@ -852,8 +934,9 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 255
+      "volume": 327
     }
   ],
-  "created_at": "2026-12-19T08:00:19.879Z"
+  "created_at": "2026-12-19T08:00:19.879Z",
+  "metar_max": 7
 }

@@ -6,10 +6,10 @@
   "station": "RJTT",
   "event_end_date": "2026-12-21T12:00:00Z",
   "hours_at_discovery": 52,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 6,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -630,6 +630,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-21T19:08:45.328Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 4,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -712,6 +723,14 @@
       "top2_bucket": "6-7C",
       "top2_price": 0.047,
       "top2_sum": 0.962
+    },
+    {
+      "ts": "2026-12-21T19:08:45.328Z",
+      "top_bucket": "6-6C",
+      "top_price": 1,
+      "top2_bucket": "5-6C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -722,11 +741,11 @@
         -999,
         2
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1444
+      "volume": 1455
     },
     {
       "question": "Will the highest temperature in Tokyo be 3°C on December 21?",
@@ -735,11 +754,11 @@
         3,
         3
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 4904
+      "volume": 4909
     },
     {
       "question": "Will the highest temperature in Tokyo be 4°C on December 21?",
@@ -748,11 +767,11 @@
         4,
         4
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6910
+      "volume": 7020
     },
     {
       "question": "Will the highest temperature in Tokyo be 5°C on December 21?",
@@ -761,11 +780,11 @@
         5,
         5
       ],
-      "bid": 0.005,
-      "ask": 0.005,
-      "price": 0.005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 4682
+      "volume": 5395
     },
     {
       "question": "Will the highest temperature in Tokyo be 6°C on December 21?",
@@ -774,11 +793,11 @@
         6,
         6
       ],
-      "bid": 0.915,
-      "ask": 0.915,
-      "price": 0.915,
-      "spread": 0,
-      "volume": 5771
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 7470
     },
     {
       "question": "Will the highest temperature in Tokyo be 7°C on December 21?",
@@ -787,11 +806,11 @@
         7,
         7
       ],
-      "bid": 0.047,
-      "ask": 0.047,
-      "price": 0.047,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 4459
+      "volume": 5293
     },
     {
       "question": "Will the highest temperature in Tokyo be 8°C on December 21?",
@@ -800,11 +819,11 @@
         8,
         8
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 841
+      "volume": 893
     },
     {
       "question": "Will the highest temperature in Tokyo be 9°C on December 21?",
@@ -813,11 +832,11 @@
         9,
         9
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 504
+      "volume": 567
     },
     {
       "question": "Will the highest temperature in Tokyo be 10°C on December 21?",
@@ -826,11 +845,11 @@
         10,
         10
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 266
+      "volume": 271
     },
     {
       "question": "Will the highest temperature in Tokyo be 11°C on December 21?",
@@ -839,11 +858,11 @@
         11,
         11
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 740
+      "volume": 745
     },
     {
       "question": "Will the highest temperature in Tokyo be 12°C or higher on December 21?",
@@ -852,12 +871,13 @@
         12,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 190
+      "volume": 195
     }
   ],
-  "created_at": "2026-12-19T08:00:57.100Z"
+  "created_at": "2026-12-19T08:00:57.100Z",
+  "metar_max": 4
 }

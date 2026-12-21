@@ -6,10 +6,10 @@
   "station": "RKSI",
   "event_end_date": "2026-12-21T12:00:00Z",
   "hours_at_discovery": 52,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 3,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -634,6 +634,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-21T19:08:43.539Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 3,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -716,6 +727,14 @@
       "top2_bucket": "3-4C",
       "top2_price": 0.02,
       "top2_sum": 1.0025
+    },
+    {
+      "ts": "2026-12-21T19:08:43.539Z",
+      "top_bucket": "3-3C",
+      "top_price": 1,
+      "top2_bucket": "2-3C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -726,9 +745,9 @@
         -999,
         -2
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 190
     },
@@ -739,9 +758,9 @@
         -1,
         -1
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 245
     },
@@ -752,9 +771,9 @@
         0,
         0
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 200
     },
@@ -765,9 +784,9 @@
         1,
         1
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 567
     },
@@ -778,11 +797,11 @@
         2,
         2
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 5580
+      "volume": 5847
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 3°C on December 21?",
@@ -791,11 +810,11 @@
         3,
         3
       ],
-      "bid": 0.9825,
-      "ask": 0.9825,
-      "price": 0.9825,
-      "spread": 0,
-      "volume": 6215
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 8309
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 4°C on December 21?",
@@ -804,11 +823,11 @@
         4,
         4
       ],
-      "bid": 0.02,
-      "ask": 0.02,
-      "price": 0.02,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6333
+      "volume": 7479
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 5°C on December 21?",
@@ -817,11 +836,11 @@
         5,
         5
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 4131
+      "volume": 4235
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 6°C on December 21?",
@@ -830,11 +849,11 @@
         6,
         6
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 1623
+      "volume": 2328
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 7°C on December 21?",
@@ -843,9 +862,9 @@
         7,
         7
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 349
     },
@@ -856,12 +875,13 @@
         8,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 190
     }
   ],
-  "created_at": "2026-12-19T08:00:55.051Z"
+  "created_at": "2026-12-19T08:00:55.051Z",
+  "metar_max": 1
 }

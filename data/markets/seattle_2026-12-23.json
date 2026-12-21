@@ -1,0 +1,131 @@
+{
+  "city": "seattle",
+  "city_name": "Seattle",
+  "date": "2026-12-23",
+  "unit": "F",
+  "station": "KSEA",
+  "event_end_date": "2026-12-23T12:00:00Z",
+  "hours_at_discovery": 40.9,
+  "status": "open",
+  "position": null,
+  "positions": [],
+  "actual_temp": null,
+  "resolved_outcome": null,
+  "pnl": null,
+  "forecast_snapshots": [
+    {
+      "ts": "2026-12-21T19:08:33.415Z",
+      "horizon": "D+2",
+      "hours_left": 40.9,
+      "ecmwf": 39,
+      "hrrr": 38,
+      "metar": null,
+      "best": 40.1,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 39,
+          "gfs_seamless": 38,
+          "icon_seamless": 46
+        },
+        "mean": 40.1,
+        "spread": 5.9,
+        "gap": 1,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          39,
+          41,
+          40,
+          39,
+          39,
+          38,
+          40,
+          40,
+          38,
+          43,
+          39,
+          42,
+          42,
+          41,
+          42,
+          40,
+          43,
+          42,
+          41,
+          38,
+          40,
+          39,
+          41,
+          38,
+          40,
+          40,
+          38,
+          40,
+          41,
+          40,
+          40,
+          42,
+          42,
+          39,
+          42,
+          39,
+          40,
+          40,
+          39,
+          39,
+          38,
+          40,
+          38,
+          42,
+          43,
+          39,
+          39,
+          41,
+          40,
+          41
+        ],
+        "membersSource": "ecmwf_ens"
+      }
+    }
+  ],
+  "market_snapshots": [
+    {
+      "ts": "2026-12-21T19:08:33.415Z",
+      "top_bucket": "-999-31F",
+      "top_price": 0.145,
+      "top2_bucket": null,
+      "top2_price": null,
+      "top2_sum": null
+    }
+  ],
+  "all_outcomes": [
+    {
+      "question": "Will the highest temperature in Seattle be 31°F or below on December 23?",
+      "market_id": "7961122",
+      "range": [
+        -999,
+        31
+      ],
+      "bid": 0.145,
+      "ask": 0.145,
+      "price": 0.145,
+      "spread": 0,
+      "volume": 0
+    },
+    {
+      "question": "Will the highest temperature in Seattle be 50°F or higher on December 23?",
+      "market_id": "7961132",
+      "range": [
+        50,
+        999
+      ],
+      "bid": 0.145,
+      "ask": 0.145,
+      "price": 0.145,
+      "spread": 0,
+      "volume": 0
+    }
+  ],
+  "created_at": "2026-12-21T19:08:34.057Z"
+}
