@@ -6,7 +6,7 @@
   "station": "CYYZ",
   "event_end_date": "2026-12-22T12:00:00Z",
   "hours_at_discovery": 41.4,
-  "status": "open",
+  "status": "closed",
   "position": null,
   "positions": [],
   "actual_temp": null,
@@ -469,6 +469,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-22T16:55:55.127Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 5.4,
+      "hrrr": 5.6,
+      "metar": 5,
+      "best": 5.7,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 5.4,
+          "gfs_seamless": 5.6,
+          "icon_seamless": 6.8
+        },
+        "mean": 5.7,
+        "spread": 1.1,
+        "gap": 0.2,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          5.2,
+          6,
+          5.5,
+          5.1,
+          5.2,
+          5.3,
+          6.4,
+          5.4,
+          5.2,
+          5,
+          5.3,
+          4.9,
+          5,
+          5.1,
+          4.9,
+          5,
+          4.9,
+          5.3,
+          5.1,
+          5,
+          5.9,
+          5.1,
+          5.3,
+          5.4,
+          5.1,
+          5.6,
+          5.2,
+          4.8,
+          5.5,
+          5.1,
+          5.1,
+          5.6,
+          5.4,
+          5.4,
+          5.2,
+          5.5,
+          5.2,
+          5.7,
+          5.9,
+          5.1,
+          5.4,
+          5.2,
+          6.5,
+          5.4,
+          4.8,
+          5.3,
+          5.8,
+          6.6,
+          5.6,
+          5.3
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -527,6 +602,14 @@
       "top2_bucket": "6-7C",
       "top2_price": 0.345,
       "top2_sum": 0.82
+    },
+    {
+      "ts": "2026-12-22T16:55:55.127Z",
+      "top_bucket": "6-6C",
+      "top_price": 0.575,
+      "top2_bucket": "6-7C",
+      "top2_price": 0.325,
+      "top2_sum": 0.9
     }
   ],
   "all_outcomes": [
@@ -589,11 +672,11 @@
         2,
         2
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 267
+      "volume": 292
     },
     {
       "question": "Will the highest temperature in Toronto be 3°C on December 22?",
@@ -602,11 +685,11 @@
         3,
         3
       ],
-      "bid": 0.004,
-      "ask": 0.004,
-      "price": 0.004,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 127
+      "volume": 268
     },
     {
       "question": "Will the highest temperature in Toronto be 4°C on December 22?",
@@ -615,11 +698,11 @@
         4,
         4
       ],
-      "bid": 0.0125,
-      "ask": 0.0125,
-      "price": 0.0125,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 792
+      "volume": 1152
     },
     {
       "question": "Will the highest temperature in Toronto be 5°C on December 22?",
@@ -628,11 +711,11 @@
         5,
         5
       ],
-      "bid": 0.11,
-      "ask": 0.11,
-      "price": 0.11,
+      "bid": 0.09,
+      "ask": 0.09,
+      "price": 0.09,
       "spread": 0,
-      "volume": 3105
+      "volume": 3964
     },
     {
       "question": "Will the highest temperature in Toronto be 6°C on December 22?",
@@ -641,11 +724,11 @@
         6,
         6
       ],
-      "bid": 0.475,
-      "ask": 0.475,
-      "price": 0.475,
+      "bid": 0.575,
+      "ask": 0.575,
+      "price": 0.575,
       "spread": 0,
-      "volume": 3157
+      "volume": 3963
     },
     {
       "question": "Will the highest temperature in Toronto be 7°C on December 22?",
@@ -654,11 +737,11 @@
         7,
         7
       ],
-      "bid": 0.345,
-      "ask": 0.345,
-      "price": 0.345,
+      "bid": 0.325,
+      "ask": 0.325,
+      "price": 0.325,
       "spread": 0,
-      "volume": 2831
+      "volume": 3733
     },
     {
       "question": "Will the highest temperature in Toronto be 8°C or higher on December 22?",
@@ -667,11 +750,11 @@
         8,
         999
       ],
-      "bid": 0.0465,
-      "ask": 0.0465,
-      "price": 0.0465,
+      "bid": 0.026,
+      "ask": 0.026,
+      "price": 0.026,
       "spread": 0,
-      "volume": 344
+      "volume": 801
     }
   ],
   "created_at": "2026-12-20T18:33:17.765Z"

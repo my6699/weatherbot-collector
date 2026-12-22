@@ -6,10 +6,10 @@
   "station": "ZSPD",
   "event_end_date": "2026-12-22T12:00:00Z",
   "hours_at_discovery": 53.5,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 13,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -543,6 +543,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-22T16:55:47.296Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 8,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -609,6 +620,14 @@
       "top2_bucket": "12-13C",
       "top2_price": 0.999,
       "top2_sum": 0.9995
+    },
+    {
+      "ts": "2026-12-22T16:55:47.296Z",
+      "top_bucket": "13-13C",
+      "top_price": 1,
+      "top2_bucket": "12-13C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -619,9 +638,9 @@
         -999,
         7
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 260
     },
@@ -632,9 +651,9 @@
         8,
         8
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 336
     },
@@ -645,9 +664,9 @@
         9,
         9
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 409
     },
@@ -658,9 +677,9 @@
         10,
         10
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1693
     },
@@ -671,11 +690,11 @@
         11,
         11
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 6916
+      "volume": 6921
     },
     {
       "question": "Will the highest temperature in Shanghai be 12°C on December 22?",
@@ -684,11 +703,11 @@
         12,
         12
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 9267
+      "volume": 9395
     },
     {
       "question": "Will the highest temperature in Shanghai be 13°C on December 22?",
@@ -697,11 +716,11 @@
         13,
         13
       ],
-      "bid": 0.999,
+      "bid": 1,
       "ask": 0.999,
-      "price": 0.999,
-      "spread": 0,
-      "volume": 7998
+      "price": 1,
+      "spread": -0.001,
+      "volume": 8112
     },
     {
       "question": "Will the highest temperature in Shanghai be 14°C on December 22?",
@@ -710,11 +729,11 @@
         14,
         14
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 5817
+      "volume": 5823
     },
     {
       "question": "Will the highest temperature in Shanghai be 15°C on December 22?",
@@ -723,9 +742,9 @@
         15,
         15
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 675
     },
@@ -736,9 +755,9 @@
         16,
         16
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 369
     },
@@ -749,12 +768,13 @@
         17,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 250
     }
   ],
-  "created_at": "2026-12-20T06:32:51.674Z"
+  "created_at": "2026-12-20T06:32:51.674Z",
+  "metar_max": 8
 }
