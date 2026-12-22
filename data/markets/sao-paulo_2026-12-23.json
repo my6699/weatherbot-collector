@@ -7,8 +7,58 @@
   "event_end_date": "2026-12-23T12:00:00Z",
   "hours_at_discovery": 40.8,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "7961099",
+    "question": "Will the highest temperature in Sao Paulo be 36°C or higher on December 23?",
+    "bucket_low": 36,
+    "bucket_high": 999,
+    "entry_price": 0.23,
+    "bid_at_entry": 0.21,
+    "spread": 0.02,
+    "shares": 173.91,
+    "cost": 40,
+    "p": 0.52,
+    "ev": 1.2609,
+    "edge": 0.1731,
+    "kelly": 0.0962,
+    "forecast_temp": 36.83,
+    "forecast_src": "ensemble",
+    "sigma": 1.5,
+    "opened_at": "2026-12-22T09:04:46.862Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.168
+  },
+  "positions": [
+    {
+      "market_id": "7961099",
+      "question": "Will the highest temperature in Sao Paulo be 36°C or higher on December 23?",
+      "bucket_low": 36,
+      "bucket_high": 999,
+      "entry_price": 0.23,
+      "bid_at_entry": 0.21,
+      "spread": 0.02,
+      "shares": 173.91,
+      "cost": 40,
+      "p": 0.52,
+      "ev": 1.2609,
+      "edge": 0.1731,
+      "kelly": 0.0962,
+      "forecast_temp": 36.83,
+      "forecast_src": "ensemble",
+      "sigma": 1.5,
+      "opened_at": "2026-12-22T09:04:46.862Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.168
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -162,6 +212,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-22T09:04:46.862Z",
+      "horizon": "D+1",
+      "hours_left": 26.9,
+      "ecmwf": 35.8,
+      "hrrr": 33.5,
+      "metar": null,
+      "best": 35,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 35.8,
+          "gfs_seamless": 33.5,
+          "icon_seamless": 35.2
+        },
+        "mean": 35,
+        "spread": 1.5,
+        "gap": 2.3,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          35.3,
+          35.4,
+          35.7,
+          34.8,
+          35.6,
+          36.7,
+          35.7,
+          36.8,
+          35.4,
+          35.3,
+          36,
+          35.7,
+          35,
+          36.1,
+          35.9,
+          37.1,
+          37.3,
+          36.5,
+          36.8,
+          34.2,
+          36.4,
+          36.4,
+          36.1,
+          35.3,
+          36.9,
+          33.9,
+          35.3,
+          35.5,
+          36,
+          36.5,
+          37.7,
+          33.3,
+          35.3,
+          36.5,
+          35.4,
+          36.4,
+          36.2,
+          36.5,
+          36.5,
+          35.9,
+          36.9,
+          36.6,
+          36.2,
+          35.6,
+          35.6,
+          33.9,
+          37.6,
+          36.9,
+          34.6,
+          36
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -180,6 +305,14 @@
       "top2_bucket": "34-35C",
       "top2_price": 0.495,
       "top2_sum": 0.675
+    },
+    {
+      "ts": "2026-12-22T09:04:46.862Z",
+      "top_bucket": "35-35C",
+      "top_price": 0.455,
+      "top2_bucket": "34-35C",
+      "top2_price": 0.455,
+      "top2_sum": 0.705
     }
   ],
   "all_outcomes": [
@@ -229,9 +362,9 @@
         29,
         29
       ],
-      "bid": 0.012,
-      "ask": 0.012,
-      "price": 0.012,
+      "bid": 0.0125,
+      "ask": 0.0125,
+      "price": 0.0125,
       "spread": 0,
       "volume": 0
     },
@@ -242,9 +375,9 @@
         30,
         30
       ],
-      "bid": 0.019,
-      "ask": 0.019,
-      "price": 0.019,
+      "bid": 0.014,
+      "ask": 0.014,
+      "price": 0.014,
       "spread": 0,
       "volume": 0
     },
@@ -255,9 +388,9 @@
         31,
         31
       ],
-      "bid": 0.019,
-      "ask": 0.019,
-      "price": 0.019,
+      "bid": 0.0145,
+      "ask": 0.0145,
+      "price": 0.0145,
       "spread": 0,
       "volume": 20
     },
@@ -268,9 +401,9 @@
         32,
         32
       ],
-      "bid": 0.019,
-      "ask": 0.019,
-      "price": 0.019,
+      "bid": 0.016,
+      "ask": 0.016,
+      "price": 0.016,
       "spread": 0,
       "volume": 20
     },
@@ -281,11 +414,11 @@
         33,
         33
       ],
-      "bid": 0.042,
-      "ask": 0.042,
-      "price": 0.042,
+      "bid": 0.0545,
+      "ask": 0.0545,
+      "price": 0.0545,
       "spread": 0,
-      "volume": 20
+      "volume": 41
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 34°C on December 23?",
@@ -294,11 +427,11 @@
         34,
         34
       ],
-      "bid": 0.18,
-      "ask": 0.18,
-      "price": 0.18,
+      "bid": 0.25,
+      "ask": 0.25,
+      "price": 0.25,
       "spread": 0,
-      "volume": 372
+      "volume": 557
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 35°C on December 23?",
@@ -307,11 +440,11 @@
         35,
         35
       ],
-      "bid": 0.495,
-      "ask": 0.495,
-      "price": 0.495,
+      "bid": 0.455,
+      "ask": 0.455,
+      "price": 0.455,
       "spread": 0,
-      "volume": 587
+      "volume": 949
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 36°C or higher on December 23?",
@@ -320,11 +453,11 @@
         36,
         999
       ],
-      "bid": 0.305,
-      "ask": 0.305,
-      "price": 0.305,
+      "bid": 0.22,
+      "ask": 0.22,
+      "price": 0.22,
       "spread": 0,
-      "volume": 869
+      "volume": 1056
     }
   ],
   "created_at": "2026-12-21T19:09:00.627Z"

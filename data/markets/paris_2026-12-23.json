@@ -56,7 +56,9 @@
       "exit_price": null,
       "close_reason": null,
       "closed_at": null,
-      "stop_price": 0.12
+      "stop_price": 0.17,
+      "trailing_activated": true,
+      "forecast_change_streak": 0
     }
   ],
   "actual_temp": null,
@@ -286,6 +288,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-22T09:04:29.846Z",
+      "horizon": "D+1",
+      "hours_left": 26.9,
+      "ecmwf": 9.4,
+      "hrrr": 8.1,
+      "metar": null,
+      "best": 8.9,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 9.4,
+          "gfs_seamless": 8.1,
+          "icon_seamless": 9
+        },
+        "mean": 8.9,
+        "spread": 0.8,
+        "gap": 1.3,
+        "llmEnhanced": false,
+        "membersMax": [
+          8.5,
+          8.5,
+          9.1,
+          8.9,
+          9.4,
+          7.9,
+          9.6,
+          9.4,
+          9.1,
+          9,
+          8.5,
+          8,
+          8.8,
+          9.4,
+          8.3,
+          9,
+          8.5,
+          10,
+          9.7,
+          9.6,
+          9.1,
+          8.5,
+          8.4,
+          9.1,
+          9.1,
+          8.8,
+          9.1,
+          9.1,
+          8.5,
+          9.8,
+          9.3,
+          8.5,
+          8.2,
+          9.1,
+          8.3,
+          8.8,
+          8.4,
+          9.1,
+          9.5,
+          8.9,
+          8.4,
+          9.1,
+          10,
+          8.7,
+          9,
+          8.8,
+          8.9,
+          8.9,
+          8.3,
+          8.7
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -312,6 +388,14 @@
       "top2_bucket": "9-10C",
       "top2_price": 0.66,
       "top2_sum": 0.835
+    },
+    {
+      "ts": "2026-12-22T09:04:29.846Z",
+      "top_bucket": "10-10C",
+      "top_price": 0.66,
+      "top2_bucket": "9-10C",
+      "top2_price": 0.66,
+      "top2_sum": 0.88
     }
   ],
   "all_outcomes": [
@@ -348,9 +432,9 @@
         5,
         5
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0015,
+      "ask": 0.0015,
+      "price": 0.0015,
       "spread": 0,
       "volume": 279
     },
@@ -361,9 +445,9 @@
         6,
         6
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0015,
+      "ask": 0.0015,
+      "price": 0.0015,
       "spread": 0,
       "volume": 269
     },
@@ -374,9 +458,9 @@
         7,
         7
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0015,
+      "ask": 0.0015,
+      "price": 0.0015,
       "spread": 0,
       "volume": 419
     },
@@ -387,11 +471,11 @@
         8,
         8
       ],
-      "bid": 0.01,
-      "ask": 0.01,
-      "price": 0.01,
+      "bid": 0.0115,
+      "ask": 0.0115,
+      "price": 0.0115,
       "spread": 0,
-      "volume": 1123
+      "volume": 1246
     },
     {
       "question": "Will the highest temperature in Paris be 9°C on December 23?",
@@ -400,11 +484,11 @@
         9,
         9
       ],
-      "bid": 0.175,
-      "ask": 0.175,
-      "price": 0.175,
+      "bid": 0.22,
+      "ask": 0.22,
+      "price": 0.22,
       "spread": 0,
-      "volume": 2170
+      "volume": 3376
     },
     {
       "question": "Will the highest temperature in Paris be 10°C on December 23?",
@@ -417,7 +501,7 @@
       "ask": 0.66,
       "price": 0.66,
       "spread": 0,
-      "volume": 2633
+      "volume": 2979
     },
     {
       "question": "Will the highest temperature in Paris be 11°C on December 23?",
@@ -426,11 +510,11 @@
         11,
         11
       ],
-      "bid": 0.165,
-      "ask": 0.165,
-      "price": 0.165,
+      "bid": 0.11,
+      "ask": 0.11,
+      "price": 0.11,
       "spread": 0,
-      "volume": 2637
+      "volume": 2940
     },
     {
       "question": "Will the highest temperature in Paris be 12°C on December 23?",
@@ -443,7 +527,7 @@
       "ask": 0.0035,
       "price": 0.0035,
       "spread": 0,
-      "volume": 457
+      "volume": 521
     },
     {
       "question": "Will the highest temperature in Paris be 13°C or higher on December 23?",
@@ -452,9 +536,9 @@
         13,
         999
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0015,
+      "ask": 0.0015,
+      "price": 0.0015,
       "spread": 0,
       "volume": 284
     }

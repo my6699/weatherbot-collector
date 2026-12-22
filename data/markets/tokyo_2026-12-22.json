@@ -51,11 +51,11 @@
       "forecast_src": "ensemble",
       "sigma": 1.15,
       "opened_at": "2026-12-20T18:33:00.474Z",
-      "status": "open",
-      "pnl": null,
-      "exit_price": null,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "closed",
+      "pnl": -32.11,
+      "exit_price": 0.0355,
+      "close_reason": "stop_loss",
+      "closed_at": "2026-12-22T09:04:37.008Z",
       "stop_price": 0.18,
       "forecast_change_streak": 0,
       "trailing_activated": true
@@ -523,6 +523,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-22T09:04:37.008Z",
+      "horizon": "D+0",
+      "hours_left": 2.9,
+      "ecmwf": 12,
+      "hrrr": 9.4,
+      "metar": 10,
+      "best": 10.8,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 12,
+          "gfs_seamless": 9.4,
+          "icon_seamless": 9.9
+        },
+        "mean": 10.8,
+        "spread": 1.4,
+        "gap": 2.6,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          12.8,
+          11.9,
+          12.4,
+          12.8,
+          12.1,
+          12.6,
+          12.6,
+          12.4,
+          12.6,
+          12.1,
+          12.3,
+          12.4,
+          13.1,
+          12.3,
+          12.5,
+          12.4,
+          12,
+          12.1,
+          12.5,
+          12.2,
+          12.7,
+          12.7,
+          12,
+          12.3,
+          12.5,
+          12.5,
+          12.6,
+          12.3,
+          12.2,
+          12.5,
+          12.3,
+          12.6,
+          12.2,
+          12.5,
+          12.4,
+          12.7,
+          12.6,
+          12.3,
+          12.4,
+          11.9,
+          12.6,
+          12.3,
+          12.7,
+          12.8,
+          11.9,
+          12.7,
+          12.2,
+          12.3,
+          12.3,
+          12.5
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -581,6 +656,14 @@
       "top2_bucket": "10-11C",
       "top2_price": 0.35,
       "top2_sum": 0.9
+    },
+    {
+      "ts": "2026-12-22T09:04:37.008Z",
+      "top_bucket": "10-10C",
+      "top_price": 0.965,
+      "top2_bucket": "10-11C",
+      "top2_price": 0.0355,
+      "top2_sum": 1.0005
     }
   ],
   "all_outcomes": [
@@ -617,9 +700,9 @@
         7,
         7
       ],
-      "bid": 0.0015,
-      "ask": 0.0015,
-      "price": 0.0015,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
       "volume": 432
     },
@@ -630,11 +713,11 @@
         8,
         8
       ],
-      "bid": 0.0035,
-      "ask": 0.0035,
-      "price": 0.0035,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1302
+      "volume": 1408
     },
     {
       "question": "Will the highest temperature in Tokyo be 9°C on December 22?",
@@ -643,11 +726,11 @@
         9,
         9
       ],
-      "bid": 0.04,
-      "ask": 0.04,
-      "price": 0.04,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 5903
+      "volume": 7683
     },
     {
       "question": "Will the highest temperature in Tokyo be 10°C on December 22?",
@@ -656,11 +739,11 @@
         10,
         10
       ],
-      "bid": 0.55,
-      "ask": 0.55,
-      "price": 0.55,
+      "bid": 0.965,
+      "ask": 0.965,
+      "price": 0.965,
       "spread": 0,
-      "volume": 4516
+      "volume": 7213
     },
     {
       "question": "Will the highest temperature in Tokyo be 11°C on December 22?",
@@ -669,11 +752,11 @@
         11,
         11
       ],
-      "bid": 0.35,
-      "ask": 0.35,
-      "price": 0.35,
+      "bid": 0.0355,
+      "ask": 0.0355,
+      "price": 0.0355,
       "spread": 0,
-      "volume": 3830
+      "volume": 6244
     },
     {
       "question": "Will the highest temperature in Tokyo be 12°C on December 22?",
@@ -682,11 +765,11 @@
         12,
         12
       ],
-      "bid": 0.049,
-      "ask": 0.049,
-      "price": 0.049,
+      "bid": 0.007,
+      "ask": 0.007,
+      "price": 0.007,
       "spread": 0,
-      "volume": 2014
+      "volume": 3596
     },
     {
       "question": "Will the highest temperature in Tokyo be 13°C on December 22?",
@@ -695,11 +778,11 @@
         13,
         13
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 743
+      "volume": 1250
     },
     {
       "question": "Will the highest temperature in Tokyo be 14°C on December 22?",
@@ -708,11 +791,11 @@
         14,
         14
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 448
+      "volume": 902
     },
     {
       "question": "Will the highest temperature in Tokyo be 15°C or higher on December 22?",
