@@ -7,8 +7,58 @@
   "event_end_date": "2026-12-24T12:00:00Z",
   "hours_at_discovery": 43.1,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "7981086",
+    "question": "Will the highest temperature in Toronto be 13°C on December 24?",
+    "bucket_low": 13,
+    "bucket_high": 13,
+    "entry_price": 0.11,
+    "bid_at_entry": 0.08,
+    "spread": 0.03,
+    "shares": 363.64,
+    "cost": 40,
+    "p": 0.44,
+    "ev": 3,
+    "edge": 0.19,
+    "kelly": 0.0944,
+    "forecast_temp": 14.99,
+    "forecast_src": "ensemble",
+    "sigma": 1.15,
+    "opened_at": "2026-12-23T17:27:17.036Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.064
+  },
+  "positions": [
+    {
+      "market_id": "7981086",
+      "question": "Will the highest temperature in Toronto be 13°C on December 24?",
+      "bucket_low": 13,
+      "bucket_high": 13,
+      "entry_price": 0.11,
+      "bid_at_entry": 0.08,
+      "spread": 0.03,
+      "shares": 363.64,
+      "cost": 40,
+      "p": 0.44,
+      "ev": 3,
+      "edge": 0.19,
+      "kelly": 0.0944,
+      "forecast_temp": 14.99,
+      "forecast_src": "ensemble",
+      "sigma": 1.15,
+      "opened_at": "2026-12-23T17:27:17.036Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.064
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -308,6 +358,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-23T17:27:17.036Z",
+      "horizon": "D+1",
+      "hours_left": 18.5,
+      "ecmwf": 13.9,
+      "hrrr": 14.4,
+      "metar": null,
+      "best": 13.9,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 13.9,
+          "gfs_seamless": 14.4,
+          "icon_seamless": 13.1
+        },
+        "mean": 13.9,
+        "spread": 0.8,
+        "gap": 0.5,
+        "llmEnhanced": false,
+        "membersMax": [
+          13.5,
+          13.3,
+          14.2,
+          14.3,
+          13.9,
+          13.6,
+          13.4,
+          14,
+          12.9,
+          14,
+          14.5,
+          12.5,
+          14.4,
+          13.4,
+          14.4,
+          14.8,
+          13.8,
+          13.5,
+          14.1,
+          13.1,
+          14.1,
+          12.9,
+          14.3,
+          13.1,
+          13.3,
+          14.4,
+          13.8,
+          12.5,
+          13.4,
+          13.2,
+          14.7,
+          14.3,
+          13.8,
+          13.8,
+          14.2,
+          13.9,
+          13.4,
+          13,
+          13,
+          13.3,
+          15.2,
+          13.6,
+          14,
+          14.1,
+          13,
+          13.2,
+          13.5,
+          13.1,
+          13.7,
+          13.7
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -342,6 +466,14 @@
       "top2_bucket": "14-15C",
       "top2_price": 0.38,
       "top2_sum": 0.665
+    },
+    {
+      "ts": "2026-12-23T17:27:17.036Z",
+      "top_bucket": "15-15C",
+      "top_price": 0.365,
+      "top2_bucket": "14-15C",
+      "top2_price": 0.365,
+      "top2_sum": 0.635
     }
   ],
   "all_outcomes": [
@@ -404,11 +536,11 @@
         10,
         10
       ],
-      "bid": 0.0075,
-      "ask": 0.0075,
-      "price": 0.0075,
+      "bid": 0.0055,
+      "ask": 0.0055,
+      "price": 0.0055,
       "spread": 0,
-      "volume": 5
+      "volume": 30
     },
     {
       "question": "Will the highest temperature in Toronto be 11°C on December 24?",
@@ -430,9 +562,9 @@
         12,
         12
       ],
-      "bid": 0.02,
-      "ask": 0.02,
-      "price": 0.02,
+      "bid": 0.0185,
+      "ask": 0.0185,
+      "price": 0.0185,
       "spread": 0,
       "volume": 90
     },
@@ -443,11 +575,11 @@
         13,
         13
       ],
-      "bid": 0.095,
-      "ask": 0.095,
-      "price": 0.095,
+      "bid": 0.1,
+      "ask": 0.1,
+      "price": 0.1,
       "spread": 0,
-      "volume": 575
+      "volume": 675
     },
     {
       "question": "Will the highest temperature in Toronto be 14°C on December 24?",
@@ -456,11 +588,11 @@
         14,
         14
       ],
-      "bid": 0.285,
-      "ask": 0.285,
-      "price": 0.285,
+      "bid": 0.27,
+      "ask": 0.27,
+      "price": 0.27,
       "spread": 0,
-      "volume": 1227
+      "volume": 1494
     },
     {
       "question": "Will the highest temperature in Toronto be 15°C on December 24?",
@@ -469,11 +601,11 @@
         15,
         15
       ],
-      "bid": 0.38,
-      "ask": 0.38,
-      "price": 0.38,
+      "bid": 0.365,
+      "ask": 0.365,
+      "price": 0.365,
       "spread": 0,
-      "volume": 1420
+      "volume": 1712
     },
     {
       "question": "Will the highest temperature in Toronto be 16°C or higher on December 24?",
@@ -482,11 +614,11 @@
         16,
         999
       ],
-      "bid": 0.175,
-      "ask": 0.175,
-      "price": 0.175,
+      "bid": 0.225,
+      "ask": 0.225,
+      "price": 0.225,
       "spread": 0,
-      "volume": 1126
+      "volume": 1359
     }
   ],
   "created_at": "2026-12-22T16:55:55.680Z"
