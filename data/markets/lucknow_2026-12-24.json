@@ -56,7 +56,8 @@
       "exit_price": null,
       "close_reason": null,
       "closed_at": null,
-      "stop_price": 0.168
+      "stop_price": 0.168,
+      "forecast_change_streak": 1
     }
   ],
   "actual_temp": null,
@@ -362,6 +363,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-23T10:19:10.037Z",
+      "horizon": "D+1",
+      "hours_left": 25.7,
+      "ecmwf": 25.5,
+      "hrrr": 27.5,
+      "metar": null,
+      "best": 26,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 25.5,
+          "gfs_seamless": 27.5,
+          "icon_seamless": 25.1
+        },
+        "mean": 26,
+        "spread": 1.5,
+        "gap": 2,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          24.8,
+          25.6,
+          24.5,
+          24.9,
+          25.7,
+          25.6,
+          25.7,
+          25.3,
+          24.7,
+          24.9,
+          25.2,
+          24.8,
+          25.2,
+          25.5,
+          25.2,
+          24.8,
+          23.5,
+          24.1,
+          25.2,
+          25.4,
+          24.6,
+          25.2,
+          24.1,
+          24.5,
+          24,
+          24.6,
+          24,
+          25.4,
+          25.1,
+          24.4,
+          25.5,
+          25,
+          25.5,
+          25.1,
+          25.3,
+          24.7,
+          24.9,
+          24.6,
+          25.5,
+          25,
+          25.2,
+          24.5,
+          25,
+          25.6,
+          24.7,
+          24.9,
+          23.8,
+          24.3,
+          25.2,
+          24.4
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -396,6 +472,14 @@
       "top2_bucket": "23-24C",
       "top2_price": 0.205,
       "top2_sum": 0.43
+    },
+    {
+      "ts": "2026-12-23T10:19:10.037Z",
+      "top_bucket": "24-24C",
+      "top_price": 0.32,
+      "top2_bucket": "24-25C",
+      "top2_price": 0.235,
+      "top2_sum": 0.555
     }
   ],
   "all_outcomes": [
@@ -406,11 +490,11 @@
         -999,
         18
       ],
-      "bid": 0.0055,
-      "ask": 0.0055,
-      "price": 0.0055,
+      "bid": 0.002,
+      "ask": 0.002,
+      "price": 0.002,
       "spread": 0,
-      "volume": 455
+      "volume": 570
     },
     {
       "question": "Will the highest temperature in Lucknow be 19°C on December 24?",
@@ -419,11 +503,11 @@
         19,
         19
       ],
-      "bid": 0.0095,
-      "ask": 0.0095,
-      "price": 0.0095,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 47
+      "volume": 300
     },
     {
       "question": "Will the highest temperature in Lucknow be 20°C on December 24?",
@@ -436,7 +520,7 @@
       "ask": 0.0085,
       "price": 0.0085,
       "spread": 0,
-      "volume": 87
+      "volume": 92
     },
     {
       "question": "Will the highest temperature in Lucknow be 21°C on December 24?",
@@ -445,11 +529,11 @@
         21,
         21
       ],
-      "bid": 0.105,
-      "ask": 0.105,
-      "price": 0.105,
+      "bid": 0.032,
+      "ask": 0.032,
+      "price": 0.032,
       "spread": 0,
-      "volume": 1072
+      "volume": 1235
     },
     {
       "question": "Will the highest temperature in Lucknow be 22°C on December 24?",
@@ -458,11 +542,11 @@
         22,
         22
       ],
-      "bid": 0.186,
-      "ask": 0.186,
-      "price": 0.186,
+      "bid": 0.1085,
+      "ask": 0.1085,
+      "price": 0.1085,
       "spread": 0,
-      "volume": 316
+      "volume": 462
     },
     {
       "question": "Will the highest temperature in Lucknow be 23°C on December 24?",
@@ -471,11 +555,11 @@
         23,
         23
       ],
-      "bid": 0.225,
-      "ask": 0.225,
-      "price": 0.225,
+      "bid": 0.2,
+      "ask": 0.2,
+      "price": 0.2,
       "spread": 0,
-      "volume": 1771
+      "volume": 2185
     },
     {
       "question": "Will the highest temperature in Lucknow be 24°C on December 24?",
@@ -484,11 +568,11 @@
         24,
         24
       ],
-      "bid": 0.205,
-      "ask": 0.205,
-      "price": 0.205,
+      "bid": 0.32,
+      "ask": 0.32,
+      "price": 0.32,
       "spread": 0,
-      "volume": 1504
+      "volume": 3379
     },
     {
       "question": "Will the highest temperature in Lucknow be 25°C on December 24?",
@@ -497,11 +581,11 @@
         25,
         25
       ],
-      "bid": 0.13,
-      "ask": 0.13,
-      "price": 0.13,
+      "bid": 0.235,
+      "ask": 0.235,
+      "price": 0.235,
       "spread": 0,
-      "volume": 1006
+      "volume": 1802
     },
     {
       "question": "Will the highest temperature in Lucknow be 26°C on December 24?",
@@ -510,11 +594,11 @@
         26,
         26
       ],
-      "bid": 0.057,
-      "ask": 0.057,
-      "price": 0.057,
+      "bid": 0.0655,
+      "ask": 0.0655,
+      "price": 0.0655,
       "spread": 0,
-      "volume": 270
+      "volume": 1071
     },
     {
       "question": "Will the highest temperature in Lucknow be 27°C on December 24?",
@@ -523,11 +607,11 @@
         27,
         27
       ],
-      "bid": 0.0225,
-      "ask": 0.0225,
-      "price": 0.0225,
+      "bid": 0.037,
+      "ask": 0.037,
+      "price": 0.037,
       "spread": 0,
-      "volume": 0
+      "volume": 159
     },
     {
       "question": "Will the highest temperature in Lucknow be 28°C or higher on December 24?",
@@ -540,7 +624,7 @@
       "ask": 0.002,
       "price": 0.002,
       "spread": 0,
-      "volume": 340
+      "volume": 426
     }
   ],
   "created_at": "2026-12-22T09:04:42.828Z"
