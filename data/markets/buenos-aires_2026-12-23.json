@@ -6,10 +6,10 @@
   "station": "SAEZ",
   "event_end_date": "2026-12-23T12:00:00Z",
   "hours_at_discovery": 40.8,
-  "status": "closed",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 31,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -537,6 +537,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-23T23:11:16.813Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 31.3,
+      "hrrr": 29.2,
+      "metar": 27,
+      "best": 30.3,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 31.3,
+          "gfs_seamless": 29.2,
+          "icon_seamless": 29.3
+        },
+        "mean": 30.3,
+        "spread": 1.1,
+        "gap": 2.1,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          31.7,
+          29.9,
+          32.1,
+          29.2,
+          29.4,
+          30.9,
+          28.6,
+          30.9,
+          27.5,
+          27.7,
+          32,
+          30.9,
+          31,
+          31.2,
+          31.8,
+          30.8,
+          30.7,
+          28.1,
+          30.6,
+          30.1,
+          29.9,
+          31.2,
+          32.3,
+          31.4,
+          28,
+          28.8,
+          28.4,
+          30.8,
+          29.3,
+          28.9,
+          33.5,
+          31.1,
+          30.6,
+          31.7,
+          30.5,
+          29.7,
+          30.5,
+          29.1,
+          32.8,
+          30.7,
+          31.3,
+          30.7,
+          32.3,
+          31,
+          32.3,
+          32.4,
+          31.2,
+          31,
+          30.8,
+          31.8
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -595,6 +670,14 @@
       "top2_bucket": "29-30C",
       "top2_price": 0.356,
       "top2_sum": 0.646
+    },
+    {
+      "ts": "2026-12-23T23:11:16.813Z",
+      "top_bucket": "31-31C",
+      "top_price": 0.9995,
+      "top2_bucket": "30-31C",
+      "top2_price": 0.9995,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -687,7 +770,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 3693
+      "volume": 3945
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 29°C on December 23?",
@@ -696,11 +779,11 @@
         29,
         29
       ],
-      "bid": 0.29,
-      "ask": 0.29,
-      "price": 0.29,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1361
+      "volume": 3247
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 30°C on December 23?",
@@ -709,11 +792,11 @@
         30,
         30
       ],
-      "bid": 0.356,
-      "ask": 0.356,
-      "price": 0.356,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1728
+      "volume": 3916
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 31°C on December 23?",
@@ -722,11 +805,11 @@
         31,
         31
       ],
-      "bid": 0.23,
-      "ask": 0.23,
-      "price": 0.23,
-      "spread": 0,
-      "volume": 1885
+      "bid": 0.9995,
+      "ask": 0.999,
+      "price": 0.9995,
+      "spread": -0.0005,
+      "volume": 3879
     },
     {
       "question": "Will the highest temperature in Buenos Aires be 32°C or higher on December 23?",
@@ -735,11 +818,11 @@
         32,
         999
       ],
-      "bid": 0.1255,
-      "ask": 0.1255,
-      "price": 0.1255,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 7565
+      "volume": 8622
     }
   ],
   "created_at": "2026-12-21T19:09:03.801Z"
