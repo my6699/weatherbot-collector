@@ -87,6 +87,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-24T18:52:12.998Z",
+      "horizon": "D+2",
+      "hours_left": 41.1,
+      "ecmwf": 39,
+      "hrrr": 41,
+      "metar": null,
+      "best": 39.4,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 39,
+          "gfs_seamless": 41,
+          "icon_seamless": 38
+        },
+        "mean": 39.4,
+        "spread": 1.6,
+        "gap": 2,
+        "llmEnhanced": false,
+        "membersMax": [
+          36,
+          37,
+          37,
+          39,
+          37,
+          33,
+          37,
+          36,
+          36,
+          38,
+          38,
+          37,
+          38,
+          36,
+          37,
+          38,
+          38,
+          36,
+          38,
+          39,
+          39,
+          34,
+          38,
+          38,
+          37,
+          36,
+          38,
+          38,
+          39,
+          38,
+          39,
+          38,
+          37,
+          39,
+          38,
+          36,
+          38,
+          38,
+          39,
+          34,
+          32,
+          38,
+          38,
+          38,
+          38,
+          39,
+          37,
+          39,
+          38,
+          39
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -94,6 +168,14 @@
       "ts": "2026-12-24T11:38:16.030Z",
       "top_bucket": "-999-33F",
       "top_price": 0.026,
+      "top2_bucket": null,
+      "top2_price": null,
+      "top2_sum": null
+    },
+    {
+      "ts": "2026-12-24T18:52:12.998Z",
+      "top_bucket": "52-999F",
+      "top_price": 0.007,
       "top2_bucket": null,
       "top2_price": null,
       "top2_sum": null
@@ -107,11 +189,11 @@
         -999,
         33
       ],
-      "bid": 0.026,
-      "ask": 0.026,
-      "price": 0.026,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 25
+      "volume": 2673
     },
     {
       "question": "Will the highest temperature in Chicago be 52°F or higher on December 26?",
@@ -120,9 +202,9 @@
         52,
         999
       ],
-      "bid": 0.012,
-      "ask": 0.012,
-      "price": 0.012,
+      "bid": 0.007,
+      "ask": 0.007,
+      "price": 0.007,
       "spread": 0,
       "volume": 30
     }

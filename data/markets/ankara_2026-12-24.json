@@ -6,10 +6,10 @@
   "station": "LTAC",
   "event_end_date": "2026-12-24T12:00:00Z",
   "hours_at_discovery": 50.9,
-  "status": "closed",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 11,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -679,6 +679,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-24T18:53:00.317Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 9.4,
+      "hrrr": 10.1,
+      "metar": 4,
+      "best": 9.6,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 9.4,
+          "gfs_seamless": 10.1,
+          "icon_seamless": 9.3
+        },
+        "mean": 9.6,
+        "spread": 0.5,
+        "gap": 0.7,
+        "llmEnhanced": false,
+        "membersMax": [
+          9.1,
+          8.6,
+          9.2,
+          8.7,
+          8.7,
+          9.6,
+          9.1,
+          9.3,
+          8.4,
+          9,
+          9.4,
+          8.1,
+          9.3,
+          8.1,
+          9.2,
+          9.1,
+          9.3,
+          9.6,
+          9.1,
+          8.7,
+          9,
+          9.3,
+          8.9,
+          8.8,
+          9.7,
+          9.3,
+          8.7,
+          9.1,
+          8.4,
+          8,
+          9.8,
+          9.9,
+          9.5,
+          9.3,
+          8.7,
+          8.7,
+          9.1,
+          9.2,
+          8.8,
+          9.5,
+          9,
+          9,
+          9.8,
+          8.9,
+          9.2,
+          8.3,
+          10.3,
+          9.5,
+          8.8,
+          8.5
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -753,6 +827,14 @@
       "top2_bucket": "10-11C",
       "top2_price": 0.435,
       "top2_sum": 0.785
+    },
+    {
+      "ts": "2026-12-24T18:53:00.317Z",
+      "top_bucket": "11-11C",
+      "top_price": 0.9995,
+      "top2_bucket": "10-11C",
+      "top2_price": 0.9995,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -806,7 +888,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 1019
+      "volume": 1059
     },
     {
       "question": "Will the highest temperature in Ankara be 8°C on December 24?",
@@ -832,7 +914,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 2021
+      "volume": 2031
     },
     {
       "question": "Will the highest temperature in Ankara be 10°C on December 24?",
@@ -841,11 +923,11 @@
         10,
         10
       ],
-      "bid": 0.35,
-      "ask": 0.35,
-      "price": 0.35,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 2343
+      "volume": 3674
     },
     {
       "question": "Will the highest temperature in Ankara be 11°C on December 24?",
@@ -854,11 +936,11 @@
         11,
         11
       ],
-      "bid": 0.435,
-      "ask": 0.435,
-      "price": 0.435,
-      "spread": 0,
-      "volume": 1150
+      "bid": 0.9995,
+      "ask": 0.999,
+      "price": 0.9995,
+      "spread": -0.0005,
+      "volume": 2989
     },
     {
       "question": "Will the highest temperature in Ankara be 12°C on December 24?",
@@ -867,11 +949,11 @@
         12,
         12
       ],
-      "bid": 0.14,
-      "ask": 0.14,
-      "price": 0.14,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1053
+      "volume": 2066
     },
     {
       "question": "Will the highest temperature in Ankara be 13°C on December 24?",
@@ -880,11 +962,11 @@
         13,
         13
       ],
-      "bid": 0.0095,
-      "ask": 0.0095,
-      "price": 0.0095,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 570
+      "volume": 973
     },
     {
       "question": "Will the highest temperature in Ankara be 14°C or higher on December 24?",
@@ -893,12 +975,13 @@
         14,
         999
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 411
+      "volume": 655
     }
   ],
-  "created_at": "2026-12-22T09:04:33.876Z"
+  "created_at": "2026-12-22T09:04:33.876Z",
+  "metar_max": 1
 }

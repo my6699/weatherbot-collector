@@ -6,10 +6,10 @@
   "station": "EDDM",
   "event_end_date": "2026-12-24T12:00:00Z",
   "hours_at_discovery": 50.9,
-  "status": "closed",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 7,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -681,6 +681,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-24T18:52:59.245Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 7.8,
+      "hrrr": 7.3,
+      "metar": 6,
+      "best": 7.5,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 7.8,
+          "gfs_seamless": 7.3,
+          "icon_seamless": 7
+        },
+        "mean": 7.5,
+        "spread": 0.5,
+        "gap": 0.5,
+        "llmEnhanced": false,
+        "membersMax": [
+          7.9,
+          8.1,
+          7.5,
+          7.6,
+          7.6,
+          7.9,
+          7.7,
+          8.2,
+          7.3,
+          8.7,
+          7.7,
+          7.6,
+          7.4,
+          7.9,
+          8.3,
+          7.7,
+          7.9,
+          7.9,
+          8.4,
+          7.5,
+          7.9,
+          8.1,
+          7.4,
+          7.6,
+          8.1,
+          7.7,
+          8.1,
+          8.2,
+          7.6,
+          8.2,
+          7.7,
+          7.9,
+          7.4,
+          7.6,
+          7.1,
+          7.3,
+          7.4,
+          8.5,
+          7.7,
+          7.8,
+          8.4,
+          8.2,
+          7.7,
+          7.6,
+          8,
+          8.3,
+          8.1,
+          8.1,
+          7.9,
+          7.6
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -755,6 +829,14 @@
       "top2_bucket": "7-8C",
       "top2_price": 0.115,
       "top2_sum": 0.99
+    },
+    {
+      "ts": "2026-12-24T18:52:59.245Z",
+      "top_bucket": "7-7C",
+      "top_price": 0.9515,
+      "top2_bucket": "7-8C",
+      "top2_price": 0.0445,
+      "top2_sum": 0.996
     }
   ],
   "all_outcomes": [
@@ -834,7 +916,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 3246
+      "volume": 3456
     },
     {
       "question": "Will the highest temperature in Munich be 7°C on December 24?",
@@ -843,11 +925,11 @@
         7,
         7
       ],
-      "bid": 0.875,
-      "ask": 0.875,
-      "price": 0.875,
+      "bid": 0.9515,
+      "ask": 0.9515,
+      "price": 0.9515,
       "spread": 0,
-      "volume": 9393
+      "volume": 11506
     },
     {
       "question": "Will the highest temperature in Munich be 8°C on December 24?",
@@ -856,11 +938,11 @@
         8,
         8
       ],
-      "bid": 0.115,
-      "ask": 0.115,
-      "price": 0.115,
+      "bid": 0.0445,
+      "ask": 0.0445,
+      "price": 0.0445,
       "spread": 0,
-      "volume": 10725
+      "volume": 11483
     },
     {
       "question": "Will the highest temperature in Munich be 9°C on December 24?",
@@ -869,11 +951,11 @@
         9,
         9
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 2262
+      "volume": 2535
     },
     {
       "question": "Will the highest temperature in Munich be 10°C on December 24?",
@@ -902,5 +984,6 @@
       "volume": 212
     }
   ],
-  "created_at": "2026-12-22T09:04:32.395Z"
+  "created_at": "2026-12-22T09:04:32.395Z",
+  "metar_max": 5
 }
