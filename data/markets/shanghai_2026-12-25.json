@@ -51,11 +51,11 @@
       "forecast_src": "ensemble",
       "sigma": 1.15,
       "opened_at": "2026-12-23T17:26:51.178Z",
-      "status": "open",
-      "pnl": null,
-      "exit_price": null,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "closed",
+      "pnl": -22.22,
+      "exit_price": 0.08,
+      "close_reason": "stop_loss",
+      "closed_at": "2026-12-24T11:42:43.668Z",
       "stop_price": 0.128,
       "forecast_change_streak": 0
     }
@@ -362,6 +362,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-24T11:40:47.914Z",
+      "horizon": "D+1",
+      "hours_left": 24.3,
+      "ecmwf": 9.6,
+      "hrrr": 8.5,
+      "metar": null,
+      "best": 9,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 9.6,
+          "gfs_seamless": 8.5,
+          "icon_seamless": 8.3
+        },
+        "mean": 9,
+        "spread": 0.7,
+        "gap": 1.1,
+        "llmEnhanced": false,
+        "membersMax": [
+          9.7,
+          9.3,
+          9.1,
+          9.5,
+          9.9,
+          9.4,
+          9,
+          9.4,
+          9.4,
+          9.1,
+          9.6,
+          9.8,
+          9.3,
+          9.4,
+          9.7,
+          9.1,
+          8.9,
+          9,
+          9.4,
+          9.5,
+          9.5,
+          9.7,
+          9.2,
+          9.1,
+          9.2,
+          9.5,
+          9.5,
+          9.5,
+          9.8,
+          9.7,
+          10,
+          9.8,
+          9.3,
+          8.9,
+          9.5,
+          9.6,
+          9.7,
+          9.9,
+          9.7,
+          9.3,
+          9.6,
+          9.7,
+          9,
+          9.5,
+          9.6,
+          9.6,
+          9.7,
+          9.4,
+          9.8,
+          9.3
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -396,6 +470,14 @@
       "top2_bucket": "9-10C",
       "top2_price": 0.185,
       "top2_sum": 0.9
+    },
+    {
+      "ts": "2026-12-24T11:40:47.914Z",
+      "top_bucket": "9-9C",
+      "top_price": 0.8,
+      "top2_bucket": "9-10C",
+      "top2_price": 0.105,
+      "top2_sum": 0.905
     }
   ],
   "all_outcomes": [
@@ -432,9 +514,9 @@
         5,
         5
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
       "volume": 398
     },
@@ -445,9 +527,9 @@
         6,
         6
       ],
-      "bid": 0.0015,
-      "ask": 0.0015,
-      "price": 0.0015,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
       "volume": 336
     },
@@ -458,11 +540,11 @@
         7,
         7
       ],
-      "bid": 0.009,
-      "ask": 0.009,
-      "price": 0.009,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 334
+      "volume": 691
     },
     {
       "question": "Will the highest temperature in Shanghai be 8°C on December 25?",
@@ -471,11 +553,11 @@
         8,
         8
       ],
-      "bid": 0.075,
-      "ask": 0.075,
-      "price": 0.075,
+      "bid": 0.095,
+      "ask": 0.095,
+      "price": 0.095,
       "spread": 0,
-      "volume": 1482
+      "volume": 2690
     },
     {
       "question": "Will the highest temperature in Shanghai be 9°C on December 25?",
@@ -484,11 +566,11 @@
         9,
         9
       ],
-      "bid": 0.715,
-      "ask": 0.715,
-      "price": 0.715,
+      "bid": 0.8,
+      "ask": 0.8,
+      "price": 0.8,
       "spread": 0,
-      "volume": 1778
+      "volume": 3351
     },
     {
       "question": "Will the highest temperature in Shanghai be 10°C on December 25?",
@@ -497,11 +579,11 @@
         10,
         10
       ],
-      "bid": 0.185,
-      "ask": 0.185,
-      "price": 0.185,
+      "bid": 0.105,
+      "ask": 0.105,
+      "price": 0.105,
       "spread": 0,
-      "volume": 1624
+      "volume": 2347
     },
     {
       "question": "Will the highest temperature in Shanghai be 11°C on December 25?",
@@ -510,11 +592,11 @@
         11,
         11
       ],
-      "bid": 0.0125,
-      "ask": 0.0125,
-      "price": 0.0125,
+      "bid": 0.006,
+      "ask": 0.006,
+      "price": 0.006,
       "spread": 0,
-      "volume": 242
+      "volume": 743
     },
     {
       "question": "Will the highest temperature in Shanghai be 12°C on December 25?",
@@ -523,9 +605,9 @@
         12,
         12
       ],
-      "bid": 0.0085,
-      "ask": 0.0085,
-      "price": 0.0085,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
       "volume": 299
     },

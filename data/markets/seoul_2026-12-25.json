@@ -56,7 +56,9 @@
       "exit_price": null,
       "close_reason": null,
       "closed_at": null,
-      "stop_price": 0.112
+      "stop_price": 0.17,
+      "trailing_activated": true,
+      "forecast_change_streak": 0
     }
   ],
   "actual_temp": null,
@@ -362,6 +364,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-24T11:40:18.164Z",
+      "horizon": "D+1",
+      "hours_left": 24.3,
+      "ecmwf": 2.2,
+      "hrrr": 4.4,
+      "metar": null,
+      "best": 2.8,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 2.2,
+          "gfs_seamless": 4.4,
+          "icon_seamless": 1.9
+        },
+        "mean": 2.8,
+        "spread": 1.6,
+        "gap": 2.2,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          1.8,
+          2.5,
+          2,
+          1.7,
+          2,
+          1.9,
+          1.5,
+          2.5,
+          3.1,
+          1.7,
+          2.1,
+          1.5,
+          2.8,
+          2.2,
+          1.5,
+          1.8,
+          3,
+          1.4,
+          1.7,
+          1.5,
+          2,
+          1.9,
+          2,
+          1.7,
+          3.5,
+          2.1,
+          2.4,
+          1.6,
+          2.5,
+          2.2,
+          2.1,
+          2.3,
+          2.7,
+          2.1,
+          2,
+          2.1,
+          1.7,
+          2.6,
+          2.5,
+          2.5,
+          2.2,
+          2.1,
+          2.6,
+          2.8,
+          2,
+          1.9,
+          2.2,
+          2.2,
+          2.7,
+          2.1
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -396,6 +473,14 @@
       "top2_bucket": "2-3C",
       "top2_price": 0.72,
       "top2_sum": 0.875
+    },
+    {
+      "ts": "2026-12-24T11:40:18.164Z",
+      "top_bucket": "3-3C",
+      "top_price": 0.71,
+      "top2_bucket": "2-3C",
+      "top2_price": 0.71,
+      "top2_sum": 0.92
     }
   ],
   "all_outcomes": [
@@ -419,11 +504,11 @@
         -2,
         -2
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 360
+      "volume": 382
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be -1°C on December 25?",
@@ -432,11 +517,11 @@
         -1,
         -1
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 344
+      "volume": 354
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 0°C on December 25?",
@@ -449,7 +534,7 @@
       "ask": 0.0025,
       "price": 0.0025,
       "spread": 0,
-      "volume": 379
+      "volume": 545
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 1°C on December 25?",
@@ -458,11 +543,11 @@
         1,
         1
       ],
-      "bid": 0.005,
-      "ask": 0.005,
-      "price": 0.005,
+      "bid": 0.004,
+      "ask": 0.004,
+      "price": 0.004,
       "spread": 0,
-      "volume": 413
+      "volume": 812
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 2°C on December 25?",
@@ -471,11 +556,11 @@
         2,
         2
       ],
-      "bid": 0.155,
-      "ask": 0.155,
-      "price": 0.155,
+      "bid": 0.21,
+      "ask": 0.21,
+      "price": 0.21,
       "spread": 0,
-      "volume": 1433
+      "volume": 3015
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 3°C on December 25?",
@@ -484,11 +569,11 @@
         3,
         3
       ],
-      "bid": 0.72,
-      "ask": 0.72,
-      "price": 0.72,
+      "bid": 0.71,
+      "ask": 0.71,
+      "price": 0.71,
       "spread": 0,
-      "volume": 2613
+      "volume": 3588
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 4°C on December 25?",
@@ -497,11 +582,11 @@
         4,
         4
       ],
-      "bid": 0.11,
-      "ask": 0.11,
-      "price": 0.11,
+      "bid": 0.085,
+      "ask": 0.085,
+      "price": 0.085,
       "spread": 0,
-      "volume": 1218
+      "volume": 3387
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 5°C on December 25?",
@@ -510,11 +595,11 @@
         5,
         5
       ],
-      "bid": 0.0105,
-      "ask": 0.0105,
-      "price": 0.0105,
+      "bid": 0.004,
+      "ask": 0.004,
+      "price": 0.004,
       "spread": 0,
-      "volume": 440
+      "volume": 777
     },
     {
       "question": "Will the highest temperature in Seoul (Incheon) be 6°C on December 25?",
@@ -523,9 +608,9 @@
         6,
         6
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.0015,
+      "ask": 0.0015,
+      "price": 0.0015,
       "spread": 0,
       "volume": 330
     },

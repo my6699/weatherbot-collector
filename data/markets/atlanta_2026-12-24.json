@@ -6,7 +6,7 @@
   "station": "KATL",
   "event_end_date": "2026-12-24T12:00:00Z",
   "hours_at_discovery": 50.9,
-  "status": "open",
+  "status": "closed",
   "position": null,
   "positions": [],
   "actual_temp": null,
@@ -609,6 +609,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-24T11:39:03.091Z",
+      "horizon": "D+0",
+      "hours_left": 0.3,
+      "ecmwf": 64,
+      "hrrr": 64,
+      "metar": 51,
+      "best": 64,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 64,
+          "gfs_seamless": 64,
+          "icon_seamless": 64
+        },
+        "mean": 64,
+        "spread": 0,
+        "gap": 0,
+        "llmEnhanced": false,
+        "membersMax": [
+          62,
+          62,
+          65,
+          63,
+          63,
+          61,
+          62,
+          62,
+          64,
+          64,
+          64,
+          64,
+          61,
+          64,
+          64,
+          62,
+          64,
+          64,
+          63,
+          61,
+          62,
+          62,
+          63,
+          62,
+          64,
+          63,
+          64,
+          63,
+          61,
+          64,
+          61,
+          62,
+          59,
+          63,
+          63,
+          64,
+          64,
+          61,
+          64,
+          63,
+          63,
+          62,
+          63,
+          64,
+          62,
+          62,
+          63,
+          64,
+          63,
+          64
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -675,6 +749,14 @@
       "top2_bucket": null,
       "top2_price": null,
       "top2_sum": null
+    },
+    {
+      "ts": "2026-12-24T11:39:03.091Z",
+      "top_bucket": "-999-55F",
+      "top_price": 0.0005,
+      "top2_bucket": null,
+      "top2_price": null,
+      "top2_sum": null
     }
   ],
   "all_outcomes": [
@@ -685,11 +767,11 @@
         -999,
         55
       ],
-      "bid": 0.0055,
-      "ask": 0.0055,
-      "price": 0.0055,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 252
+      "volume": 550
     },
     {
       "question": "Will the highest temperature in Atlanta be 74°F or higher on December 24?",

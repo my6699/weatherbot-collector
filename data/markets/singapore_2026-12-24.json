@@ -6,10 +6,10 @@
   "station": "WSSS",
   "event_end_date": "2026-12-24T12:00:00Z",
   "hours_at_discovery": 50.9,
-  "status": "open",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 33,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -610,6 +610,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-24T11:40:56.860Z",
+      "horizon": "D+0",
+      "hours_left": 0.3,
+      "ecmwf": 31.9,
+      "hrrr": 32,
+      "metar": 29,
+      "best": 31.8,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 31.9,
+          "gfs_seamless": 32,
+          "icon_seamless": 31.2
+        },
+        "mean": 31.8,
+        "spread": 0.6,
+        "gap": 0.1,
+        "llmEnhanced": false,
+        "membersMax": [
+          31.6,
+          32.2,
+          32.3,
+          32.2,
+          31.8,
+          30.4,
+          32.1,
+          31.8,
+          31.7,
+          31.9,
+          32,
+          30.5,
+          31.8,
+          31.8,
+          31.6,
+          31.8,
+          32.3,
+          31.3,
+          31.5,
+          31.6,
+          31.7,
+          31.1,
+          31.3,
+          31.4,
+          32,
+          31.5,
+          31.8,
+          32.1,
+          30.3,
+          31.5,
+          31.3,
+          32.4,
+          32.1,
+          30.7,
+          31.6,
+          32,
+          32.2,
+          31.7,
+          32,
+          31.6,
+          32.2,
+          31.6,
+          31.7,
+          32.4,
+          32.3,
+          31.5,
+          31.6,
+          32.3,
+          31.5,
+          30.8
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -676,6 +750,14 @@
       "top2_bucket": "32-33C",
       "top2_price": 0.445,
       "top2_sum": 0.905
+    },
+    {
+      "ts": "2026-12-24T11:40:56.860Z",
+      "top_bucket": "33-33C",
+      "top_price": 0.9995,
+      "top2_bucket": "32-33C",
+      "top2_price": 0.9995,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -690,7 +772,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 203
+      "volume": 212
     },
     {
       "question": "Will the highest temperature in Singapore be 28°C on December 24?",
@@ -703,7 +785,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 409
+      "volume": 417
     },
     {
       "question": "Will the highest temperature in Singapore be 29°C on December 24?",
@@ -716,7 +798,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 406
+      "volume": 415
     },
     {
       "question": "Will the highest temperature in Singapore be 30°C on December 24?",
@@ -725,11 +807,11 @@
         30,
         30
       ],
-      "bid": 0.0135,
-      "ask": 0.0135,
-      "price": 0.0135,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 2511
+      "volume": 3352
     },
     {
       "question": "Will the highest temperature in Singapore be 31°C on December 24?",
@@ -738,11 +820,11 @@
         31,
         31
       ],
-      "bid": 0.045,
-      "ask": 0.045,
-      "price": 0.045,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 3592
+      "volume": 4115
     },
     {
       "question": "Will the highest temperature in Singapore be 32°C on December 24?",
@@ -751,11 +833,11 @@
         32,
         32
       ],
-      "bid": 0.46,
-      "ask": 0.46,
-      "price": 0.46,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 5691
+      "volume": 8170
     },
     {
       "question": "Will the highest temperature in Singapore be 33°C on December 24?",
@@ -764,11 +846,11 @@
         33,
         33
       ],
-      "bid": 0.445,
-      "ask": 0.445,
-      "price": 0.445,
-      "spread": 0,
-      "volume": 2303
+      "bid": 0.9995,
+      "ask": 0.999,
+      "price": 0.9995,
+      "spread": -0.0005,
+      "volume": 5462
     },
     {
       "question": "Will the highest temperature in Singapore be 34°C on December 24?",
@@ -777,11 +859,11 @@
         34,
         34
       ],
-      "bid": 0.038,
-      "ask": 0.038,
-      "price": 0.038,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1156
+      "volume": 2932
     },
     {
       "question": "Will the highest temperature in Singapore be 35°C on December 24?",
@@ -790,11 +872,11 @@
         35,
         35
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 292
+      "volume": 991
     },
     {
       "question": "Will the highest temperature in Singapore be 36°C on December 24?",
@@ -807,7 +889,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 368
+      "volume": 376
     },
     {
       "question": "Will the highest temperature in Singapore be 37°C or higher on December 24?",
@@ -820,8 +902,9 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 202
+      "volume": 211
     }
   ],
-  "created_at": "2026-12-22T09:04:40.630Z"
+  "created_at": "2026-12-22T09:04:40.630Z",
+  "metar_max": 30
 }

@@ -6,7 +6,7 @@
   "station": "EGLC",
   "event_end_date": "2026-12-24T12:00:00Z",
   "hours_at_discovery": 50.9,
-  "status": "open",
+  "status": "closed",
   "position": {
     "market_id": "7978597",
     "question": "Will the highest temperature in London be 13°C on December 24?",
@@ -655,6 +655,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-24T11:39:17.585Z",
+      "horizon": "D+0",
+      "hours_left": 0.3,
+      "ecmwf": 13.5,
+      "hrrr": 13.1,
+      "metar": 12,
+      "best": 13.5,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 13.5,
+          "gfs_seamless": 13.1,
+          "icon_seamless": 14
+        },
+        "mean": 13.5,
+        "spread": 0.5,
+        "gap": 0.4,
+        "llmEnhanced": false,
+        "membersMax": [
+          12.9,
+          13.6,
+          13.8,
+          12.9,
+          13.5,
+          12.7,
+          13.7,
+          12.7,
+          12.8,
+          13.4,
+          13.1,
+          13.4,
+          13.8,
+          13.3,
+          12.9,
+          13.1,
+          13.6,
+          13.9,
+          13.1,
+          13.2,
+          13.8,
+          13.6,
+          12.9,
+          12.9,
+          12.7,
+          13.6,
+          13.2,
+          13.4,
+          12.9,
+          13.2,
+          12.8,
+          13,
+          13.8,
+          13.3,
+          13.9,
+          13.5,
+          12.8,
+          12.8,
+          13.8,
+          13.6,
+          12.9,
+          13.4,
+          13,
+          13.6,
+          13.3,
+          13.7,
+          13.2,
+          12.7,
+          13.1,
+          13.8
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -721,6 +795,14 @@
       "top2_bucket": "13-14C",
       "top2_price": 0.795,
       "top2_sum": 0.97
+    },
+    {
+      "ts": "2026-12-24T11:39:17.585Z",
+      "top_bucket": "14-14C",
+      "top_price": 0.77,
+      "top2_bucket": "13-14C",
+      "top2_price": 0.77,
+      "top2_sum": 0.925
     }
   ],
   "all_outcomes": [
@@ -796,11 +878,11 @@
         12,
         12
       ],
-      "bid": 0.004,
-      "ask": 0.004,
-      "price": 0.004,
+      "bid": 0.003,
+      "ask": 0.003,
+      "price": 0.003,
       "spread": 0,
-      "volume": 689
+      "volume": 942
     },
     {
       "question": "Will the highest temperature in London be 13°C on December 24?",
@@ -809,11 +891,11 @@
         13,
         13
       ],
-      "bid": 0.175,
-      "ask": 0.175,
-      "price": 0.175,
+      "bid": 0.155,
+      "ask": 0.155,
+      "price": 0.155,
       "spread": 0,
-      "volume": 4877
+      "volume": 5639
     },
     {
       "question": "Will the highest temperature in London be 14°C on December 24?",
@@ -822,11 +904,11 @@
         14,
         14
       ],
-      "bid": 0.795,
-      "ask": 0.795,
-      "price": 0.795,
+      "bid": 0.77,
+      "ask": 0.77,
+      "price": 0.77,
       "spread": 0,
-      "volume": 3120
+      "volume": 3844
     },
     {
       "question": "Will the highest temperature in London be 15°C on December 24?",
@@ -835,11 +917,11 @@
         15,
         15
       ],
-      "bid": 0.044,
-      "ask": 0.044,
-      "price": 0.044,
+      "bid": 0.0665,
+      "ask": 0.0665,
+      "price": 0.0665,
       "spread": 0,
-      "volume": 1848
+      "volume": 2822
     },
     {
       "question": "Will the highest temperature in London be 16°C on December 24?",
@@ -848,11 +930,11 @@
         16,
         16
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 543
+      "volume": 841
     },
     {
       "question": "Will the highest temperature in London be 17°C or higher on December 24?",
