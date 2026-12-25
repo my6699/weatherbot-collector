@@ -6,7 +6,7 @@
   "station": "CYYZ",
   "event_end_date": "2026-12-25T12:00:00Z",
   "hours_at_discovery": 49.7,
-  "status": "open",
+  "status": "closed",
   "position": null,
   "positions": [],
   "actual_temp": null,
@@ -605,6 +605,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-25T14:01:04.319Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 0.3,
+      "hrrr": -1.4,
+      "metar": -2,
+      "best": -0.5,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 0.3,
+          "gfs_seamless": -1.4,
+          "icon_seamless": -1.2
+        },
+        "mean": -0.5,
+        "spread": 0.9,
+        "gap": 1.7,
+        "llmEnhanced": false,
+        "membersMax": [
+          -0.1,
+          0.8,
+          0.2,
+          0.7,
+          0.1,
+          0.2,
+          0.5,
+          0.4,
+          0.2,
+          0.3,
+          0.5,
+          -0.1,
+          0.1,
+          0.5,
+          0.2,
+          0.4,
+          0.1,
+          0.8,
+          0.1,
+          0.3,
+          0.1,
+          0.6,
+          -0.1,
+          0.6,
+          0.5,
+          0.4,
+          0,
+          -0.2,
+          0.3,
+          0.3,
+          0.2,
+          0.5,
+          0.6,
+          0.4,
+          0.5,
+          0.4,
+          0.4,
+          0,
+          0.3,
+          0.4,
+          0.3,
+          0.4,
+          0,
+          0.4,
+          0.2,
+          0,
+          0.7,
+          0.7,
+          -0.1,
+          0.8
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -671,6 +745,14 @@
       "top2_bucket": "-1-0C",
       "top2_price": 0.55,
       "top2_sum": 0.965
+    },
+    {
+      "ts": "2026-12-25T14:01:04.319Z",
+      "top_bucket": "-1--1C",
+      "top_price": 0.61,
+      "top2_bucket": "-1-0C",
+      "top2_price": 0.36,
+      "top2_sum": 0.97
     }
   ],
   "all_outcomes": [
@@ -759,11 +841,11 @@
         -1,
         -1
       ],
-      "bid": 0.415,
-      "ask": 0.415,
-      "price": 0.415,
+      "bid": 0.61,
+      "ask": 0.61,
+      "price": 0.61,
       "spread": 0,
-      "volume": 4548
+      "volume": 5601
     },
     {
       "question": "Will the highest temperature in Toronto be 0°C on December 25?",
@@ -772,11 +854,11 @@
         0,
         0
       ],
-      "bid": 0.55,
-      "ask": 0.55,
-      "price": 0.55,
+      "bid": 0.36,
+      "ask": 0.36,
+      "price": 0.36,
       "spread": 0,
-      "volume": 3091
+      "volume": 3745
     },
     {
       "question": "Will the highest temperature in Toronto be 1°C on December 25?",
@@ -785,11 +867,11 @@
         1,
         1
       ],
-      "bid": 0.042,
-      "ask": 0.042,
-      "price": 0.042,
+      "bid": 0.0415,
+      "ask": 0.0415,
+      "price": 0.0415,
       "spread": 0,
-      "volume": 1617
+      "volume": 2060
     },
     {
       "question": "Will the highest temperature in Toronto be 2°C on December 25?",
@@ -798,11 +880,11 @@
         2,
         2
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.003,
+      "ask": 0.003,
+      "price": 0.003,
       "spread": 0,
-      "volume": 816
+      "volume": 872
     },
     {
       "question": "Will the highest temperature in Toronto be 3°C or higher on December 25?",
@@ -811,11 +893,11 @@
         3,
         999
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.002,
+      "ask": 0.002,
+      "price": 0.002,
       "spread": 0,
-      "volume": 795
+      "volume": 829
     }
   ],
   "created_at": "2026-12-23T10:19:13.944Z"

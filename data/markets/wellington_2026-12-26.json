@@ -51,12 +51,13 @@
       "forecast_src": "ensemble",
       "sigma": 1.15,
       "opened_at": "2026-12-25T06:22:56.098Z",
-      "status": "open",
-      "pnl": null,
-      "exit_price": null,
-      "close_reason": null,
-      "closed_at": null,
-      "stop_price": 0.168
+      "status": "closed",
+      "pnl": -23.64,
+      "exit_price": 0.09,
+      "close_reason": "stop_loss",
+      "closed_at": "2026-12-25T14:01:32.945Z",
+      "stop_price": 0.168,
+      "forecast_change_streak": 0
     }
   ],
   "actual_temp": null,
@@ -358,6 +359,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-25T14:01:22.363Z",
+      "horizon": "D+1",
+      "hours_left": 22,
+      "ecmwf": 19.1,
+      "hrrr": 17.6,
+      "metar": null,
+      "best": 18.4,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 19.1,
+          "gfs_seamless": 17.6,
+          "icon_seamless": 17.8
+        },
+        "mean": 18.4,
+        "spread": 0.8,
+        "gap": 1.5,
+        "llmEnhanced": false,
+        "membersMax": [
+          18.2,
+          20,
+          18.5,
+          18.8,
+          18.6,
+          19.1,
+          19.4,
+          19.4,
+          18.9,
+          19.4,
+          18.6,
+          18.8,
+          18.7,
+          18.5,
+          18.9,
+          19.1,
+          18.7,
+          18.9,
+          19,
+          19.3,
+          18.5,
+          18.5,
+          19.1,
+          18,
+          18.9,
+          18.5,
+          19.2,
+          18.7,
+          18.9,
+          19.2,
+          19,
+          19.5,
+          18.2,
+          18.3,
+          18.6,
+          19.4,
+          19.4,
+          19.2,
+          19.2,
+          19.1,
+          18.8,
+          19.3,
+          18.6,
+          19,
+          18.8,
+          19.6,
+          18.8,
+          19.2,
+          19,
+          19.4
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -392,6 +467,14 @@
       "top2_bucket": "18-19C",
       "top2_price": 0.215,
       "top2_sum": 0.79
+    },
+    {
+      "ts": "2026-12-25T14:01:22.363Z",
+      "top_bucket": "18-18C",
+      "top_price": 0.545,
+      "top2_bucket": "17-18C",
+      "top2_price": 0.545,
+      "top2_sum": 0.8555
     }
   ],
   "all_outcomes": [
@@ -402,11 +485,11 @@
         -999,
         13
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 3000
+      "volume": 3113
     },
     {
       "question": "Will the highest temperature in Wellington be 14°C on December 26?",
@@ -415,11 +498,11 @@
         14,
         14
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 242
+      "volume": 363
     },
     {
       "question": "Will the highest temperature in Wellington be 15°C on December 26?",
@@ -428,11 +511,11 @@
         15,
         15
       ],
-      "bid": 0.0095,
-      "ask": 0.0095,
-      "price": 0.0095,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 125
+      "volume": 693
     },
     {
       "question": "Will the highest temperature in Wellington be 16°C on December 26?",
@@ -441,11 +524,11 @@
         16,
         16
       ],
-      "bid": 0.0125,
-      "ask": 0.0125,
-      "price": 0.0125,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 161
+      "volume": 1454
     },
     {
       "question": "Will the highest temperature in Wellington be 17°C on December 26?",
@@ -454,11 +537,11 @@
         17,
         17
       ],
-      "bid": 0.13,
-      "ask": 0.13,
-      "price": 0.13,
+      "bid": 0.3105,
+      "ask": 0.3105,
+      "price": 0.3105,
       "spread": 0,
-      "volume": 797
+      "volume": 4670
     },
     {
       "question": "Will the highest temperature in Wellington be 18°C on December 26?",
@@ -467,11 +550,11 @@
         18,
         18
       ],
-      "bid": 0.575,
-      "ask": 0.575,
-      "price": 0.575,
+      "bid": 0.545,
+      "ask": 0.545,
+      "price": 0.545,
       "spread": 0,
-      "volume": 2247
+      "volume": 4088
     },
     {
       "question": "Will the highest temperature in Wellington be 19°C on December 26?",
@@ -480,11 +563,11 @@
         19,
         19
       ],
-      "bid": 0.215,
-      "ask": 0.215,
-      "price": 0.215,
+      "bid": 0.115,
+      "ask": 0.115,
+      "price": 0.115,
       "spread": 0,
-      "volume": 2057
+      "volume": 4294
     },
     {
       "question": "Will the highest temperature in Wellington be 20°C on December 26?",
@@ -493,11 +576,11 @@
         20,
         20
       ],
-      "bid": 0.053,
-      "ask": 0.053,
-      "price": 0.053,
+      "bid": 0.027,
+      "ask": 0.027,
+      "price": 0.027,
       "spread": 0,
-      "volume": 404
+      "volume": 1495
     },
     {
       "question": "Will the highest temperature in Wellington be 21°C on December 26?",
@@ -506,11 +589,11 @@
         21,
         21
       ],
-      "bid": 0.016,
-      "ask": 0.016,
-      "price": 0.016,
+      "bid": 0.004,
+      "ask": 0.004,
+      "price": 0.004,
       "spread": 0,
-      "volume": 107
+      "volume": 550
     },
     {
       "question": "Will the highest temperature in Wellington be 22°C on December 26?",
@@ -519,11 +602,11 @@
         22,
         22
       ],
-      "bid": 0.004,
-      "ask": 0.004,
-      "price": 0.004,
+      "bid": 0.002,
+      "ask": 0.002,
+      "price": 0.002,
       "spread": 0,
-      "volume": 120
+      "volume": 661
     },
     {
       "question": "Will the highest temperature in Wellington be 23°C or higher on December 26?",
@@ -536,7 +619,7 @@
       "ask": 0.0005,
       "price": 0.0005,
       "spread": 0,
-      "volume": 205
+      "volume": 252
     }
   ],
   "created_at": "2026-12-24T11:42:38.861Z"

@@ -6,7 +6,7 @@
   "station": "NZWN",
   "event_end_date": "2026-12-25T12:00:00Z",
   "hours_at_discovery": 49.7,
-  "status": "open",
+  "status": "resolved",
   "position": {
     "market_id": "8001238",
     "question": "Will the highest temperature in Wellington be 21°C on December 25?",
@@ -58,10 +58,11 @@
       "closed_at": "2026-12-24T23:33:30.030Z",
       "stop_price": 0.22,
       "trailing_activated": true,
-      "forecast_change_streak": 0
+      "forecast_change_streak": 0,
+      "resolved_hit": false
     }
   ],
-  "actual_temp": null,
+  "actual_temp": 22,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -657,6 +658,17 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-25T14:01:22.363Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": null,
+      "hrrr": null,
+      "metar": 15,
+      "best": null,
+      "best_source": null,
+      "ens": null
     }
   ],
   "market_snapshots": [
@@ -723,6 +735,14 @@
       "top2_bucket": "21-22C",
       "top2_price": 0.9965,
       "top2_sum": 0.997
+    },
+    {
+      "ts": "2026-12-25T14:01:22.363Z",
+      "top_bucket": "22-22C",
+      "top_price": 1,
+      "top2_bucket": "21-22C",
+      "top2_price": 1,
+      "top2_sum": 1
     }
   ],
   "all_outcomes": [
@@ -733,9 +753,9 @@
         -999,
         16
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 299
     },
@@ -746,9 +766,9 @@
         17,
         17
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 553
     },
@@ -759,9 +779,9 @@
         18,
         18
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 330
     },
@@ -772,9 +792,9 @@
         19,
         19
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 552
     },
@@ -785,9 +805,9 @@
         20,
         20
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 3188
     },
@@ -798,11 +818,11 @@
         21,
         21
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 8839
+      "volume": 8844
     },
     {
       "question": "Will the highest temperature in Wellington be 22°C on December 25?",
@@ -811,11 +831,11 @@
         22,
         22
       ],
-      "bid": 0.9965,
-      "ask": 0.9965,
-      "price": 0.9965,
-      "spread": 0,
-      "volume": 8607
+      "bid": 1,
+      "ask": 0.999,
+      "price": 1,
+      "spread": -0.001,
+      "volume": 9272
     },
     {
       "question": "Will the highest temperature in Wellington be 23°C on December 25?",
@@ -824,11 +844,11 @@
         23,
         23
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 5544
+      "volume": 5556
     },
     {
       "question": "Will the highest temperature in Wellington be 24°C on December 25?",
@@ -837,11 +857,11 @@
         24,
         24
       ],
-      "bid": 0.0015,
-      "ask": 0.0015,
-      "price": 0.0015,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
-      "volume": 4848
+      "volume": 4955
     },
     {
       "question": "Will the highest temperature in Wellington be 25°C on December 25?",
@@ -850,9 +870,9 @@
         25,
         25
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 3154
     },
@@ -863,12 +883,13 @@
         26,
         999
       ],
-      "bid": 0.0005,
-      "ask": 0.0005,
-      "price": 0.0005,
+      "bid": 0,
+      "ask": 0,
+      "price": 0,
       "spread": 0,
       "volume": 1903
     }
   ],
-  "created_at": "2026-12-23T10:19:19.342Z"
+  "created_at": "2026-12-23T10:19:19.342Z",
+  "metar_max": 22
 }

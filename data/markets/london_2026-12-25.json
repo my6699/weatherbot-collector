@@ -6,7 +6,7 @@
   "station": "EGLC",
   "event_end_date": "2026-12-25T12:00:00Z",
   "hours_at_discovery": 49.7,
-  "status": "open",
+  "status": "closed",
   "position": null,
   "positions": [],
   "actual_temp": null,
@@ -604,6 +604,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-25T13:59:56.177Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 13.9,
+      "hrrr": 14.1,
+      "metar": 14,
+      "best": 14,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 13.9,
+          "gfs_seamless": 14.1,
+          "icon_seamless": 14
+        },
+        "mean": 14,
+        "spread": 0.1,
+        "gap": 0.2,
+        "llmEnhanced": false,
+        "membersMax": [
+          14,
+          13.9,
+          14.1,
+          14.4,
+          13.8,
+          14.1,
+          14.1,
+          14,
+          13.8,
+          13.9,
+          13.7,
+          13.5,
+          14.4,
+          14,
+          13.2,
+          14,
+          14.1,
+          13.6,
+          14,
+          13.9,
+          14,
+          14.1,
+          14.1,
+          13.9,
+          13.8,
+          13.6,
+          14.1,
+          13.9,
+          13.9,
+          13.7,
+          13.7,
+          13.6,
+          13.6,
+          13.9,
+          14.1,
+          14,
+          13.9,
+          13.9,
+          13.9,
+          14.2,
+          13.9,
+          14.2,
+          13.9,
+          13.8,
+          13.8,
+          14,
+          14.2,
+          14.2,
+          13.9,
+          14.4
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -670,6 +744,14 @@
       "top2_bucket": "14-15C",
       "top2_price": 0.345,
       "top2_sum": 0.975
+    },
+    {
+      "ts": "2026-12-25T13:59:56.177Z",
+      "top_bucket": "14-14C",
+      "top_price": 0.915,
+      "top2_bucket": "14-15C",
+      "top2_price": 0.08,
+      "top2_sum": 0.995
     }
   ],
   "all_outcomes": [
@@ -758,11 +840,11 @@
         14,
         14
       ],
-      "bid": 0.63,
-      "ask": 0.63,
-      "price": 0.63,
+      "bid": 0.915,
+      "ask": 0.915,
+      "price": 0.915,
       "spread": 0,
-      "volume": 5883
+      "volume": 8440
     },
     {
       "question": "Will the highest temperature in London be 15°C on December 25?",
@@ -771,11 +853,11 @@
         15,
         15
       ],
-      "bid": 0.345,
-      "ask": 0.345,
-      "price": 0.345,
+      "bid": 0.08,
+      "ask": 0.08,
+      "price": 0.08,
       "spread": 0,
-      "volume": 4217
+      "volume": 7894
     },
     {
       "question": "Will the highest temperature in London be 16°C on December 25?",
@@ -784,11 +866,11 @@
         16,
         16
       ],
-      "bid": 0.019,
-      "ask": 0.019,
-      "price": 0.019,
+      "bid": 0.011,
+      "ask": 0.011,
+      "price": 0.011,
       "spread": 0,
-      "volume": 2522
+      "volume": 4931
     },
     {
       "question": "Will the highest temperature in London be 17°C on December 25?",
@@ -797,11 +879,11 @@
         17,
         17
       ],
-      "bid": 0.0015,
-      "ask": 0.0015,
-      "price": 0.0015,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 463
+      "volume": 471
     },
     {
       "question": "Will the highest temperature in London be 18°C or higher on December 25?",
@@ -810,11 +892,11 @@
         18,
         999
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 301
+      "volume": 310
     }
   ],
   "created_at": "2026-12-23T10:18:57.725Z"
