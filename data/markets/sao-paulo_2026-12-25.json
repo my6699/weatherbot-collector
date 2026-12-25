@@ -6,10 +6,10 @@
   "station": "SBGR",
   "event_end_date": "2026-12-25T12:00:00Z",
   "hours_at_discovery": 49.7,
-  "status": "closed",
+  "status": "resolved",
   "position": null,
   "positions": [],
-  "actual_temp": null,
+  "actual_temp": 36,
   "resolved_outcome": null,
   "pnl": null,
   "forecast_snapshots": [
@@ -687,6 +687,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-25T19:56:16.990Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 35.2,
+      "hrrr": 36.6,
+      "metar": 35,
+      "best": 35.6,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 35.2,
+          "gfs_seamless": 36.6,
+          "icon_seamless": 35.2
+        },
+        "mean": 35.6,
+        "spread": 1,
+        "gap": 1.4,
+        "llmEnhanced": false,
+        "membersMax": [
+          35.4,
+          36.3,
+          34.9,
+          34.5,
+          35.7,
+          33.9,
+          34.3,
+          33.5,
+          34.5,
+          32.7,
+          33.8,
+          35.9,
+          34.3,
+          32.9,
+          34.3,
+          36,
+          34.1,
+          35.4,
+          34.9,
+          32.9,
+          34.2,
+          33.3,
+          34.7,
+          34.1,
+          32.6,
+          34.3,
+          34.7,
+          35.1,
+          34.7,
+          35.2,
+          35.4,
+          34,
+          34.1,
+          35.3,
+          34.3,
+          35.3,
+          33.4,
+          33.4,
+          34,
+          34.3,
+          34.4,
+          35.9,
+          35.8,
+          34,
+          35.9,
+          35.3,
+          32.9,
+          34.2,
+          34,
+          33.7
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -761,6 +835,14 @@
       "top2_bucket": "36-37C",
       "top2_price": 0.22,
       "top2_sum": 0.72
+    },
+    {
+      "ts": "2026-12-25T19:56:16.990Z",
+      "top_bucket": "36-36C",
+      "top_price": 0.9885,
+      "top2_bucket": "36-37C",
+      "top2_price": 0.0405,
+      "top2_sum": 1.029
     }
   ],
   "all_outcomes": [
@@ -836,11 +918,11 @@
         33,
         33
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 108
+      "volume": 292
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 34°C on December 25?",
@@ -849,11 +931,11 @@
         34,
         34
       ],
-      "bid": 0.039,
-      "ask": 0.039,
-      "price": 0.039,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 277
+      "volume": 640
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 35°C on December 25?",
@@ -862,11 +944,11 @@
         35,
         35
       ],
-      "bid": 0.21,
-      "ask": 0.21,
-      "price": 0.21,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 1308
+      "volume": 5342
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 36°C on December 25?",
@@ -875,11 +957,11 @@
         36,
         36
       ],
-      "bid": 0.5,
-      "ask": 0.5,
-      "price": 0.5,
+      "bid": 0.9885,
+      "ask": 0.9885,
+      "price": 0.9885,
       "spread": 0,
-      "volume": 1330
+      "volume": 2096
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 37°C on December 25?",
@@ -888,11 +970,11 @@
         37,
         37
       ],
-      "bid": 0.22,
-      "ask": 0.22,
-      "price": 0.22,
+      "bid": 0.0405,
+      "ask": 0.0405,
+      "price": 0.0405,
       "spread": 0,
-      "volume": 2064
+      "volume": 2487
     },
     {
       "question": "Will the highest temperature in Sao Paulo be 38°C or higher on December 25?",
@@ -901,12 +983,13 @@
         38,
         999
       ],
-      "bid": 0.034,
-      "ask": 0.034,
-      "price": 0.034,
+      "bid": 0.0045,
+      "ask": 0.0045,
+      "price": 0.0045,
       "spread": 0,
-      "volume": 2088
+      "volume": 2623
     }
   ],
-  "created_at": "2026-12-23T10:19:15.965Z"
+  "created_at": "2026-12-23T10:19:15.965Z",
+  "metar_max": 31
 }

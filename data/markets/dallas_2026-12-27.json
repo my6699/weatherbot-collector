@@ -87,6 +87,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-25T19:55:54.567Z",
+      "horizon": "D+2",
+      "hours_left": 40.1,
+      "ecmwf": 53,
+      "hrrr": 57,
+      "metar": null,
+      "best": 55,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 53,
+          "gfs_seamless": 57,
+          "icon_seamless": 57
+        },
+        "mean": 55,
+        "spread": 2,
+        "gap": 4,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          54,
+          52,
+          52,
+          53,
+          55,
+          55,
+          52,
+          53,
+          54,
+          54,
+          54,
+          53,
+          54,
+          52,
+          55,
+          53,
+          52,
+          52,
+          54,
+          55,
+          54,
+          51,
+          52,
+          51,
+          53,
+          53,
+          52,
+          53,
+          51,
+          53,
+          53,
+          52,
+          54,
+          52,
+          53,
+          54,
+          52,
+          52,
+          53,
+          53,
+          52,
+          53,
+          52,
+          51,
+          53,
+          52,
+          54,
+          53,
+          52,
+          52
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -94,6 +169,14 @@
       "ts": "2026-12-25T13:59:52.133Z",
       "top_bucket": "70-999F",
       "top_price": 0.065,
+      "top2_bucket": null,
+      "top2_price": null,
+      "top2_sum": null
+    },
+    {
+      "ts": "2026-12-25T19:55:54.567Z",
+      "top_bucket": "-999-51F",
+      "top_price": 0.01,
       "top2_bucket": null,
       "top2_price": null,
       "top2_sum": null
@@ -107,11 +190,11 @@
         -999,
         51
       ],
-      "bid": 0.05,
-      "ask": 0.05,
-      "price": 0.05,
+      "bid": 0.01,
+      "ask": 0.01,
+      "price": 0.01,
       "spread": 0,
-      "volume": 0
+      "volume": 10
     },
     {
       "question": "Will the highest temperature in Dallas be 70°F or higher on December 27?",
@@ -120,11 +203,11 @@
         70,
         999
       ],
-      "bid": 0.065,
-      "ask": 0.065,
-      "price": 0.065,
+      "bid": 0.0065,
+      "ask": 0.0065,
+      "price": 0.0065,
       "spread": 0,
-      "volume": 0
+      "volume": 40
     }
   ],
   "created_at": "2026-12-25T13:59:52.684Z"
