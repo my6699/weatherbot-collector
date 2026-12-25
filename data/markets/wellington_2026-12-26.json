@@ -7,8 +7,58 @@
   "event_end_date": "2026-12-26T12:00:00Z",
   "hours_at_discovery": 48.3,
   "status": "open",
-  "position": null,
-  "positions": [],
+  "position": {
+    "market_id": "8020074",
+    "question": "Will the highest temperature in Wellington be 19°C on December 26?",
+    "bucket_low": 19,
+    "bucket_high": 19,
+    "entry_price": 0.22,
+    "bid_at_entry": 0.21,
+    "spread": 0.01,
+    "shares": 181.82,
+    "cost": 40,
+    "p": 0.78,
+    "ev": 2.5455,
+    "edge": 0.4365,
+    "kelly": 0.1799,
+    "forecast_temp": 20.34,
+    "forecast_src": "ensemble",
+    "sigma": 1.15,
+    "opened_at": "2026-12-25T06:22:56.098Z",
+    "status": "open",
+    "pnl": null,
+    "exit_price": null,
+    "close_reason": null,
+    "closed_at": null,
+    "stop_price": 0.168
+  },
+  "positions": [
+    {
+      "market_id": "8020074",
+      "question": "Will the highest temperature in Wellington be 19°C on December 26?",
+      "bucket_low": 19,
+      "bucket_high": 19,
+      "entry_price": 0.22,
+      "bid_at_entry": 0.21,
+      "spread": 0.01,
+      "shares": 181.82,
+      "cost": 40,
+      "p": 0.78,
+      "ev": 2.5455,
+      "edge": 0.4365,
+      "kelly": 0.1799,
+      "forecast_temp": 20.34,
+      "forecast_src": "ensemble",
+      "sigma": 1.15,
+      "opened_at": "2026-12-25T06:22:56.098Z",
+      "status": "open",
+      "pnl": null,
+      "exit_price": null,
+      "close_reason": null,
+      "closed_at": null,
+      "stop_price": 0.168
+    }
+  ],
   "actual_temp": null,
   "resolved_outcome": null,
   "pnl": null,
@@ -234,6 +284,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-25T06:22:56.098Z",
+      "horizon": "D+1",
+      "hours_left": 29.6,
+      "ecmwf": 19,
+      "hrrr": 17.7,
+      "metar": null,
+      "best": 18.4,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 19,
+          "gfs_seamless": 17.7,
+          "icon_seamless": 17.9
+        },
+        "mean": 18.4,
+        "spread": 0.7,
+        "gap": 1.3,
+        "llmEnhanced": false,
+        "membersMax": [
+          18.6,
+          19.5,
+          18.6,
+          19.2,
+          19.6,
+          19.1,
+          19,
+          18.7,
+          18.1,
+          18.7,
+          19,
+          19.5,
+          18.1,
+          18.4,
+          19,
+          18.7,
+          18.7,
+          18.9,
+          18.4,
+          19.5,
+          19.1,
+          20.2,
+          18.7,
+          18.6,
+          19.1,
+          20.2,
+          18.8,
+          19,
+          19.1,
+          19,
+          19.1,
+          19.6,
+          18.4,
+          18.6,
+          18.5,
+          19.1,
+          18.1,
+          19.1,
+          19.1,
+          18.5,
+          19.1,
+          18.8,
+          18.4,
+          18.9,
+          18.5,
+          19.2,
+          19.4,
+          18.5,
+          18.7,
+          19
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -260,6 +384,14 @@
       "top2_bucket": "18-19C",
       "top2_price": 0.275,
       "top2_sum": 0.845
+    },
+    {
+      "ts": "2026-12-25T06:22:56.098Z",
+      "top_bucket": "18-18C",
+      "top_price": 0.575,
+      "top2_bucket": "18-19C",
+      "top2_price": 0.215,
+      "top2_sum": 0.79
     }
   ],
   "all_outcomes": [
@@ -270,11 +402,11 @@
         -999,
         13
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 2996
+      "volume": 3000
     },
     {
       "question": "Will the highest temperature in Wellington be 14°C on December 26?",
@@ -283,9 +415,9 @@
         14,
         14
       ],
-      "bid": 0.003,
-      "ask": 0.003,
-      "price": 0.003,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
       "volume": 242
     },
@@ -296,11 +428,11 @@
         15,
         15
       ],
-      "bid": 0.0085,
-      "ask": 0.0085,
-      "price": 0.0085,
+      "bid": 0.0095,
+      "ask": 0.0095,
+      "price": 0.0095,
       "spread": 0,
-      "volume": 100
+      "volume": 125
     },
     {
       "question": "Will the highest temperature in Wellington be 16°C on December 26?",
@@ -309,11 +441,11 @@
         16,
         16
       ],
-      "bid": 0.014,
-      "ask": 0.014,
-      "price": 0.014,
+      "bid": 0.0125,
+      "ask": 0.0125,
+      "price": 0.0125,
       "spread": 0,
-      "volume": 151
+      "volume": 161
     },
     {
       "question": "Will the highest temperature in Wellington be 17°C on December 26?",
@@ -322,11 +454,11 @@
         17,
         17
       ],
-      "bid": 0.105,
-      "ask": 0.105,
-      "price": 0.105,
+      "bid": 0.13,
+      "ask": 0.13,
+      "price": 0.13,
       "spread": 0,
-      "volume": 462
+      "volume": 797
     },
     {
       "question": "Will the highest temperature in Wellington be 18°C on December 26?",
@@ -335,11 +467,11 @@
         18,
         18
       ],
-      "bid": 0.57,
-      "ask": 0.57,
-      "price": 0.57,
+      "bid": 0.575,
+      "ask": 0.575,
+      "price": 0.575,
       "spread": 0,
-      "volume": 1899
+      "volume": 2247
     },
     {
       "question": "Will the highest temperature in Wellington be 19°C on December 26?",
@@ -348,11 +480,11 @@
         19,
         19
       ],
-      "bid": 0.275,
-      "ask": 0.275,
-      "price": 0.275,
+      "bid": 0.215,
+      "ask": 0.215,
+      "price": 0.215,
       "spread": 0,
-      "volume": 1480
+      "volume": 2057
     },
     {
       "question": "Will the highest temperature in Wellington be 20°C on December 26?",
@@ -361,11 +493,11 @@
         20,
         20
       ],
-      "bid": 0.0395,
-      "ask": 0.0395,
-      "price": 0.0395,
+      "bid": 0.053,
+      "ask": 0.053,
+      "price": 0.053,
       "spread": 0,
-      "volume": 245
+      "volume": 404
     },
     {
       "question": "Will the highest temperature in Wellington be 21°C on December 26?",
@@ -374,11 +506,11 @@
         21,
         21
       ],
-      "bid": 0.0105,
-      "ask": 0.0105,
-      "price": 0.0105,
+      "bid": 0.016,
+      "ask": 0.016,
+      "price": 0.016,
       "spread": 0,
-      "volume": 85
+      "volume": 107
     },
     {
       "question": "Will the highest temperature in Wellington be 22°C on December 26?",
@@ -387,9 +519,9 @@
         22,
         22
       ],
-      "bid": 0.0065,
-      "ask": 0.0065,
-      "price": 0.0065,
+      "bid": 0.004,
+      "ask": 0.004,
+      "price": 0.004,
       "spread": 0,
       "volume": 120
     },
