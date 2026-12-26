@@ -51,11 +51,11 @@
       "forecast_src": "ensemble",
       "sigma": 2,
       "opened_at": "2026-12-25T06:22:36.857Z",
-      "status": "open",
-      "pnl": null,
-      "exit_price": null,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "closed",
+      "pnl": 56.25,
+      "exit_price": 0.385,
+      "close_reason": "metar_diverged",
+      "closed_at": "2026-12-26T00:11:50.764Z",
       "stop_price": 0.16,
       "trailing_activated": true,
       "forecast_change_streak": 0
@@ -514,6 +514,81 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-26T00:11:50.764Z",
+      "horizon": "D+0",
+      "hours_left": 11.8,
+      "ecmwf": 6.3,
+      "hrrr": 5.4,
+      "metar": -1,
+      "best": 5.4,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 6.3,
+          "gfs_seamless": 5.4,
+          "icon_seamless": 3.1
+        },
+        "mean": 5.4,
+        "spread": 2.3,
+        "gap": 0.9,
+        "llmEnhanced": true,
+        "llmConfidence": 0.7,
+        "membersMax": [
+          5.4,
+          6.4,
+          5.3,
+          5.9,
+          6.3,
+          5.4,
+          5.9,
+          5.9,
+          6.5,
+          5.6,
+          5.2,
+          6.2,
+          6.5,
+          6.4,
+          6.3,
+          5.6,
+          5.8,
+          6.1,
+          6.6,
+          5.4,
+          5.7,
+          5.3,
+          6.3,
+          6.6,
+          5.4,
+          5.4,
+          4.9,
+          6.1,
+          6.2,
+          5.4,
+          6.2,
+          6.7,
+          5.8,
+          5.9,
+          5.8,
+          6.4,
+          5.6,
+          5.9,
+          5.8,
+          5.7,
+          6.3,
+          6.5,
+          5,
+          6.3,
+          5.7,
+          5.4,
+          6.1,
+          6.3,
+          5.7,
+          6.7
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -564,6 +639,14 @@
       "top2_bucket": "6-7C",
       "top2_price": 0.44,
       "top2_sum": 0.795
+    },
+    {
+      "ts": "2026-12-26T00:11:50.764Z",
+      "top_bucket": "7-7C",
+      "top_price": 0.39,
+      "top2_bucket": "6-7C",
+      "top2_price": 0.39,
+      "top2_sum": 0.775
     }
   ],
   "all_outcomes": [
@@ -591,7 +674,7 @@
       "ask": 0.0015,
       "price": 0.0015,
       "spread": 0,
-      "volume": 2656
+      "volume": 2900
     },
     {
       "question": "Will the highest temperature in Toronto be 2°C on December 26?",
@@ -613,11 +696,11 @@
         3,
         3
       ],
-      "bid": 0.0045,
-      "ask": 0.0045,
-      "price": 0.0045,
+      "bid": 0.0065,
+      "ask": 0.0065,
+      "price": 0.0065,
       "spread": 0,
-      "volume": 2750
+      "volume": 2761
     },
     {
       "question": "Will the highest temperature in Toronto be 4°C on December 26?",
@@ -626,11 +709,11 @@
         4,
         4
       ],
-      "bid": 0.016,
-      "ask": 0.016,
-      "price": 0.016,
+      "bid": 0.024,
+      "ask": 0.024,
+      "price": 0.024,
       "spread": 0,
-      "volume": 291
+      "volume": 1242
     },
     {
       "question": "Will the highest temperature in Toronto be 5°C on December 26?",
@@ -639,11 +722,11 @@
         5,
         5
       ],
-      "bid": 0.07,
-      "ask": 0.07,
-      "price": 0.07,
+      "bid": 0.1095,
+      "ask": 0.1095,
+      "price": 0.1095,
       "spread": 0,
-      "volume": 865
+      "volume": 1174
     },
     {
       "question": "Will the highest temperature in Toronto be 6°C on December 26?",
@@ -652,11 +735,11 @@
         6,
         6
       ],
-      "bid": 0.355,
-      "ask": 0.355,
-      "price": 0.355,
+      "bid": 0.385,
+      "ask": 0.385,
+      "price": 0.385,
       "spread": 0,
-      "volume": 1597
+      "volume": 1737
     },
     {
       "question": "Will the highest temperature in Toronto be 7°C on December 26?",
@@ -665,11 +748,11 @@
         7,
         7
       ],
-      "bid": 0.44,
-      "ask": 0.44,
-      "price": 0.44,
+      "bid": 0.39,
+      "ask": 0.39,
+      "price": 0.39,
       "spread": 0,
-      "volume": 1500
+      "volume": 1774
     },
     {
       "question": "Will the highest temperature in Toronto be 8°C on December 26?",
@@ -678,11 +761,11 @@
         8,
         8
       ],
-      "bid": 0.125,
-      "ask": 0.125,
-      "price": 0.125,
+      "bid": 0.095,
+      "ask": 0.095,
+      "price": 0.095,
       "spread": 0,
-      "volume": 967
+      "volume": 1050
     },
     {
       "question": "Will the highest temperature in Toronto be 9°C on December 26?",
@@ -691,11 +774,11 @@
         9,
         9
       ],
-      "bid": 0.0085,
-      "ask": 0.0085,
-      "price": 0.0085,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 527
+      "volume": 718
     },
     {
       "question": "Will the highest temperature in Toronto be 10°C or higher on December 26?",
