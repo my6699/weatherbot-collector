@@ -6,7 +6,7 @@
   "station": "LFPG",
   "event_end_date": "2026-12-26T12:00:00Z",
   "hours_at_discovery": 48.3,
-  "status": "open",
+  "status": "closed",
   "position": {
     "market_id": "8020039",
     "question": "Will the highest temperature in Paris be 10°C on December 26?",
@@ -660,6 +660,80 @@
         ],
         "membersSource": "ecmwf_ens"
       }
+    },
+    {
+      "ts": "2026-12-26T13:20:53.751Z",
+      "horizon": "D+0",
+      "hours_left": 0,
+      "ecmwf": 10.4,
+      "hrrr": 11.2,
+      "metar": 10,
+      "best": 10.5,
+      "best_source": "ensemble",
+      "ens": {
+        "models": {
+          "ecmwf_ifs025": 10.4,
+          "gfs_seamless": 11.2,
+          "icon_seamless": 9.9
+        },
+        "mean": 10.5,
+        "spread": 0.7,
+        "gap": 0.8,
+        "llmEnhanced": false,
+        "membersMax": [
+          10.1,
+          10.7,
+          9.9,
+          10.3,
+          10.6,
+          10.5,
+          10.2,
+          10.3,
+          10.2,
+          10.4,
+          10.4,
+          10.1,
+          10.7,
+          10.1,
+          10.1,
+          10.8,
+          10.1,
+          10.8,
+          10.4,
+          10.3,
+          10.3,
+          10.7,
+          10.6,
+          10.5,
+          10.8,
+          10.1,
+          10.2,
+          10.4,
+          10.2,
+          10.4,
+          9.9,
+          10.5,
+          10.3,
+          9.9,
+          10.6,
+          9.9,
+          10.5,
+          10.9,
+          10.6,
+          9.9,
+          9.9,
+          10.6,
+          10.8,
+          10.3,
+          10,
+          10.3,
+          9.7,
+          10,
+          10.6,
+          10.4
+        ],
+        "membersSource": "ecmwf_ens"
+      }
     }
   ],
   "market_snapshots": [
@@ -726,6 +800,14 @@
       "top2_bucket": "10-11C",
       "top2_price": 0.685,
       "top2_sum": 0.845
+    },
+    {
+      "ts": "2026-12-26T13:20:53.751Z",
+      "top_bucket": "10-10C",
+      "top_price": 0.83,
+      "top2_bucket": "10-11C",
+      "top2_price": 0.165,
+      "top2_sum": 0.995
     }
   ],
   "all_outcomes": [
@@ -788,11 +870,11 @@
         10,
         10
       ],
-      "bid": 0.16,
-      "ask": 0.16,
-      "price": 0.16,
+      "bid": 0.83,
+      "ask": 0.83,
+      "price": 0.83,
       "spread": 0,
-      "volume": 2204
+      "volume": 5233
     },
     {
       "question": "Will the highest temperature in Paris be 11°C on December 26?",
@@ -801,11 +883,11 @@
         11,
         11
       ],
-      "bid": 0.685,
-      "ask": 0.685,
-      "price": 0.685,
+      "bid": 0.165,
+      "ask": 0.165,
+      "price": 0.165,
       "spread": 0,
-      "volume": 3746
+      "volume": 5606
     },
     {
       "question": "Will the highest temperature in Paris be 12°C on December 26?",
@@ -814,11 +896,11 @@
         12,
         12
       ],
-      "bid": 0.14,
-      "ask": 0.14,
-      "price": 0.14,
+      "bid": 0.019,
+      "ask": 0.019,
+      "price": 0.019,
       "spread": 0,
-      "volume": 4904
+      "volume": 6661
     },
     {
       "question": "Will the highest temperature in Paris be 13°C on December 26?",
@@ -827,11 +909,11 @@
         13,
         13
       ],
-      "bid": 0.0045,
-      "ask": 0.0045,
-      "price": 0.0045,
+      "bid": 0.0025,
+      "ask": 0.0025,
+      "price": 0.0025,
       "spread": 0,
-      "volume": 2023
+      "volume": 2461
     },
     {
       "question": "Will the highest temperature in Paris be 14°C on December 26?",
@@ -840,11 +922,11 @@
         14,
         14
       ],
-      "bid": 0.0025,
-      "ask": 0.0025,
-      "price": 0.0025,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
-      "volume": 302
+      "volume": 500
     },
     {
       "question": "Will the highest temperature in Paris be 15°C on December 26?",
@@ -853,9 +935,9 @@
         15,
         15
       ],
-      "bid": 0.002,
-      "ask": 0.002,
-      "price": 0.002,
+      "bid": 0.0005,
+      "ask": 0.0005,
+      "price": 0.0005,
       "spread": 0,
       "volume": 273
     },
